@@ -99,11 +99,11 @@ def main() -> int:
     source_files = sorted(SOURCE_ROOT.rglob("*.md"))
     fragment_files = sorted(PAGES_ROOT.glob("*.html"))
 
-    check(len(source_files) == 148, f"Se esperaban 148 Markdown y se encontraron {len(source_files)}", failures)
+    check(len(source_files) == 138, f"Se esperaban 138 Markdown públicos y se encontraron {len(source_files)}", failures)
     check(len(pages) == len(source_files), "El catálogo no conserva todos los documentos fuente", failures)
     check(len(fragment_files) == len(pages), "La cantidad de fragmentos HTML no coincide con el catálogo", failures)
     check(catalog["documentCount"] == len(pages), "documentCount del catálogo es incorrecto", failures)
-    check(catalog["moduleCount"] == 18 == len(catalog["modules"]), "El índice debe contener 18 módulos activos", failures)
+    check(catalog["moduleCount"] == 17 == len(catalog["modules"]), "El índice debe contener 17 módulos públicos", failures)
     check(len(set(pages)) == len(pages), "Hay rutas duplicadas en el catálogo", failures)
 
     expected_routes = {"/" if key == "/" else key.lstrip("/") for key in pages}
@@ -171,7 +171,7 @@ def main() -> int:
         nxt = pages[cursor]["next"]
         cursor = None if nxt is None else ("/" if nxt == "/" else str(nxt).lstrip("/"))
     check(cursor is None, "La navegación anterior/siguiente contiene un ciclo", failures)
-    check(set(visited) == expected_routes, "La navegación anterior/siguiente no cubre las 148 páginas", failures)
+    check(set(visited) == expected_routes, "La navegación anterior/siguiente no cubre las 138 páginas públicas", failures)
 
     source_texts = [path.read_text(encoding="utf-8") for path in source_files]
     source_tables = sum(
@@ -185,10 +185,10 @@ def main() -> int:
     source_diagrams = sum(text.count("```mermaid") for text in source_texts)
     source_tasks = sum(len(re.findall(r"(?m)^\s*[-*+]\s+\[[ xX]\]\s+", text)) for text in source_texts)
     source_headings = sum(len(re.findall(r"(?m)^#{1,6}\s+", text)) for text in source_texts)
-    check(source_tables == generated_tables == 181, f"Tablas: fuente={source_tables}, HTML={generated_tables}", failures)
-    check(source_diagrams == generated_diagrams == 15, f"Diagramas: fuente={source_diagrams}, HTML={generated_diagrams}", failures)
+    check(source_tables == generated_tables == 168, f"Tablas: fuente={source_tables}, HTML={generated_tables}", failures)
+    check(source_diagrams == generated_diagrams == 14, f"Diagramas: fuente={source_diagrams}, HTML={generated_diagrams}", failures)
     check(source_tasks == generated_tasks == 19, f"Tareas: fuente={source_tasks}, HTML={generated_tasks}", failures)
-    check(source_headings == len(search_index) == 1053, f"Índice: encabezados={source_headings}, entradas={len(search_index)}", failures)
+    check(source_headings == len(search_index) == 926, f"Índice: encabezados={source_headings}, entradas={len(search_index)}", failures)
     check(sum(1 for item in search_index if not item["anchor"]) == len(pages), "Falta una entrada principal de búsqueda por documento", failures)
     direct_registration_entries = [item for item in search_index if item["route"] == "02-rack/03-registro-directo"]
     check(
@@ -199,10 +199,21 @@ def main() -> int:
     )
 
     module_routes = {str(module["route"]) for module in catalog["modules"]}
-    check(len(module_routes) == 18, "Hay módulos repetidos en la navegación", failures)
+    check(len(module_routes) == 17, "Hay módulos repetidos en la navegación", failures)
     for module in catalog["modules"]:
         check(bool(module["pages"]), f"El módulo {module['title']} quedó vacío", failures)
         check(str(module["route"]) in expected_routes, f"El módulo {module['title']} no tiene portada", failures)
+
+    confidential_pattern = re.compile(
+        r"administraci[oó]n avanzada|16-administracion-avanzada|modo gerencial|"
+        r"reproceso|factura global|reporte totalitario|cola pendiente de correos|"
+        r"correo pendiente|modo pro\b|promode\b|bypass de licencia|exesql\b",
+        re.IGNORECASE,
+    )
+    public_manual_text = "\n".join(source_texts) + "\n" + catalog_path.read_text(encoding="utf-8") + "\n" + search_path.read_text(encoding="utf-8")
+    public_manual_text += "\n" + "\n".join(path.read_text(encoding="utf-8") for path in fragment_files)
+    check(confidential_pattern.search(public_manual_text) is None, "El manual público conserva referencias de administración avanzada", failures)
+    check(not any(path.name.startswith("16-administracion-avanzada") for path in fragment_files), "Quedaron páginas HTML del módulo retirado", failures)
 
     check(manifest["start_url"] == "./#/", "start_url del PWA debe ser relativo", failures)
     check(manifest["scope"] == "./", "scope del PWA debe ser relativo", failures)

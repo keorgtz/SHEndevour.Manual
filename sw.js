@@ -1,7 +1,7 @@
 "use strict";
 
 const CACHE_PREFIX = "she-webmanual-";
-const CACHE_NAME = `${CACHE_PREFIX}9262b8448c0c`;
+const CACHE_NAME = `${CACHE_PREFIX}4456f8240d03`;
 const PRECACHE = [
   "./",
   "index.html",
@@ -118,7 +118,6 @@ const PRECACHE = [
   "content/pages/12-facturacion--clientes-receptores.html",
   "content/pages/12-facturacion--generar-factura.html",
   "content/pages/12-facturacion--generar-complemento-pago.html",
-  "content/pages/12-facturacion--factura-global.html",
   "content/pages/12-facturacion--cancelar-cfdi.html",
   "content/pages/12-facturacion--matriz-cobertura.html",
   "content/pages/13-configuracion-y-seguridad.html",
@@ -154,15 +153,6 @@ const PRECACHE = [
   "content/pages/15-restaurante--11-catalogos-procedimientos-completos.html",
   "content/pages/15-restaurante--12-procedimientos-especiales-completos.html",
   "content/pages/15-restaurante--matriz-cobertura.html",
-  "content/pages/16-administracion-avanzada.html",
-  "content/pages/16-administracion-avanzada--modo-gerencial.html",
-  "content/pages/16-administracion-avanzada--reproceso-notas.html",
-  "content/pages/16-administracion-avanzada--factura-global-y-reporte-totalitario.html",
-  "content/pages/16-administracion-avanzada--correo-pendiente.html",
-  "content/pages/16-administracion-avanzada--conexion-y-soporte.html",
-  "content/pages/16-administracion-avanzada--migraciones-y-respaldo.html",
-  "content/pages/16-administracion-avanzada--herramientas-tecnicas.html",
-  "content/pages/16-administracion-avanzada--matriz-cobertura.html",
   "content/pages/17-referencia.html",
   "content/pages/17-referencia--glosario.html",
   "content/pages/17-referencia--preguntas-frecuentes.html",
@@ -194,7 +184,7 @@ self.addEventListener("activate", (event) => {
 
 self.addEventListener("message", (event) => {
   if (event.data?.type === "SKIP_WAITING") self.skipWaiting();
-  if (event.data?.type === "GET_VERSION") event.source?.postMessage({ type: "VERSION", version: "9262b8448c0c" });
+  if (event.data?.type === "GET_VERSION") event.source?.postMessage({ type: "VERSION", version: "4456f8240d03" });
 });
 
 self.addEventListener("fetch", (event) => {

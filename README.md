@@ -17,7 +17,7 @@ python tools/build_manual.py
 python tools/validate_manual.py
 ```
 
-Desde la raíz del repositorio use `python SHEndevour.WebManual/tools/build_manual.py` y `python SHEndevour.WebManual/tools/validate_manual.py`. El generador vuelve a leer los Markdown, reconstruye las 148 páginas, el índice de búsqueda, el manifest y la caché offline. El validador deja el resultado reproducible en `quality-report.json`.
+Desde la raíz del repositorio use `python SHEndevour.WebManual/tools/build_manual.py` y `python SHEndevour.WebManual/tools/validate_manual.py`. El generador vuelve a leer los Markdown, reconstruye las 138 páginas públicas, el índice de búsqueda, el manifest y la caché offline. El validador deja el resultado reproducible en `quality-report.json`.
 
 No requiere Node, frameworks, CDN ni servicios externos. Python y Pillow se usan únicamente durante la generación; no son necesarios en el servidor.
 

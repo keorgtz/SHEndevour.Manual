@@ -41,7 +41,6 @@ MODULE_LABELS = {
     "13-configuracion-y-seguridad": "Configuración y seguridad",
     "14-reportes": "Reportes",
     "15-restaurante": "Restaurante",
-    "16-administracion-avanzada": "Administración avanzada",
     "17-referencia": "Referencia",
 }
 
