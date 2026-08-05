@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1E90FF">
+  <meta name="description" content="Manual operativo completo de EndevourPMS, consultable e instalable en cualquier dispositivo.">
+  <meta name="application-name" content="Endevour Manual">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Endevour Manual">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Manual de usuario de EndevourPMS">
+  <meta property="og:description" content="Guía operativa completa, interactiva y disponible sin conexión.">
+  <title>Manual de usuario · EndevourPMS</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon-180.png">
+  <link rel="stylesheet" href="assets/css/app.css">
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#manual-content">Saltar al contenido</a>
+
+  <div class="app-shell" id="app-shell">
+    <header class="topbar">
+      <button class="icon-button mobile-menu-button" id="menu-button" type="button" aria-label="Abrir índice" aria-expanded="false" aria-controls="sidebar">
+        <span aria-hidden="true">☰</span>
+      </button>
+
+      <a class="brand" href="#/" aria-label="Inicio del manual">
+        <img src="assets/icons/brand-black.png" width="36" height="36" alt="">
+        <span class="brand-copy">
+          <strong>Endevour PMS</strong>
+          <small>Manual de usuario</small>
+        </span>
+      </a>
+
+      <button class="search-trigger" id="search-trigger" type="button" aria-haspopup="dialog">
+        <span class="search-symbol" aria-hidden="true">⌕</span>
+        <span>Buscar en el manual</span>
+        <kbd>Ctrl K</kbd>
+      </button>
+
+      <div class="topbar-actions">
+        <span class="connection-chip" id="connection-chip" role="status">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="connection-label">En línea</span>
+        </span>
+        <button class="button button-soft install-button" id="install-button" type="button" hidden>Instalar manual</button>
+        <button class="icon-button text-size-button" id="text-size-button" type="button" aria-label="Cambiar tamaño del texto" title="Cambiar tamaño del texto">A<span aria-hidden="true">±</span></button>
+      </div>
+    </header>
+
+    <div class="main-layout">
+      <aside class="sidebar" id="sidebar" aria-label="Índice del manual">
+        <div class="sidebar-header">
+          <span>Índice general</span>
+          <span class="document-count" id="document-count">148 documentos</span>
+        </div>
+        <nav class="module-navigation" id="module-navigation" aria-label="Módulos"></nav>
+        <div class="sidebar-footer">
+          <button class="button button-soft sidebar-install-button" id="sidebar-install-button" type="button" hidden>Instalar manual</button>
+          <a href="#/17-referencia/preguntas-frecuentes">Preguntas frecuentes</a>
+          <span id="manual-version">Versión cargando…</span>
+        </div>
+      </aside>
+
+      <button class="drawer-backdrop" id="drawer-backdrop" type="button" aria-label="Cerrar índice" tabindex="-1"></button>
+
+      <main class="content-column" id="manual-content" tabindex="-1">
+        <nav class="breadcrumbs" id="breadcrumbs" aria-label="Ruta de navegación"></nav>
+
+        <div class="mobile-page-toc" id="mobile-page-toc" hidden>
+          <button type="button" aria-expanded="false" aria-controls="mobile-toc-list">En esta página <span aria-hidden="true">⌄</span></button>
+          <ol id="mobile-toc-list"></ol>
+        </div>
+
+        <div class="reading-progress" aria-hidden="true"><span id="reading-progress-bar"></span></div>
+
+        <section class="document-card" id="document-card" aria-live="polite" aria-busy="true">
+          <div class="loading-state" id="loading-state">
+            <span class="loading-line long"></span>
+            <span class="loading-line medium"></span>
+            <span class="loading-line"></span>
+            <span class="loading-line"></span>
+          </div>
+          <div id="document-content"></div>
+        </section>
+
+        <nav class="page-navigation" id="page-navigation" aria-label="Documento anterior y siguiente"></nav>
+
+        <footer class="content-footer">
+          <p>Manual generado desde la documentación verificada de EndevourPMS.</p>
+          <a href="#/17-referencia/matriz-cobertura-global">Ver matriz global de cobertura</a>
+        </footer>
+      </main>
+
+      <aside class="page-toc" aria-label="En esta página">
+        <div class="page-toc-card">
+          <div class="page-toc-title">En esta página</div>
+          <ol id="page-toc-list"></ol>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Volver arriba">↑</button>
+
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <div class="search-dialog-header">
+      <div>
+        <span class="dialog-eyebrow">Búsqueda global</span>
+        <h2 id="search-title">¿Qué necesita consultar?</h2>
+      </div>
+      <button class="icon-button" id="search-close" type="button" aria-label="Cerrar búsqueda">×</button>
+    </div>
+    <div class="search-controls">
+      <label class="search-input-wrap">
+        <span class="visually-hidden">Buscar texto</span>
+        <span aria-hidden="true">⌕</span>
+        <input id="search-input" type="search" autocomplete="off" placeholder="Ejemplo: registrar huésped directo" spellcheck="false">
+      </label>
+      <label class="module-filter-wrap">
+        <span class="visually-hidden">Filtrar por módulo</span>
+        <select id="search-module-filter"><option value="">Todos los módulos</option></select>
+      </label>
+    </div>
+    <p class="search-hint" id="search-hint">Escriba al menos dos caracteres. La búsqueda funciona sin conexión.</p>
+    <div class="search-results" id="search-results" role="listbox" aria-label="Resultados de búsqueda"></div>
+  </dialog>
+
+  <dialog class="install-dialog" id="install-dialog" aria-labelledby="install-title">
+    <div class="search-dialog-header">
+      <div>
+        <span class="dialog-eyebrow">Acceso rápido</span>
+        <h2 id="install-title">Instalar el manual</h2>
+      </div>
+      <button class="icon-button" id="install-close" type="button" aria-label="Cerrar">×</button>
+    </div>
+    <div id="install-instructions"></div>
+  </dialog>
+
+  <div class="update-banner" id="update-banner" role="status" hidden>
+    <span>Hay una nueva versión del manual disponible.</span>
+    <button class="button button-primary" id="update-button" type="button">Actualizar ahora</button>
+    <button class="icon-button" id="update-dismiss" type="button" aria-label="Cerrar aviso">×</button>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript-message">Este manual necesita JavaScript para navegar por sus documentos y funcionar sin conexión.</div>
+  </noscript>
+</body>
+</html>

@@ -1,0 +1,12 @@
+*
+!Dockerfile
+!index.html
+!offline.html
+!manifest.webmanifest
+!sw.js
+!assets/
+!assets/**
+!content/
+!content/**
+!deploy/
+!deploy/nginx.conf

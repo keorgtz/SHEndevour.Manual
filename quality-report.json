@@ -1,0 +1,17 @@
+{
+  "version": "9262b8448c0c",
+  "sourceDocuments": 148,
+  "generatedDocuments": 148,
+  "routes": 148,
+  "modules": 18,
+  "headingsAndSearchEntries": 1053,
+  "tables": 181,
+  "mermaidDiagrams": 15,
+  "taskItems": 19,
+  "internalLinksChecked": 1576,
+  "serviceWorkerPrecacheEntries": 164,
+  "frameworksOrCdns": 0,
+  "dockerDeployment": "validated",
+  "failures": [],
+  "status": "passed"
+}

@@ -1,0 +1,24 @@
+services:
+  she-manual:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: she-endevour-manual:latest
+    container_name: she-endevour-manual
+    expose:
+      - "8080"
+    networks:
+      - proxy
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /var/cache/nginx
+      - /var/run
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+
+# Red externa compartida con Nginx Proxy Manager en SHEServer.
+networks:
+  proxy:
+    external: true
