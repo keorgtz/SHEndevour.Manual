@@ -41,9 +41,8 @@
     installDialog: byId("install-dialog"),
     installClose: byId("install-close"),
     installInstructions: byId("install-instructions"),
-    updateBanner: byId("update-banner"),
+    updatePanel: byId("update-panel"),
     updateButton: byId("update-button"),
-    updateDismiss: byId("update-dismiss"),
     toast: byId("toast"),
   };
 
@@ -509,7 +508,7 @@
 
   const showUpdate = (worker) => {
     state.waitingWorker = worker;
-    elements.updateBanner.hidden = false;
+    elements.updatePanel.hidden = false;
   };
 
   const registerServiceWorker = async () => {
@@ -611,9 +610,11 @@
     elements.installDialog.addEventListener("close", () => elements.body.classList.remove("dialog-open"));
 
     elements.updateButton.addEventListener("click", () => {
+      if (!state.waitingWorker) return;
+      elements.updateButton.disabled = true;
+      elements.updateButton.querySelector(".update-button-label").textContent = "Actualizando…";
       state.waitingWorker?.postMessage({ type: "SKIP_WAITING" });
     });
-    elements.updateDismiss.addEventListener("click", () => { elements.updateBanner.hidden = true; });
   };
 
   const init = async () => {

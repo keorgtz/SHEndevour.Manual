@@ -1,7 +1,7 @@
 "use strict";
 
 const CACHE_PREFIX = "she-webmanual-";
-const CACHE_NAME = `${CACHE_PREFIX}4456f8240d03`;
+const CACHE_NAME = `${CACHE_PREFIX}d47a3a94333e`;
 const PRECACHE = [
   "./",
   "index.html",
@@ -184,7 +184,7 @@ self.addEventListener("activate", (event) => {
 
 self.addEventListener("message", (event) => {
   if (event.data?.type === "SKIP_WAITING") self.skipWaiting();
-  if (event.data?.type === "GET_VERSION") event.source?.postMessage({ type: "VERSION", version: "4456f8240d03" });
+  if (event.data?.type === "GET_VERSION") event.source?.postMessage({ type: "VERSION", version: "d47a3a94333e" });
 });
 
 self.addEventListener("fetch", (event) => {

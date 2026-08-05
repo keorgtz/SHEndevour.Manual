@@ -236,9 +236,19 @@ def main() -> int:
         path.read_text(encoding="utf-8")
         for path in [WEB_ROOT / "index.html", WEB_ROOT / "offline.html", WEB_ROOT / "assets/css/app.css", WEB_ROOT / "assets/js/app.js", WEB_ROOT / "sw.js"]
     )
+    index_text = (WEB_ROOT / "index.html").read_text(encoding="utf-8")
+    app_js_text = (WEB_ROOT / "assets/js/app.js").read_text(encoding="utf-8")
+    app_css_text = (WEB_ROOT / "assets/css/app.css").read_text(encoding="utf-8")
     check(FORBIDDEN_RUNTIME.search(all_runtime_text) is None, "Se encontró una dependencia de framework o CDN", failures)
     check(not re.search(r'(?:href|src)=["\']/|fetch\(["\']/', all_runtime_text), "Hay rutas absolutas incompatibles con subcarpetas", failures)
     check(all_runtime_text.count("{") == all_runtime_text.count("}"), "Hay llaves desbalanceadas en los recursos estáticos", failures)
+    sidebar_start = index_text.find('<aside class="sidebar"')
+    sidebar_end = index_text.find("</aside>", sidebar_start)
+    update_position = index_text.find('id="update-panel"')
+    check(sidebar_start >= 0 and sidebar_start < update_position < sidebar_end, "El control de actualización no está dentro del menú lateral", failures)
+    check("update-banner" not in index_text + app_js_text + app_css_text, "Todavía existe el aviso flotante de actualización", failures)
+    check("update-dismiss" not in index_text + app_js_text, "Todavía existe el cierre del aviso flotante", failures)
+    check("@media (max-width: 1180px)" in app_css_text and "@media (max-width: 940px)" in app_css_text and "@media (max-width: 640px)" in app_css_text, "Faltan adaptaciones responsive del manual", failures)
 
     for javascript in (WEB_ROOT / "assets/js/app.js", WEB_ROOT / "sw.js"):
         result = subprocess.run(["node", "--check", str(javascript)], capture_output=True, text=True, check=False)
@@ -283,6 +293,7 @@ def main() -> int:
             "serviceWorkerPrecacheEntries": generated_report["precacheEntries"],
             "frameworksOrCdns": 0,
             "dockerDeployment": "validated",
+            "responsiveUpdateControl": "sidebar-only",
             "failures": failures,
             "status": "passed" if not failures else "failed",
         }

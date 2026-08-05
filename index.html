@@ -60,6 +60,13 @@
         </div>
         <nav class="module-navigation" id="module-navigation" aria-label="Módulos"></nav>
         <div class="sidebar-footer">
+          <div class="sidebar-update" id="update-panel" role="status" aria-live="polite" hidden>
+            <span class="sidebar-update-copy">Nueva versión disponible</span>
+            <button class="button button-primary sidebar-update-button" id="update-button" type="button" title="Actualizar el manual">
+              <span class="update-button-icon" aria-hidden="true">↻</span>
+              <span class="update-button-label">Actualizar manual</span>
+            </button>
+          </div>
           <button class="button button-soft sidebar-install-button" id="sidebar-install-button" type="button" hidden>Instalar manual</button>
           <a href="#/17-referencia/preguntas-frecuentes">Preguntas frecuentes</a>
           <span id="manual-version">Versión cargando…</span>
@@ -140,12 +147,6 @@
     </div>
     <div id="install-instructions"></div>
   </dialog>
-
-  <div class="update-banner" id="update-banner" role="status" hidden>
-    <span>Hay una nueva versión del manual disponible.</span>
-    <button class="button button-primary" id="update-button" type="button">Actualizar ahora</button>
-    <button class="icon-button" id="update-dismiss" type="button" aria-label="Cerrar aviso">×</button>
-  </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
