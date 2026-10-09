@@ -1,0 +1,75 @@
+{
+  "reviewedOn": "2026-10-09",
+  "manualEdition": "8c17d480c9af",
+  "status": "passed",
+  "staticValidation": {
+    "sourceDocuments": 159,
+    "generatedDocuments": 159,
+    "routes": 159,
+    "modules": 21,
+    "headingsAndSearchEntries": 1024,
+    "internalLinksChecked": 1535,
+    "serviceWorkerPrecacheEntries": 175,
+    "publishedRoutesAndAnchors": "preserved"
+  },
+  "repeatBuild": {
+    "status": "byte-identical",
+    "outputsCompared": 165
+  },
+  "incrementalComparator": {
+    "regressionTestsPassed": 8,
+    "pmsPending": 0,
+    "posPending": 0,
+    "checks": [
+      "numeric four-component versions",
+      "same-version entry edits",
+      "added/removed history",
+      "source changes without a release",
+      "read-only checkpoints",
+      "semantic JSON hashing",
+      "ignore WPF temporary build artifacts"
+    ]
+  },
+  "browser": {
+    "editionVerified": "8c17d480c9af",
+    "sizesChecked": [
+      {
+        "width": 1280,
+        "mode": "desktop"
+      },
+      {
+        "width": 1000,
+        "mode": "compact navigation"
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "mode": "mobile"
+      }
+    ],
+    "checks": [
+      "PMS/POS product switching and index isolation",
+      "product/module search filters",
+      "search results and Escape dismissal",
+      "mobile drawer and preserved deep links",
+      "no horizontal page overflow at compact/mobile widths",
+      "PWA update button",
+      "home and a new POS procedure load from cache after local HTTP origin is stopped"
+    ],
+    "offlineLimit": "Local origin stopped; device network/airplane mode was not changed."
+  },
+  "applicationPreservation": {
+    "protectedFilesCompared": 1786,
+    "changed": [],
+    "baselineSha256": "e9723ef7427812ef2951c7016174b6cd5699a34db5b832ede84825e4c2656c63"
+  },
+  "limitations": [
+    "Applications were read only; no WPF build/execution, database, live transactions, printing, email delivery or CFDI issuance was performed.",
+    "Docker configuration checked statically; no container build, deployment or production publication."
+  ],
+  "dailySummary": {
+    "path": "AI/SummaryImplementation/resumen-2026-10-09.html",
+    "changedFileCards": 364,
+    "browserReview": "Readable collapsed and expanded file list; existing sessions preserved."
+  }
+}

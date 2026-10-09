@@ -1,0 +1,1463 @@
+{
+  "date": "2026-10-09",
+  "scope": "WebManual plus synchronized project instructions, plan, shared memory and daily summary. Application files unchanged.",
+  "changedFileCount": 364,
+  "files": [
+    {
+      "path": ".claude/memory/2026-10-09.md",
+      "status": "modified"
+    },
+    {
+      "path": ".claude/memory/INDEX.md",
+      "status": "modified"
+    },
+    {
+      "path": "AI/AGENTS.md",
+      "status": "modified"
+    },
+    {
+      "path": "AI/CLAUDE.md",
+      "status": "modified"
+    },
+    {
+      "path": "AI/Plans/2026-10-09/plan-manual-pms-pos-incremental.md",
+      "status": "new"
+    },
+    {
+      "path": "AI/SummaryImplementation/resumen-2026-10-09.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/.gitignore",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/AGENTS.md",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/CLAUDE.md",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/README.md",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/assets/css/app.css",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/assets/js/app.js",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/assets/version.json",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/catalog.json",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/00-guia-general--como-leer-cada-procedimiento.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/00-guia-general--convenciones.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/00-guia-general--permisos-configuracion-y-estados.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/00-guia-general--seguridad-y-buenas-practicas.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/00-guia-general--solucion-de-problemas.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/00-guia-general.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/01-inicio-y-navegacion--01-iniciar-sesion.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/01-inicio-y-navegacion--02-vista-principal-y-navegacion.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/01-inicio-y-navegacion--03-resumen-del-dia.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/01-inicio-y-navegacion--04-sesion-actualizacion-y-salida.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/01-inicio-y-navegacion--05-forecast-y-novedades.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/01-inicio-y-navegacion--flujos.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/01-inicio-y-navegacion--matriz-cobertura.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/01-inicio-y-navegacion.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/02-rack--01-entender-el-rack.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/02-rack--02-buscar-filtrar-y-pisos.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/02-rack--03-registro-directo.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/02-rack--04-reserva-de-hoy-y-grupos.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/02-rack--05-habitacion-ocupada.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/02-rack--06-limpieza-desde-rack.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/02-rack--07-mantenimiento-y-bloqueo.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/02-rack--08-menu-tres-puntos.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/02-rack--09-diseno-del-rack.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/02-rack--09-preasignaciones-y-cuentas-maestras.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/02-rack--10-acciones-superiores-y-reportes.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/02-rack--flujos.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/02-rack--matriz-cobertura.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/02-rack.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/03-disponibilidad--01-planificador-por-habitacion.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/03-disponibilidad--02-visores-del-planificador.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/03-disponibilidad--03-disponibilidad-por-tipo.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/03-disponibilidad--04-detalle-e-impresion.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/03-disponibilidad--flujos.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/03-disponibilidad--matriz-cobertura.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/03-disponibilidad.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/04-reservaciones--01-pantalla-consulta-y-filtros.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/04-reservaciones--02-crear-reservacion.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/04-reservaciones--03-modificar-cancelar-y-reactivar.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/04-reservaciones--04-estado-de-cuenta-confirmacion-y-tarjeta.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/04-reservaciones--05-notas-historico-y-trazabilidad.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/04-reservaciones--06-opciones-fechas-y-desayunos.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/04-reservaciones--matriz-cobertura.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/04-reservaciones.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/05-registros-y-caja-recepcion--01-pantalla-caja-recepcion.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/05-registros-y-caja-recepcion--02-registro-directo-caja-y-rack.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/05-registros-y-caja-recepcion--03-registro-con-reservacion-y-modificacion.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/05-registros-y-caja-recepcion--04-estado-de-cuenta.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/05-registros-y-caja-recepcion--05-movimientos-cargos-pagos-ajustes-y-traspasos.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/05-registros-y-caja-recepcion--06-dias-extras-destinos-y-cuenta-maestra.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/05-registros-y-caja-recepcion--07-checkout-cancelacion-notas-e-historico.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/05-registros-y-caja-recepcion--08-selectores-y-subdialogos.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/05-registros-y-caja-recepcion--08-traspasos-y-salida-actuales.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/05-registros-y-caja-recepcion--matriz-cobertura.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/05-registros-y-caja-recepcion.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/06-grupos-de-huespedes--01-pantalla-alta-edicion-y-cancelacion.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/06-grupos-de-huespedes--02-detalle-reservas-registros-y-cuenta-maestra.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/06-grupos-de-huespedes--03-llegada-del-grupo.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/06-grupos-de-huespedes--07-acciones-en-masa.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/06-grupos-de-huespedes--matriz-cobertura.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/06-grupos-de-huespedes.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/07-cuentas-al-margen--01-pantalla-y-alta.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/07-cuentas-al-margen--02-modificar-cancelar-y-vincular.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/07-cuentas-al-margen--03-estado-de-cuenta-y-movimientos.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/07-cuentas-al-margen--04-liberadas-notas-historico-y-reportes.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/07-cuentas-al-margen--matriz-cobertura.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/07-cuentas-al-margen.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/08-ama-de-llaves--01-tablero-estados-y-filtros.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/08-ama-de-llaves--02-camaristas-en-turno.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/08-ama-de-llaves--03-asignar-reasignar-y-quitar.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/08-ama-de-llaves--04-iniciar-terminar-y-profunda.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/08-ama-de-llaves--05-asignacion-rapida.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/08-ama-de-llaves--06-huesped-y-discrepancias.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/08-ama-de-llaves--07-historial-y-bitacora.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/08-ama-de-llaves--08-reportes.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/08-ama-de-llaves--matriz-cobertura.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/08-ama-de-llaves.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/09-mantenimientos--01-consultar-y-filtrar-activos.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/09-mantenimientos--02-agregar-desde-el-modulo.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/09-mantenimientos--03-modificar-y-liberar.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/09-mantenimientos--04-operaciones-desde-rack.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/09-mantenimientos--05-historico-y-reportes.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/09-mantenimientos--matriz-cobertura.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/09-mantenimientos.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/10-gastos--01-consultar-y-filtrar.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/10-gastos--02-agregar-gasto-o-retiro.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/10-gastos--03-modificar-y-eliminar.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/10-gastos--04-reporte.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/10-gastos--matriz-cobertura.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/10-gastos.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/11-auditoria-y-cierre--01-movimientos-filtros-y-detalle.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/11-auditoria-y-cierre--02-resumenes-y-graficas.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/11-auditoria-y-cierre--03-guia-integrada.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/11-auditoria-y-cierre--04-reporte-de-auditoria.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/11-auditoria-y-cierre--05-cargo-de-rentas.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/11-auditoria-y-cierre--06-cierre-contable.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/11-auditoria-y-cierre--07-aviso-automatico.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/11-auditoria-y-cierre--matriz-cobertura.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/11-auditoria-y-cierre.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/12-facturacion--cancelar-cfdi.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/12-facturacion--clientes-receptores.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/12-facturacion--consultar-comprobantes.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/12-facturacion--factura-global.html",
+      "status": "deleted"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/12-facturacion--generar-complemento-pago.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/12-facturacion--generar-factura.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/12-facturacion--matriz-cobertura.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/12-facturacion--opciones-extras-y-regenerar-pdf.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/12-facturacion.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/13-configuracion-y-seguridad--api-y-sesiones.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/13-configuracion-y-seguridad--correo-y-layouts.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/13-configuracion-y-seguridad--cuentas-impuestos-destinos.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/13-configuracion-y-seguridad--facturacion-reportes-restaurante-licencia.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/13-configuracion-y-seguridad--general-turnos-correo.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/13-configuracion-y-seguridad--habitaciones-tarifas-limpieza.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/13-configuracion-y-seguridad--inventario-de-items.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/13-configuracion-y-seguridad--matriz-cobertura.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/13-configuracion-y-seguridad--mercado-agencias-asociados.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/13-configuracion-y-seguridad--panel-actual-y-catalogos.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/13-configuracion-y-seguridad--usuarios-roles-permisos.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/13-configuracion-y-seguridad.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/14-reportes--01-centro-de-reportes.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/14-reportes--02-reportes-por-modulo.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/14-reportes--03-filtros-vista-previa-impresion-y-exportacion.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/14-reportes--04-administracion-de-plantillas-repx.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/14-reportes--05-reportes-dinamicos-administradores.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/14-reportes--06-solucion-de-problemas.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/14-reportes--07-tickets-impresion-y-diseno.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/14-reportes--08-fichas-detalladas-de-cada-reporte.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/14-reportes--09-procedimientos-administrativos-campo-por-campo.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/14-reportes--10-reportes-y-filtros-actuales.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/14-reportes--matriz-cobertura.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/14-reportes.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/15-restaurante--01-acceso-y-rack-de-mesas.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/15-restaurante--02-cuentas-cheques-y-estados.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/15-restaurante--03-pedidos-y-comandas.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/15-restaurante--04-movimientos-y-ajustes.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/15-restaurante--05-cobro-y-cargo-a-habitacion.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/15-restaurante--06-division-traspasos-y-unificacion.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/15-restaurante--07-historial-y-supervision.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/15-restaurante--08-catalogos-y-configuracion.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/15-restaurante--09-problemas-frecuentes.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/15-restaurante--10-procedimientos-operativos-completos.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/15-restaurante--11-catalogos-procedimientos-completos.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/15-restaurante--12-procedimientos-especiales-completos.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/15-restaurante--13-buscador-y-solo-rapidos.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/15-restaurante--matriz-cobertura.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/15-restaurante.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/16-administracion-avanzada--conexion-y-soporte.html",
+      "status": "deleted"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/16-administracion-avanzada--correo-pendiente.html",
+      "status": "deleted"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/16-administracion-avanzada--factura-global-y-reporte-totalitario.html",
+      "status": "deleted"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/16-administracion-avanzada--herramientas-tecnicas.html",
+      "status": "deleted"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/16-administracion-avanzada--matriz-cobertura.html",
+      "status": "deleted"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/16-administracion-avanzada--migraciones-y-respaldo.html",
+      "status": "deleted"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/16-administracion-avanzada--modo-gerencial.html",
+      "status": "deleted"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/16-administracion-avanzada--reproceso-notas.html",
+      "status": "deleted"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/16-administracion-avanzada.html",
+      "status": "deleted"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/17-referencia--glosario.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/17-referencia--matriz-cobertura-global.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/17-referencia--preguntas-frecuentes.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/17-referencia.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/home.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/pms.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/pos-configuracion--cuentas-de-pago.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/pos-configuracion--horarios-y-listas.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/pos-configuracion--impresoras.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/pos-configuracion--platillos-e-imagenes.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/pos-configuracion--usuarios-roles-licencia.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/pos-configuracion.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/pos-reportes.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/pages/pos.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/content/search-index.json",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/index.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/maintenance/README.md",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/maintenance/changed-files-2026-10-09.json",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/maintenance/coverage.json",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/maintenance/legacy-links.json",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/maintenance/review-2026-10-09.json",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/maintenance/source-inventory.json",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/maintenance/verification-2026-10-09.json",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/manifest.webmanifest",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/offline.html",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/quality-report.json",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/README.md",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/catalog.json",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/00-guia-general--como-leer-cada-procedimiento.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/00-guia-general--convenciones.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/00-guia-general--permisos-configuracion-y-estados.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/00-guia-general--seguridad-y-buenas-practicas.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/00-guia-general--solucion-de-problemas.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/00-guia-general.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/01-inicio-y-navegacion--01-iniciar-sesion.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/01-inicio-y-navegacion--02-vista-principal-y-navegacion.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/01-inicio-y-navegacion--03-resumen-del-dia.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/01-inicio-y-navegacion--04-sesion-actualizacion-y-salida.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/01-inicio-y-navegacion--05-forecast-y-novedades.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/01-inicio-y-navegacion--flujos.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/01-inicio-y-navegacion--matriz-cobertura.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/01-inicio-y-navegacion.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/02-rack--01-entender-el-rack.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/02-rack--02-buscar-filtrar-y-pisos.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/02-rack--03-registro-directo.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/02-rack--04-reserva-de-hoy-y-grupos.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/02-rack--05-habitacion-ocupada.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/02-rack--06-limpieza-desde-rack.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/02-rack--07-mantenimiento-y-bloqueo.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/02-rack--08-menu-tres-puntos.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/02-rack--09-diseno-del-rack.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/02-rack--09-preasignaciones-y-cuentas-maestras.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/02-rack--10-acciones-superiores-y-reportes.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/02-rack--flujos.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/02-rack--matriz-cobertura.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/02-rack.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/03-disponibilidad--01-planificador-por-habitacion.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/03-disponibilidad--02-visores-del-planificador.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/03-disponibilidad--03-disponibilidad-por-tipo.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/03-disponibilidad--04-detalle-e-impresion.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/03-disponibilidad--flujos.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/03-disponibilidad--matriz-cobertura.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/03-disponibilidad.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/04-reservaciones--01-pantalla-consulta-y-filtros.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/04-reservaciones--02-crear-reservacion.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/04-reservaciones--03-modificar-cancelar-y-reactivar.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/04-reservaciones--04-estado-de-cuenta-confirmacion-y-tarjeta.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/04-reservaciones--05-notas-historico-y-trazabilidad.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/04-reservaciones--06-opciones-fechas-y-desayunos.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/04-reservaciones--matriz-cobertura.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/04-reservaciones.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/05-registros-y-caja-recepcion--01-pantalla-caja-recepcion.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/05-registros-y-caja-recepcion--02-registro-directo-caja-y-rack.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/05-registros-y-caja-recepcion--03-registro-con-reservacion-y-modificacion.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/05-registros-y-caja-recepcion--04-estado-de-cuenta.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/05-registros-y-caja-recepcion--05-movimientos-cargos-pagos-ajustes-y-traspasos.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/05-registros-y-caja-recepcion--06-dias-extras-destinos-y-cuenta-maestra.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/05-registros-y-caja-recepcion--07-checkout-cancelacion-notas-e-historico.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/05-registros-y-caja-recepcion--08-selectores-y-subdialogos.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/05-registros-y-caja-recepcion--08-traspasos-y-salida-actuales.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/05-registros-y-caja-recepcion--matriz-cobertura.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/05-registros-y-caja-recepcion.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/06-grupos-de-huespedes--01-pantalla-alta-edicion-y-cancelacion.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/06-grupos-de-huespedes--02-detalle-reservas-registros-y-cuenta-maestra.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/06-grupos-de-huespedes--03-llegada-del-grupo.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/06-grupos-de-huespedes--07-acciones-en-masa.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/06-grupos-de-huespedes--matriz-cobertura.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/06-grupos-de-huespedes.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/07-cuentas-al-margen--01-pantalla-y-alta.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/07-cuentas-al-margen--02-modificar-cancelar-y-vincular.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/07-cuentas-al-margen--03-estado-de-cuenta-y-movimientos.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/07-cuentas-al-margen--04-liberadas-notas-historico-y-reportes.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/07-cuentas-al-margen--matriz-cobertura.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/07-cuentas-al-margen.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/08-ama-de-llaves--01-tablero-estados-y-filtros.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/08-ama-de-llaves--02-camaristas-en-turno.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/08-ama-de-llaves--03-asignar-reasignar-y-quitar.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/08-ama-de-llaves--04-iniciar-terminar-y-profunda.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/08-ama-de-llaves--05-asignacion-rapida.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/08-ama-de-llaves--06-huesped-y-discrepancias.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/08-ama-de-llaves--07-historial-y-bitacora.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/08-ama-de-llaves--08-reportes.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/08-ama-de-llaves--matriz-cobertura.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/08-ama-de-llaves.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/09-mantenimientos--01-consultar-y-filtrar-activos.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/09-mantenimientos--02-agregar-desde-el-modulo.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/09-mantenimientos--03-modificar-y-liberar.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/09-mantenimientos--04-operaciones-desde-rack.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/09-mantenimientos--05-historico-y-reportes.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/09-mantenimientos--matriz-cobertura.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/09-mantenimientos.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/10-gastos--01-consultar-y-filtrar.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/10-gastos--02-agregar-gasto-o-retiro.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/10-gastos--03-modificar-y-eliminar.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/10-gastos--04-reporte.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/10-gastos--matriz-cobertura.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/10-gastos.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/11-auditoria-y-cierre--01-movimientos-filtros-y-detalle.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/11-auditoria-y-cierre--02-resumenes-y-graficas.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/11-auditoria-y-cierre--03-guia-integrada.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/11-auditoria-y-cierre--04-reporte-de-auditoria.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/11-auditoria-y-cierre--05-cargo-de-rentas.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/11-auditoria-y-cierre--06-cierre-contable.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/11-auditoria-y-cierre--07-aviso-automatico.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/11-auditoria-y-cierre--matriz-cobertura.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/11-auditoria-y-cierre.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/12-facturacion--cancelar-cfdi.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/12-facturacion--clientes-receptores.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/12-facturacion--consultar-comprobantes.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/12-facturacion--generar-complemento-pago.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/12-facturacion--generar-factura.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/12-facturacion--matriz-cobertura.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/12-facturacion--opciones-extras-y-regenerar-pdf.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/12-facturacion.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/13-configuracion-y-seguridad--api-y-sesiones.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/13-configuracion-y-seguridad--correo-y-layouts.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/13-configuracion-y-seguridad--cuentas-impuestos-destinos.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/13-configuracion-y-seguridad--facturacion-reportes-restaurante-licencia.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/13-configuracion-y-seguridad--general-turnos-correo.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/13-configuracion-y-seguridad--habitaciones-tarifas-limpieza.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/13-configuracion-y-seguridad--inventario-de-items.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/13-configuracion-y-seguridad--matriz-cobertura.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/13-configuracion-y-seguridad--mercado-agencias-asociados.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/13-configuracion-y-seguridad--panel-actual-y-catalogos.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/13-configuracion-y-seguridad--usuarios-roles-permisos.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/13-configuracion-y-seguridad.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/14-reportes--01-centro-de-reportes.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/14-reportes--02-reportes-por-modulo.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/14-reportes--03-filtros-vista-previa-impresion-y-exportacion.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/14-reportes--04-administracion-de-plantillas-repx.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/14-reportes--05-reportes-dinamicos-administradores.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/14-reportes--06-solucion-de-problemas.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/14-reportes--07-tickets-impresion-y-diseno.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/14-reportes--08-fichas-detalladas-de-cada-reporte.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/14-reportes--09-procedimientos-administrativos-campo-por-campo.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/14-reportes--10-reportes-y-filtros-actuales.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/14-reportes--matriz-cobertura.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/14-reportes.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/15-restaurante--01-acceso-y-rack-de-mesas.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/15-restaurante--02-cuentas-cheques-y-estados.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/15-restaurante--03-pedidos-y-comandas.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/15-restaurante--04-movimientos-y-ajustes.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/15-restaurante--05-cobro-y-cargo-a-habitacion.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/15-restaurante--06-division-traspasos-y-unificacion.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/15-restaurante--07-historial-y-supervision.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/15-restaurante--08-catalogos-y-configuracion.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/15-restaurante--09-problemas-frecuentes.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/15-restaurante--10-procedimientos-operativos-completos.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/15-restaurante--11-catalogos-procedimientos-completos.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/15-restaurante--12-procedimientos-especiales-completos.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/15-restaurante--13-buscador-y-solo-rapidos.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/15-restaurante--matriz-cobertura.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/15-restaurante.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/17-referencia--glosario.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/17-referencia--matriz-cobertura-global.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/17-referencia--preguntas-frecuentes.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/17-referencia.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/home.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/pms.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/pos-configuracion--cuentas-de-pago.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/pos-configuracion--horarios-y-listas.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/pos-configuracion--impresoras.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/pos-configuracion--platillos-e-imagenes.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/pos-configuracion--usuarios-roles-licencia.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/pos-configuracion.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/pos-reportes.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sources/pages/pos.html",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/sw.js",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/tools/build_local.py",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/tools/build_manual.py",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/tools/check_updates.py",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/tools/source_model.py",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/tools/test_check_updates.py",
+      "status": "new"
+    },
+    {
+      "path": "SHEndevour.WebManual/tools/validate_manual.py",
+      "status": "modified"
+    },
+    {
+      "path": "SHEndevour.WebManual/validation-report.json",
+      "status": "modified"
+    }
+  ]
+}

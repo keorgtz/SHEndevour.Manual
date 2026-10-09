@@ -1,7 +1,7 @@
 "use strict";
 
 const CACHE_PREFIX = "she-webmanual-";
-const CACHE_NAME = `${CACHE_PREFIX}d47a3a94333e`;
+const CACHE_NAME = `${CACHE_PREFIX}8c17d480c9af`;
 const PRECACHE = [
   "./",
   "index.html",
@@ -10,16 +10,17 @@ const PRECACHE = [
   "assets/css/app.css",
   "assets/js/app.js",
   "assets/version.json",
-  "assets/icons/favicon-32.png",
+  "content/catalog.json",
+  "content/search-index.json",
   "assets/icons/apple-touch-icon-180.png",
+  "assets/icons/brand-black.png",
+  "assets/icons/favicon-32.png",
   "assets/icons/icon-192.png",
   "assets/icons/icon-512.png",
   "assets/icons/maskable-192.png",
   "assets/icons/maskable-512.png",
-  "assets/icons/brand-black.png",
-  "content/catalog.json",
-  "content/search-index.json",
   "content/pages/home.html",
+  "content/pages/pms.html",
   "content/pages/00-guia-general.html",
   "content/pages/00-guia-general--convenciones.html",
   "content/pages/00-guia-general--como-leer-cada-procedimiento.html",
@@ -33,6 +34,7 @@ const PRECACHE = [
   "content/pages/01-inicio-y-navegacion--04-sesion-actualizacion-y-salida.html",
   "content/pages/01-inicio-y-navegacion--flujos.html",
   "content/pages/01-inicio-y-navegacion--matriz-cobertura.html",
+  "content/pages/01-inicio-y-navegacion--05-forecast-y-novedades.html",
   "content/pages/02-rack.html",
   "content/pages/02-rack--01-entender-el-rack.html",
   "content/pages/02-rack--02-buscar-filtrar-y-pisos.html",
@@ -46,6 +48,7 @@ const PRECACHE = [
   "content/pages/02-rack--10-acciones-superiores-y-reportes.html",
   "content/pages/02-rack--flujos.html",
   "content/pages/02-rack--matriz-cobertura.html",
+  "content/pages/02-rack--09-preasignaciones-y-cuentas-maestras.html",
   "content/pages/03-disponibilidad.html",
   "content/pages/03-disponibilidad--01-planificador-por-habitacion.html",
   "content/pages/03-disponibilidad--02-visores-del-planificador.html",
@@ -60,6 +63,7 @@ const PRECACHE = [
   "content/pages/04-reservaciones--04-estado-de-cuenta-confirmacion-y-tarjeta.html",
   "content/pages/04-reservaciones--05-notas-historico-y-trazabilidad.html",
   "content/pages/04-reservaciones--matriz-cobertura.html",
+  "content/pages/04-reservaciones--06-opciones-fechas-y-desayunos.html",
   "content/pages/05-registros-y-caja-recepcion.html",
   "content/pages/05-registros-y-caja-recepcion--01-pantalla-caja-recepcion.html",
   "content/pages/05-registros-y-caja-recepcion--02-registro-directo-caja-y-rack.html",
@@ -70,11 +74,13 @@ const PRECACHE = [
   "content/pages/05-registros-y-caja-recepcion--07-checkout-cancelacion-notas-e-historico.html",
   "content/pages/05-registros-y-caja-recepcion--08-selectores-y-subdialogos.html",
   "content/pages/05-registros-y-caja-recepcion--matriz-cobertura.html",
+  "content/pages/05-registros-y-caja-recepcion--08-traspasos-y-salida-actuales.html",
   "content/pages/06-grupos-de-huespedes.html",
   "content/pages/06-grupos-de-huespedes--01-pantalla-alta-edicion-y-cancelacion.html",
   "content/pages/06-grupos-de-huespedes--02-detalle-reservas-registros-y-cuenta-maestra.html",
   "content/pages/06-grupos-de-huespedes--03-llegada-del-grupo.html",
   "content/pages/06-grupos-de-huespedes--matriz-cobertura.html",
+  "content/pages/06-grupos-de-huespedes--07-acciones-en-masa.html",
   "content/pages/07-cuentas-al-margen.html",
   "content/pages/07-cuentas-al-margen--01-pantalla-y-alta.html",
   "content/pages/07-cuentas-al-margen--02-modificar-cancelar-y-vincular.html",
@@ -120,6 +126,7 @@ const PRECACHE = [
   "content/pages/12-facturacion--generar-complemento-pago.html",
   "content/pages/12-facturacion--cancelar-cfdi.html",
   "content/pages/12-facturacion--matriz-cobertura.html",
+  "content/pages/12-facturacion--opciones-extras-y-regenerar-pdf.html",
   "content/pages/13-configuracion-y-seguridad.html",
   "content/pages/13-configuracion-y-seguridad--general-turnos-correo.html",
   "content/pages/13-configuracion-y-seguridad--usuarios-roles-permisos.html",
@@ -128,6 +135,10 @@ const PRECACHE = [
   "content/pages/13-configuracion-y-seguridad--mercado-agencias-asociados.html",
   "content/pages/13-configuracion-y-seguridad--facturacion-reportes-restaurante-licencia.html",
   "content/pages/13-configuracion-y-seguridad--matriz-cobertura.html",
+  "content/pages/13-configuracion-y-seguridad--panel-actual-y-catalogos.html",
+  "content/pages/13-configuracion-y-seguridad--api-y-sesiones.html",
+  "content/pages/13-configuracion-y-seguridad--correo-y-layouts.html",
+  "content/pages/13-configuracion-y-seguridad--inventario-de-items.html",
   "content/pages/14-reportes.html",
   "content/pages/14-reportes--01-centro-de-reportes.html",
   "content/pages/14-reportes--02-reportes-por-modulo.html",
@@ -139,6 +150,12 @@ const PRECACHE = [
   "content/pages/14-reportes--08-fichas-detalladas-de-cada-reporte.html",
   "content/pages/14-reportes--09-procedimientos-administrativos-campo-por-campo.html",
   "content/pages/14-reportes--matriz-cobertura.html",
+  "content/pages/14-reportes--10-reportes-y-filtros-actuales.html",
+  "content/pages/17-referencia.html",
+  "content/pages/17-referencia--glosario.html",
+  "content/pages/17-referencia--preguntas-frecuentes.html",
+  "content/pages/17-referencia--matriz-cobertura-global.html",
+  "content/pages/pos.html",
   "content/pages/15-restaurante.html",
   "content/pages/15-restaurante--01-acceso-y-rack-de-mesas.html",
   "content/pages/15-restaurante--02-cuentas-cheques-y-estados.html",
@@ -153,10 +170,14 @@ const PRECACHE = [
   "content/pages/15-restaurante--11-catalogos-procedimientos-completos.html",
   "content/pages/15-restaurante--12-procedimientos-especiales-completos.html",
   "content/pages/15-restaurante--matriz-cobertura.html",
-  "content/pages/17-referencia.html",
-  "content/pages/17-referencia--glosario.html",
-  "content/pages/17-referencia--preguntas-frecuentes.html",
-  "content/pages/17-referencia--matriz-cobertura-global.html"
+  "content/pages/15-restaurante--13-buscador-y-solo-rapidos.html",
+  "content/pages/pos-configuracion.html",
+  "content/pages/pos-configuracion--horarios-y-listas.html",
+  "content/pages/pos-configuracion--impresoras.html",
+  "content/pages/pos-configuracion--cuentas-de-pago.html",
+  "content/pages/pos-configuracion--usuarios-roles-licencia.html",
+  "content/pages/pos-configuracion--platillos-e-imagenes.html",
+  "content/pages/pos-reportes.html"
 ];
 
 const asUrl = (path) => new URL(path, self.location.href).href;
@@ -184,7 +205,7 @@ self.addEventListener("activate", (event) => {
 
 self.addEventListener("message", (event) => {
   if (event.data?.type === "SKIP_WAITING") self.skipWaiting();
-  if (event.data?.type === "GET_VERSION") event.source?.postMessage({ type: "VERSION", version: "d47a3a94333e" });
+  if (event.data?.type === "GET_VERSION") event.source?.postMessage({ type: "VERSION", version: "8c17d480c9af" });
 });
 
 self.addEventListener("fetch", (event) => {

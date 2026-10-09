@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Manual de usuario de EndevourPMS",
+  "name": "Manual de Endevour PMS y Endevour POS",
   "short_name": "Endevour Manual",
-  "description": "Manual operativo completo de EndevourPMS, disponible también sin conexión.",
+  "description": "Manual operativo de Endevour PMS y Endevour POS, disponible también sin conexión.",
   "lang": "es-MX",
   "dir": "ltr",
   "start_url": "./#/",
@@ -40,49 +40,13 @@
   ],
   "shortcuts": [
     {
-      "name": "Rack",
-      "short_name": "Rack",
-      "url": "./#/02-rack",
-      "icons": [
-        {
-          "src": "assets/icons/icon-192.png",
-          "sizes": "192x192"
-        }
-      ]
+      "name": "Endevour PMS",
+      "url": "./#/pms"
     },
     {
-      "name": "Reservaciones",
-      "short_name": "Reservas",
-      "url": "./#/04-reservaciones",
-      "icons": [
-        {
-          "src": "assets/icons/icon-192.png",
-          "sizes": "192x192"
-        }
-      ]
-    },
-    {
-      "name": "Caja Recepción",
-      "short_name": "Caja",
-      "url": "./#/05-registros-y-caja-recepcion",
-      "icons": [
-        {
-          "src": "assets/icons/icon-192.png",
-          "sizes": "192x192"
-        }
-      ]
-    },
-    {
-      "name": "Referencia",
-      "short_name": "Referencia",
-      "url": "./#/17-referencia",
-      "icons": [
-        {
-          "src": "assets/icons/icon-192.png",
-          "sizes": "192x192"
-        }
-      ]
+      "name": "Endevour POS",
+      "url": "./#/pos"
     }
   ],
-  "version": "d47a3a94333e"
+  "version": "8c17d480c9af"
 }

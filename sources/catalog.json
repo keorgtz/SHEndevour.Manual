@@ -1,0 +1,2121 @@
+{
+  "schemaVersion": 1,
+  "modules": [
+    {
+      "id": "pms",
+      "title": "Endevour PMS",
+      "product": "pms",
+      "number": "PMS",
+      "accent": "blue",
+      "route": "pms",
+      "pages": [
+        {
+          "route": "pms",
+          "title": "Manual de Endevour PMS"
+        }
+      ]
+    },
+    {
+      "id": "00-guia-general",
+      "number": "00",
+      "title": "Guía general",
+      "route": "00-guia-general",
+      "accent": "blue",
+      "pages": [
+        {
+          "route": "00-guia-general",
+          "title": "Guía general"
+        },
+        {
+          "route": "00-guia-general/convenciones",
+          "title": "Convenciones del manual"
+        },
+        {
+          "route": "00-guia-general/como-leer-cada-procedimiento",
+          "title": "Cómo leer cada procedimiento"
+        },
+        {
+          "route": "00-guia-general/permisos-configuracion-y-estados",
+          "title": "Permisos, configuración y estados"
+        },
+        {
+          "route": "00-guia-general/seguridad-y-buenas-practicas",
+          "title": "Seguridad y buenas prácticas"
+        },
+        {
+          "route": "00-guia-general/solucion-de-problemas",
+          "title": "Solución de problemas comunes"
+        }
+      ],
+      "product": "shared"
+    },
+    {
+      "id": "01-inicio-y-navegacion",
+      "number": "01",
+      "title": "Inicio y navegación",
+      "route": "01-inicio-y-navegacion",
+      "accent": "indigo",
+      "pages": [
+        {
+          "route": "01-inicio-y-navegacion",
+          "title": "Inicio, sesión y Vista Principal"
+        },
+        {
+          "route": "01-inicio-y-navegacion/01-iniciar-sesion",
+          "title": "Iniciar sesión y seleccionar turno"
+        },
+        {
+          "route": "01-inicio-y-navegacion/02-vista-principal-y-navegacion",
+          "title": "Vista Principal y navegación"
+        },
+        {
+          "route": "01-inicio-y-navegacion/03-resumen-del-dia",
+          "title": "Resumen del Día"
+        },
+        {
+          "route": "01-inicio-y-navegacion/04-sesion-actualizacion-y-salida",
+          "title": "Actualizar, cerrar sesión y salir"
+        },
+        {
+          "route": "01-inicio-y-navegacion/flujos",
+          "title": "Flujos rápidos de Inicio"
+        },
+        {
+          "route": "01-inicio-y-navegacion/matriz-cobertura",
+          "title": "Matriz de cobertura — Inicio y navegación"
+        },
+        {
+          "route": "01-inicio-y-navegacion/05-forecast-y-novedades",
+          "title": "Forecast, ocupación y novedades de PMS"
+        }
+      ],
+      "product": "pms"
+    },
+    {
+      "id": "02-rack",
+      "number": "02",
+      "title": "Rack",
+      "route": "02-rack",
+      "accent": "sky",
+      "pages": [
+        {
+          "route": "02-rack",
+          "title": "Rack de Habitaciones"
+        },
+        {
+          "route": "02-rack/01-entender-el-rack",
+          "title": "Entender el Rack, sus tarjetas y estados"
+        },
+        {
+          "route": "02-rack/02-buscar-filtrar-y-pisos",
+          "title": "Buscar, filtrar y cambiar de piso o zona"
+        },
+        {
+          "route": "02-rack/03-registro-directo",
+          "title": "Registrar un huésped directo desde el Rack"
+        },
+        {
+          "route": "02-rack/04-reserva-de-hoy-y-grupos",
+          "title": "Registrar una reserva de hoy o un grupo"
+        },
+        {
+          "route": "02-rack/05-habitacion-ocupada",
+          "title": "Habitación ocupada: estado de cuenta y modificación"
+        },
+        {
+          "route": "02-rack/06-limpieza-desde-rack",
+          "title": "Habitación sucia y funciones de limpieza"
+        },
+        {
+          "route": "02-rack/07-mantenimiento-y-bloqueo",
+          "title": "Mantenimiento, bloqueo y liberación"
+        },
+        {
+          "route": "02-rack/08-menu-tres-puntos",
+          "title": "Menú de tres puntos y reactivación"
+        },
+        {
+          "route": "02-rack/09-diseno-del-rack",
+          "title": "Diseño del Rack y cambios masivos"
+        },
+        {
+          "route": "02-rack/10-acciones-superiores-y-reportes",
+          "title": "Camaristas, asignación rápida y reportes"
+        },
+        {
+          "route": "02-rack/flujos",
+          "title": "Flujos del Rack"
+        },
+        {
+          "route": "02-rack/matriz-cobertura",
+          "title": "Matriz de cobertura — Rack"
+        },
+        {
+          "route": "02-rack/09-preasignaciones-y-cuentas-maestras",
+          "title": "Preasignaciones, cuentas maestras y accesos del Rack"
+        }
+      ],
+      "product": "pms"
+    },
+    {
+      "id": "03-disponibilidad",
+      "number": "03",
+      "title": "Disponibilidad",
+      "route": "03-disponibilidad",
+      "accent": "cyan",
+      "pages": [
+        {
+          "route": "03-disponibilidad",
+          "title": "Disponibilidad"
+        },
+        {
+          "route": "03-disponibilidad/01-planificador-por-habitacion",
+          "title": "Planificador Por Habitación"
+        },
+        {
+          "route": "03-disponibilidad/02-visores-del-planificador",
+          "title": "Visores del planificador"
+        },
+        {
+          "route": "03-disponibilidad/03-disponibilidad-por-tipo",
+          "title": "Disponibilidad Por Tipo"
+        },
+        {
+          "route": "03-disponibilidad/04-detalle-e-impresion",
+          "title": "Detalle por celda e impresión"
+        },
+        {
+          "route": "03-disponibilidad/flujos",
+          "title": "Flujos de Disponibilidad"
+        },
+        {
+          "route": "03-disponibilidad/matriz-cobertura",
+          "title": "Matriz de cobertura — Disponibilidad"
+        }
+      ],
+      "product": "pms"
+    },
+    {
+      "id": "04-reservaciones",
+      "number": "04",
+      "title": "Reservaciones",
+      "route": "04-reservaciones",
+      "accent": "violet",
+      "pages": [
+        {
+          "route": "04-reservaciones",
+          "title": "Reservaciones"
+        },
+        {
+          "route": "04-reservaciones/01-pantalla-consulta-y-filtros",
+          "title": "Pantalla, consulta y filtros"
+        },
+        {
+          "route": "04-reservaciones/02-crear-reservacion",
+          "title": "Crear una reservación"
+        },
+        {
+          "route": "04-reservaciones/03-modificar-cancelar-y-reactivar",
+          "title": "Modificar, cancelar y reactivar"
+        },
+        {
+          "route": "04-reservaciones/04-estado-de-cuenta-confirmacion-y-tarjeta",
+          "title": "Estado de cuenta, confirmación y tarjeta"
+        },
+        {
+          "route": "04-reservaciones/05-notas-historico-y-trazabilidad",
+          "title": "Notas, histórico y trazabilidad"
+        },
+        {
+          "route": "04-reservaciones/matriz-cobertura",
+          "title": "Matriz de cobertura — Reservaciones"
+        },
+        {
+          "route": "04-reservaciones/06-opciones-fechas-y-desayunos",
+          "title": "Opciones, cierre de fechas y desayunos"
+        }
+      ],
+      "product": "pms"
+    },
+    {
+      "id": "05-registros-y-caja-recepcion",
+      "number": "05",
+      "title": "Registros y Caja Recepción",
+      "route": "05-registros-y-caja-recepcion",
+      "accent": "teal",
+      "pages": [
+        {
+          "route": "05-registros-y-caja-recepcion",
+          "title": "Registros y Caja Recepción"
+        },
+        {
+          "route": "05-registros-y-caja-recepcion/01-pantalla-caja-recepcion",
+          "title": "Pantalla Caja Recepción"
+        },
+        {
+          "route": "05-registros-y-caja-recepcion/02-registro-directo-caja-y-rack",
+          "title": "Registro directo desde Caja y Rack"
+        },
+        {
+          "route": "05-registros-y-caja-recepcion/03-registro-con-reservacion-y-modificacion",
+          "title": "Registro con reservación y modificación"
+        },
+        {
+          "route": "05-registros-y-caja-recepcion/04-estado-de-cuenta",
+          "title": "Estado de cuenta"
+        },
+        {
+          "route": "05-registros-y-caja-recepcion/05-movimientos-cargos-pagos-ajustes-y-traspasos",
+          "title": "Cargos, pagos, ajustes y traspasos"
+        },
+        {
+          "route": "05-registros-y-caja-recepcion/06-dias-extras-destinos-y-cuenta-maestra",
+          "title": "Días, cargos extras, destinos y cuenta maestra"
+        },
+        {
+          "route": "05-registros-y-caja-recepcion/07-checkout-cancelacion-notas-e-historico",
+          "title": "Checkout, cancelación, reactivación, notas e histórico"
+        },
+        {
+          "route": "05-registros-y-caja-recepcion/08-selectores-y-subdialogos",
+          "title": "Selectores y subdiálogos compartidos"
+        },
+        {
+          "route": "05-registros-y-caja-recepcion/matriz-cobertura",
+          "title": "Matriz de cobertura — Registros y Caja Recepción"
+        },
+        {
+          "route": "05-registros-y-caja-recepcion/08-traspasos-y-salida-actuales",
+          "title": "Traspasos y salida: controles actuales"
+        }
+      ],
+      "product": "pms"
+    },
+    {
+      "id": "06-grupos-de-huespedes",
+      "number": "06",
+      "title": "Grupos de huéspedes",
+      "route": "06-grupos-de-huespedes",
+      "accent": "mint",
+      "pages": [
+        {
+          "route": "06-grupos-de-huespedes",
+          "title": "Grupos de huéspedes"
+        },
+        {
+          "route": "06-grupos-de-huespedes/01-pantalla-alta-edicion-y-cancelacion",
+          "title": "Pantalla, alta, edición y cancelación"
+        },
+        {
+          "route": "06-grupos-de-huespedes/02-detalle-reservas-registros-y-cuenta-maestra",
+          "title": "Detalle, reservas, registros y cuenta maestra"
+        },
+        {
+          "route": "06-grupos-de-huespedes/03-llegada-del-grupo",
+          "title": "Llegada del grupo"
+        },
+        {
+          "route": "06-grupos-de-huespedes/matriz-cobertura",
+          "title": "Matriz de cobertura — Grupos"
+        },
+        {
+          "route": "06-grupos-de-huespedes/07-acciones-en-masa",
+          "title": "Grupos: selección y acciones en masa"
+        }
+      ],
+      "product": "pms"
+    },
+    {
+      "id": "07-cuentas-al-margen",
+      "number": "07",
+      "title": "Cuentas al margen",
+      "route": "07-cuentas-al-margen",
+      "accent": "orange",
+      "pages": [
+        {
+          "route": "07-cuentas-al-margen",
+          "title": "Cuentas al Margen"
+        },
+        {
+          "route": "07-cuentas-al-margen/01-pantalla-y-alta",
+          "title": "Pantalla y alta"
+        },
+        {
+          "route": "07-cuentas-al-margen/02-modificar-cancelar-y-vincular",
+          "title": "Modificar, cancelar y vincular"
+        },
+        {
+          "route": "07-cuentas-al-margen/03-estado-de-cuenta-y-movimientos",
+          "title": "Estado de cuenta y movimientos"
+        },
+        {
+          "route": "07-cuentas-al-margen/04-liberadas-notas-historico-y-reportes",
+          "title": "Liberadas, notas, histórico y reportes"
+        },
+        {
+          "route": "07-cuentas-al-margen/matriz-cobertura",
+          "title": "Matriz de cobertura — Cuentas al Margen"
+        }
+      ],
+      "product": "pms"
+    },
+    {
+      "id": "08-ama-de-llaves",
+      "number": "08",
+      "title": "Ama de llaves",
+      "route": "08-ama-de-llaves",
+      "accent": "green",
+      "pages": [
+        {
+          "route": "08-ama-de-llaves",
+          "title": "Ama de Llaves"
+        },
+        {
+          "route": "08-ama-de-llaves/01-tablero-estados-y-filtros",
+          "title": "Tablero, estados, tarjetas y filtros"
+        },
+        {
+          "route": "08-ama-de-llaves/02-camaristas-en-turno",
+          "title": "Seleccionar camaristas en turno"
+        },
+        {
+          "route": "08-ama-de-llaves/03-asignar-reasignar-y-quitar",
+          "title": "Asignar, reasignar y quitar una asignación"
+        },
+        {
+          "route": "08-ama-de-llaves/04-iniciar-terminar-y-profunda",
+          "title": "Comenzar, terminar y convertir a limpieza profunda"
+        },
+        {
+          "route": "08-ama-de-llaves/05-asignacion-rapida",
+          "title": "Asignación rápida manual y automática"
+        },
+        {
+          "route": "08-ama-de-llaves/06-huesped-y-discrepancias",
+          "title": "Consultar huésped y resolver discrepancias"
+        },
+        {
+          "route": "08-ama-de-llaves/07-historial-y-bitacora",
+          "title": "Historial de limpiezas y bitácora"
+        },
+        {
+          "route": "08-ama-de-llaves/08-reportes",
+          "title": "Reportes de Ama de Llaves"
+        },
+        {
+          "route": "08-ama-de-llaves/matriz-cobertura",
+          "title": "Matriz de cobertura — Ama de Llaves"
+        }
+      ],
+      "product": "pms"
+    },
+    {
+      "id": "09-mantenimientos",
+      "number": "09",
+      "title": "Mantenimientos",
+      "route": "09-mantenimientos",
+      "accent": "purple",
+      "pages": [
+        {
+          "route": "09-mantenimientos",
+          "title": "Mantenimientos"
+        },
+        {
+          "route": "09-mantenimientos/01-consultar-y-filtrar-activos",
+          "title": "Consultar y filtrar mantenimientos activos"
+        },
+        {
+          "route": "09-mantenimientos/02-agregar-desde-el-modulo",
+          "title": "Agregar desde el módulo Mantenimientos"
+        },
+        {
+          "route": "09-mantenimientos/03-modificar-y-liberar",
+          "title": "Modificar y liberar"
+        },
+        {
+          "route": "09-mantenimientos/04-operaciones-desde-rack",
+          "title": "Agregar, editar y liberar desde el Rack"
+        },
+        {
+          "route": "09-mantenimientos/05-historico-y-reportes",
+          "title": "Histórico y reportes"
+        },
+        {
+          "route": "09-mantenimientos/matriz-cobertura",
+          "title": "Matriz de cobertura — Mantenimientos"
+        }
+      ],
+      "product": "pms"
+    },
+    {
+      "id": "10-gastos",
+      "number": "10",
+      "title": "Gastos",
+      "route": "10-gastos",
+      "accent": "gold",
+      "pages": [
+        {
+          "route": "10-gastos",
+          "title": "Gastos y Retiros"
+        },
+        {
+          "route": "10-gastos/01-consultar-y-filtrar",
+          "title": "Consultar, buscar, filtrar y visibilidad por rol"
+        },
+        {
+          "route": "10-gastos/02-agregar-gasto-o-retiro",
+          "title": "Agregar un gasto o retiro"
+        },
+        {
+          "route": "10-gastos/03-modificar-y-eliminar",
+          "title": "Modificar y eliminar"
+        },
+        {
+          "route": "10-gastos/04-reporte",
+          "title": "Generar el reporte"
+        },
+        {
+          "route": "10-gastos/matriz-cobertura",
+          "title": "Matriz de cobertura — Gastos y Retiros"
+        }
+      ],
+      "product": "pms"
+    },
+    {
+      "id": "11-auditoria-y-cierre",
+      "number": "11",
+      "title": "Auditoría y cierre",
+      "route": "11-auditoria-y-cierre",
+      "accent": "coral",
+      "pages": [
+        {
+          "route": "11-auditoria-y-cierre",
+          "title": "Auditoría y Cierre Contable"
+        },
+        {
+          "route": "11-auditoria-y-cierre/01-movimientos-filtros-y-detalle",
+          "title": "Movimientos, filtros, agrupaciones y detalle"
+        },
+        {
+          "route": "11-auditoria-y-cierre/02-resumenes-y-graficas",
+          "title": "Resúmenes por cuenta, por grupo y gráficas"
+        },
+        {
+          "route": "11-auditoria-y-cierre/03-guia-integrada",
+          "title": "Guía integrada de Auditoría"
+        },
+        {
+          "route": "11-auditoria-y-cierre/04-reporte-de-auditoria",
+          "title": "Reporte de Auditoría"
+        },
+        {
+          "route": "11-auditoria-y-cierre/05-cargo-de-rentas",
+          "title": "Cargo de Rentas"
+        },
+        {
+          "route": "11-auditoria-y-cierre/06-cierre-contable",
+          "title": "Cierre Contable y verificación de usuario"
+        },
+        {
+          "route": "11-auditoria-y-cierre/07-aviso-automatico",
+          "title": "Aviso automático de cierre pendiente"
+        },
+        {
+          "route": "11-auditoria-y-cierre/matriz-cobertura",
+          "title": "Matriz de cobertura — Auditoría y Cierre"
+        }
+      ],
+      "product": "pms"
+    },
+    {
+      "id": "12-facturacion",
+      "number": "12",
+      "title": "Facturación",
+      "route": "12-facturacion",
+      "accent": "blue",
+      "pages": [
+        {
+          "route": "12-facturacion",
+          "title": "Facturación"
+        },
+        {
+          "route": "12-facturacion/consultar-comprobantes",
+          "title": "Consultar y administrar comprobantes"
+        },
+        {
+          "route": "12-facturacion/clientes-receptores",
+          "title": "Clientes o receptores fiscales"
+        },
+        {
+          "route": "12-facturacion/generar-factura",
+          "title": "Generar una factura"
+        },
+        {
+          "route": "12-facturacion/generar-complemento-pago",
+          "title": "Generar complemento de pago"
+        },
+        {
+          "route": "12-facturacion/cancelar-cfdi",
+          "title": "Cancelar un CFDI"
+        },
+        {
+          "route": "12-facturacion/matriz-cobertura",
+          "title": "Matriz de cobertura de Facturación"
+        },
+        {
+          "route": "12-facturacion/opciones-extras-y-regenerar-pdf",
+          "title": "Opciones Extras de CFDI y regenerar PDF"
+        }
+      ],
+      "product": "pms"
+    },
+    {
+      "id": "13-configuracion-y-seguridad",
+      "number": "13",
+      "title": "Configuración y seguridad",
+      "route": "13-configuracion-y-seguridad",
+      "accent": "indigo",
+      "pages": [
+        {
+          "route": "13-configuracion-y-seguridad",
+          "title": "Configuración y seguridad"
+        },
+        {
+          "route": "13-configuracion-y-seguridad/general-turnos-correo",
+          "title": "Configuración general, disponibilidad, correo y turnos"
+        },
+        {
+          "route": "13-configuracion-y-seguridad/usuarios-roles-permisos",
+          "title": "Usuarios, roles y permisos"
+        },
+        {
+          "route": "13-configuracion-y-seguridad/habitaciones-tarifas-limpieza",
+          "title": "Habitaciones, tipos, tarifas y tiempos de limpieza"
+        },
+        {
+          "route": "13-configuracion-y-seguridad/cuentas-impuestos-destinos",
+          "title": "Grupos, cuentas, impuestos y destinos de cargo"
+        },
+        {
+          "route": "13-configuracion-y-seguridad/mercado-agencias-asociados",
+          "title": "Mercado, agencias, crédito y asociados de negocio"
+        },
+        {
+          "route": "13-configuracion-y-seguridad/facturacion-reportes-restaurante-licencia",
+          "title": "Parámetros de facturación, reportes, restaurante y licencia"
+        },
+        {
+          "route": "13-configuracion-y-seguridad/matriz-cobertura",
+          "title": "Matriz de cobertura de Configuración y seguridad"
+        },
+        {
+          "route": "13-configuracion-y-seguridad/panel-actual-y-catalogos",
+          "title": "Panel actual y catálogos de PMS"
+        },
+        {
+          "route": "13-configuracion-y-seguridad/api-y-sesiones",
+          "title": "Configuración API y Sesiones Activas"
+        },
+        {
+          "route": "13-configuracion-y-seguridad/correo-y-layouts",
+          "title": "Correo empresarial y layouts"
+        },
+        {
+          "route": "13-configuracion-y-seguridad/inventario-de-items",
+          "title": "Inventario de items por habitación"
+        }
+      ],
+      "product": "pms"
+    },
+    {
+      "id": "14-reportes",
+      "number": "14",
+      "title": "Reportes",
+      "route": "14-reportes",
+      "accent": "sky",
+      "pages": [
+        {
+          "route": "14-reportes",
+          "title": "Reportes de EndevourPMS"
+        },
+        {
+          "route": "14-reportes/01-centro-de-reportes",
+          "title": "Centro de Reportes del Rack"
+        },
+        {
+          "route": "14-reportes/02-reportes-por-modulo",
+          "title": "Reportes desde cada módulo"
+        },
+        {
+          "route": "14-reportes/03-filtros-vista-previa-impresion-y-exportacion",
+          "title": "Filtros, vista previa, impresión y exportación"
+        },
+        {
+          "route": "14-reportes/04-administracion-de-plantillas-repx",
+          "title": "Administración de plantillas .repx"
+        },
+        {
+          "route": "14-reportes/05-reportes-dinamicos-administradores",
+          "title": "Reportes dinámicos"
+        },
+        {
+          "route": "14-reportes/06-solucion-de-problemas",
+          "title": "Solución de problemas de reportes"
+        },
+        {
+          "route": "14-reportes/07-tickets-impresion-y-diseno",
+          "title": "Tickets: impresión, vista previa y diseño"
+        },
+        {
+          "route": "14-reportes/08-fichas-detalladas-de-cada-reporte",
+          "title": "Fichas detalladas de cada reporte operativo"
+        },
+        {
+          "route": "14-reportes/09-procedimientos-administrativos-campo-por-campo",
+          "title": "Procedimientos administrativos de reportes, campo por campo"
+        },
+        {
+          "route": "14-reportes/matriz-cobertura",
+          "title": "Matriz de cobertura técnica y funcional"
+        },
+        {
+          "route": "14-reportes/10-reportes-y-filtros-actuales",
+          "title": "Reportes y filtros actuales de PMS"
+        }
+      ],
+      "product": "pms"
+    },
+    {
+      "id": "17-referencia",
+      "number": "17",
+      "title": "Referencia",
+      "route": "17-referencia",
+      "accent": "violet",
+      "pages": [
+        {
+          "route": "17-referencia",
+          "title": "Referencia rápida"
+        },
+        {
+          "route": "17-referencia/glosario",
+          "title": "Glosario operativo"
+        },
+        {
+          "route": "17-referencia/preguntas-frecuentes",
+          "title": "Preguntas frecuentes"
+        },
+        {
+          "route": "17-referencia/matriz-cobertura-global",
+          "title": "Matriz global de cobertura"
+        }
+      ],
+      "product": "pms"
+    },
+    {
+      "id": "pos",
+      "title": "Endevour POS",
+      "product": "pos",
+      "number": "POS",
+      "accent": "green",
+      "route": "pos",
+      "pages": [
+        {
+          "route": "pos",
+          "title": "Manual de Endevour POS"
+        }
+      ]
+    },
+    {
+      "id": "15-restaurante",
+      "number": "15",
+      "title": "Restaurante",
+      "route": "15-restaurante",
+      "accent": "orange",
+      "pages": [
+        {
+          "route": "15-restaurante",
+          "title": "Manual de usuario — Restaurante (Endevour POS)"
+        },
+        {
+          "route": "15-restaurante/01-acceso-y-rack-de-mesas",
+          "title": "Acceso, ventana principal y rack de mesas"
+        },
+        {
+          "route": "15-restaurante/02-cuentas-cheques-y-estados",
+          "title": "Cuentas, cheques y estado de cuenta"
+        },
+        {
+          "route": "15-restaurante/03-pedidos-y-comandas",
+          "title": "Pedidos y comandas"
+        },
+        {
+          "route": "15-restaurante/04-movimientos-y-ajustes",
+          "title": "Servicios, propinas, ajustes y cancelaciones"
+        },
+        {
+          "route": "15-restaurante/05-cobro-y-cargo-a-habitacion",
+          "title": "Cobro, pagos y cargo a habitación"
+        },
+        {
+          "route": "15-restaurante/06-division-traspasos-y-unificacion",
+          "title": "Reasignar, dividir, traspasar y unificar"
+        },
+        {
+          "route": "15-restaurante/07-historial-y-supervision",
+          "title": "Historial, reactivación y supervisión"
+        },
+        {
+          "route": "15-restaurante/08-catalogos-y-configuracion",
+          "title": "Catálogos y configuración de Restaurante"
+        },
+        {
+          "route": "15-restaurante/09-problemas-frecuentes",
+          "title": "Problemas frecuentes y operación segura"
+        },
+        {
+          "route": "15-restaurante/10-procedimientos-operativos-completos",
+          "title": "Procedimientos operativos completos de Restaurante"
+        },
+        {
+          "route": "15-restaurante/11-catalogos-procedimientos-completos",
+          "title": "Catálogos de Restaurante: procedimientos completos"
+        },
+        {
+          "route": "15-restaurante/12-procedimientos-especiales-completos",
+          "title": "Procedimientos especiales de Restaurante"
+        },
+        {
+          "route": "15-restaurante/matriz-cobertura",
+          "title": "Matriz de cobertura — Restaurante"
+        },
+        {
+          "route": "15-restaurante/13-buscador-y-solo-rapidos",
+          "title": "Buscador Global y vista Solo rápidos"
+        }
+      ],
+      "product": "pos"
+    },
+    {
+      "id": "pos-configuracion",
+      "title": "Configuración de POS",
+      "product": "pos",
+      "number": "CFG",
+      "accent": "green",
+      "route": "pos-configuracion",
+      "pages": [
+        {
+          "route": "pos-configuracion",
+          "title": "Configuración de Endevour POS"
+        },
+        {
+          "route": "pos-configuracion/horarios-y-listas",
+          "title": "Horarios y listas de platillos"
+        },
+        {
+          "route": "pos-configuracion/impresoras",
+          "title": "Configurar impresoras de POS"
+        },
+        {
+          "route": "pos-configuracion/cuentas-de-pago",
+          "title": "Cuentas de Pago para cobrar"
+        },
+        {
+          "route": "pos-configuracion/usuarios-roles-licencia",
+          "title": "Usuarios, roles, permisos y licencia de POS"
+        },
+        {
+          "route": "pos-configuracion/platillos-e-imagenes",
+          "title": "Platillos, iconos e imágenes"
+        }
+      ]
+    },
+    {
+      "id": "pos-reportes",
+      "title": "Reportes de POS",
+      "product": "pos",
+      "number": "REP",
+      "accent": "teal",
+      "route": "pos-reportes",
+      "pages": [
+        {
+          "route": "pos-reportes",
+          "title": "Reportes disponibles de Endevour POS"
+        }
+      ]
+    }
+  ],
+  "pages": {
+    "/": {
+      "route": "/",
+      "title": "Manual de Endevour PMS y Endevour POS",
+      "module": null,
+      "moduleTitle": "Manual de usuario",
+      "source": "pages/home.html",
+      "product": "shared"
+    },
+    "pms": {
+      "route": "pms",
+      "title": "Manual de Endevour PMS",
+      "module": "pms",
+      "moduleTitle": "Endevour PMS",
+      "product": "pms",
+      "source": "pages/pms.html"
+    },
+    "00-guia-general": {
+      "route": "00-guia-general",
+      "title": "Guía general",
+      "module": "00-guia-general",
+      "moduleTitle": "Guía general",
+      "source": "pages/00-guia-general.html",
+      "product": "shared"
+    },
+    "00-guia-general/convenciones": {
+      "route": "00-guia-general/convenciones",
+      "title": "Convenciones del manual",
+      "module": "00-guia-general",
+      "moduleTitle": "Guía general",
+      "source": "pages/00-guia-general--convenciones.html",
+      "product": "shared"
+    },
+    "00-guia-general/como-leer-cada-procedimiento": {
+      "route": "00-guia-general/como-leer-cada-procedimiento",
+      "title": "Cómo leer cada procedimiento",
+      "module": "00-guia-general",
+      "moduleTitle": "Guía general",
+      "source": "pages/00-guia-general--como-leer-cada-procedimiento.html",
+      "product": "shared"
+    },
+    "00-guia-general/permisos-configuracion-y-estados": {
+      "route": "00-guia-general/permisos-configuracion-y-estados",
+      "title": "Permisos, configuración y estados",
+      "module": "00-guia-general",
+      "moduleTitle": "Guía general",
+      "source": "pages/00-guia-general--permisos-configuracion-y-estados.html",
+      "product": "shared"
+    },
+    "00-guia-general/seguridad-y-buenas-practicas": {
+      "route": "00-guia-general/seguridad-y-buenas-practicas",
+      "title": "Seguridad y buenas prácticas",
+      "module": "00-guia-general",
+      "moduleTitle": "Guía general",
+      "source": "pages/00-guia-general--seguridad-y-buenas-practicas.html",
+      "product": "shared"
+    },
+    "00-guia-general/solucion-de-problemas": {
+      "route": "00-guia-general/solucion-de-problemas",
+      "title": "Solución de problemas comunes",
+      "module": "00-guia-general",
+      "moduleTitle": "Guía general",
+      "source": "pages/00-guia-general--solucion-de-problemas.html",
+      "product": "shared"
+    },
+    "01-inicio-y-navegacion": {
+      "route": "01-inicio-y-navegacion",
+      "title": "Inicio, sesión y Vista Principal",
+      "module": "01-inicio-y-navegacion",
+      "moduleTitle": "Inicio y navegación",
+      "source": "pages/01-inicio-y-navegacion.html",
+      "product": "pms"
+    },
+    "01-inicio-y-navegacion/01-iniciar-sesion": {
+      "route": "01-inicio-y-navegacion/01-iniciar-sesion",
+      "title": "Iniciar sesión y seleccionar turno",
+      "module": "01-inicio-y-navegacion",
+      "moduleTitle": "Inicio y navegación",
+      "source": "pages/01-inicio-y-navegacion--01-iniciar-sesion.html",
+      "product": "pms"
+    },
+    "01-inicio-y-navegacion/02-vista-principal-y-navegacion": {
+      "route": "01-inicio-y-navegacion/02-vista-principal-y-navegacion",
+      "title": "Vista Principal y navegación",
+      "module": "01-inicio-y-navegacion",
+      "moduleTitle": "Inicio y navegación",
+      "source": "pages/01-inicio-y-navegacion--02-vista-principal-y-navegacion.html",
+      "product": "pms"
+    },
+    "01-inicio-y-navegacion/03-resumen-del-dia": {
+      "route": "01-inicio-y-navegacion/03-resumen-del-dia",
+      "title": "Resumen del Día",
+      "module": "01-inicio-y-navegacion",
+      "moduleTitle": "Inicio y navegación",
+      "source": "pages/01-inicio-y-navegacion--03-resumen-del-dia.html",
+      "product": "pms"
+    },
+    "01-inicio-y-navegacion/04-sesion-actualizacion-y-salida": {
+      "route": "01-inicio-y-navegacion/04-sesion-actualizacion-y-salida",
+      "title": "Actualizar, cerrar sesión y salir",
+      "module": "01-inicio-y-navegacion",
+      "moduleTitle": "Inicio y navegación",
+      "source": "pages/01-inicio-y-navegacion--04-sesion-actualizacion-y-salida.html",
+      "product": "pms"
+    },
+    "01-inicio-y-navegacion/flujos": {
+      "route": "01-inicio-y-navegacion/flujos",
+      "title": "Flujos rápidos de Inicio",
+      "module": "01-inicio-y-navegacion",
+      "moduleTitle": "Inicio y navegación",
+      "source": "pages/01-inicio-y-navegacion--flujos.html",
+      "product": "pms"
+    },
+    "01-inicio-y-navegacion/matriz-cobertura": {
+      "route": "01-inicio-y-navegacion/matriz-cobertura",
+      "title": "Matriz de cobertura — Inicio y navegación",
+      "module": "01-inicio-y-navegacion",
+      "moduleTitle": "Inicio y navegación",
+      "source": "pages/01-inicio-y-navegacion--matriz-cobertura.html",
+      "product": "pms"
+    },
+    "01-inicio-y-navegacion/05-forecast-y-novedades": {
+      "route": "01-inicio-y-navegacion/05-forecast-y-novedades",
+      "title": "Forecast, ocupación y novedades de PMS",
+      "module": "01-inicio-y-navegacion",
+      "moduleTitle": "Inicio y navegación",
+      "product": "pms",
+      "source": "pages/01-inicio-y-navegacion--05-forecast-y-novedades.html"
+    },
+    "02-rack": {
+      "route": "02-rack",
+      "title": "Rack de Habitaciones",
+      "module": "02-rack",
+      "moduleTitle": "Rack",
+      "source": "pages/02-rack.html",
+      "product": "pms"
+    },
+    "02-rack/01-entender-el-rack": {
+      "route": "02-rack/01-entender-el-rack",
+      "title": "Entender el Rack, sus tarjetas y estados",
+      "module": "02-rack",
+      "moduleTitle": "Rack",
+      "source": "pages/02-rack--01-entender-el-rack.html",
+      "product": "pms"
+    },
+    "02-rack/02-buscar-filtrar-y-pisos": {
+      "route": "02-rack/02-buscar-filtrar-y-pisos",
+      "title": "Buscar, filtrar y cambiar de piso o zona",
+      "module": "02-rack",
+      "moduleTitle": "Rack",
+      "source": "pages/02-rack--02-buscar-filtrar-y-pisos.html",
+      "product": "pms"
+    },
+    "02-rack/03-registro-directo": {
+      "route": "02-rack/03-registro-directo",
+      "title": "Registrar un huésped directo desde el Rack",
+      "module": "02-rack",
+      "moduleTitle": "Rack",
+      "source": "pages/02-rack--03-registro-directo.html",
+      "product": "pms"
+    },
+    "02-rack/04-reserva-de-hoy-y-grupos": {
+      "route": "02-rack/04-reserva-de-hoy-y-grupos",
+      "title": "Registrar una reserva de hoy o un grupo",
+      "module": "02-rack",
+      "moduleTitle": "Rack",
+      "source": "pages/02-rack--04-reserva-de-hoy-y-grupos.html",
+      "product": "pms"
+    },
+    "02-rack/05-habitacion-ocupada": {
+      "route": "02-rack/05-habitacion-ocupada",
+      "title": "Habitación ocupada: estado de cuenta y modificación",
+      "module": "02-rack",
+      "moduleTitle": "Rack",
+      "source": "pages/02-rack--05-habitacion-ocupada.html",
+      "product": "pms"
+    },
+    "02-rack/06-limpieza-desde-rack": {
+      "route": "02-rack/06-limpieza-desde-rack",
+      "title": "Habitación sucia y funciones de limpieza",
+      "module": "02-rack",
+      "moduleTitle": "Rack",
+      "source": "pages/02-rack--06-limpieza-desde-rack.html",
+      "product": "pms"
+    },
+    "02-rack/07-mantenimiento-y-bloqueo": {
+      "route": "02-rack/07-mantenimiento-y-bloqueo",
+      "title": "Mantenimiento, bloqueo y liberación",
+      "module": "02-rack",
+      "moduleTitle": "Rack",
+      "source": "pages/02-rack--07-mantenimiento-y-bloqueo.html",
+      "product": "pms"
+    },
+    "02-rack/08-menu-tres-puntos": {
+      "route": "02-rack/08-menu-tres-puntos",
+      "title": "Menú de tres puntos y reactivación",
+      "module": "02-rack",
+      "moduleTitle": "Rack",
+      "source": "pages/02-rack--08-menu-tres-puntos.html",
+      "product": "pms"
+    },
+    "02-rack/09-diseno-del-rack": {
+      "route": "02-rack/09-diseno-del-rack",
+      "title": "Diseño del Rack y cambios masivos",
+      "module": "02-rack",
+      "moduleTitle": "Rack",
+      "source": "pages/02-rack--09-diseno-del-rack.html",
+      "product": "pms"
+    },
+    "02-rack/10-acciones-superiores-y-reportes": {
+      "route": "02-rack/10-acciones-superiores-y-reportes",
+      "title": "Camaristas, asignación rápida y reportes",
+      "module": "02-rack",
+      "moduleTitle": "Rack",
+      "source": "pages/02-rack--10-acciones-superiores-y-reportes.html",
+      "product": "pms"
+    },
+    "02-rack/flujos": {
+      "route": "02-rack/flujos",
+      "title": "Flujos del Rack",
+      "module": "02-rack",
+      "moduleTitle": "Rack",
+      "source": "pages/02-rack--flujos.html",
+      "product": "pms"
+    },
+    "02-rack/matriz-cobertura": {
+      "route": "02-rack/matriz-cobertura",
+      "title": "Matriz de cobertura — Rack",
+      "module": "02-rack",
+      "moduleTitle": "Rack",
+      "source": "pages/02-rack--matriz-cobertura.html",
+      "product": "pms"
+    },
+    "02-rack/09-preasignaciones-y-cuentas-maestras": {
+      "route": "02-rack/09-preasignaciones-y-cuentas-maestras",
+      "title": "Preasignaciones, cuentas maestras y accesos del Rack",
+      "module": "02-rack",
+      "moduleTitle": "Rack",
+      "product": "pms",
+      "source": "pages/02-rack--09-preasignaciones-y-cuentas-maestras.html"
+    },
+    "03-disponibilidad": {
+      "route": "03-disponibilidad",
+      "title": "Disponibilidad",
+      "module": "03-disponibilidad",
+      "moduleTitle": "Disponibilidad",
+      "source": "pages/03-disponibilidad.html",
+      "product": "pms"
+    },
+    "03-disponibilidad/01-planificador-por-habitacion": {
+      "route": "03-disponibilidad/01-planificador-por-habitacion",
+      "title": "Planificador Por Habitación",
+      "module": "03-disponibilidad",
+      "moduleTitle": "Disponibilidad",
+      "source": "pages/03-disponibilidad--01-planificador-por-habitacion.html",
+      "product": "pms"
+    },
+    "03-disponibilidad/02-visores-del-planificador": {
+      "route": "03-disponibilidad/02-visores-del-planificador",
+      "title": "Visores del planificador",
+      "module": "03-disponibilidad",
+      "moduleTitle": "Disponibilidad",
+      "source": "pages/03-disponibilidad--02-visores-del-planificador.html",
+      "product": "pms"
+    },
+    "03-disponibilidad/03-disponibilidad-por-tipo": {
+      "route": "03-disponibilidad/03-disponibilidad-por-tipo",
+      "title": "Disponibilidad Por Tipo",
+      "module": "03-disponibilidad",
+      "moduleTitle": "Disponibilidad",
+      "source": "pages/03-disponibilidad--03-disponibilidad-por-tipo.html",
+      "product": "pms"
+    },
+    "03-disponibilidad/04-detalle-e-impresion": {
+      "route": "03-disponibilidad/04-detalle-e-impresion",
+      "title": "Detalle por celda e impresión",
+      "module": "03-disponibilidad",
+      "moduleTitle": "Disponibilidad",
+      "source": "pages/03-disponibilidad--04-detalle-e-impresion.html",
+      "product": "pms"
+    },
+    "03-disponibilidad/flujos": {
+      "route": "03-disponibilidad/flujos",
+      "title": "Flujos de Disponibilidad",
+      "module": "03-disponibilidad",
+      "moduleTitle": "Disponibilidad",
+      "source": "pages/03-disponibilidad--flujos.html",
+      "product": "pms"
+    },
+    "03-disponibilidad/matriz-cobertura": {
+      "route": "03-disponibilidad/matriz-cobertura",
+      "title": "Matriz de cobertura — Disponibilidad",
+      "module": "03-disponibilidad",
+      "moduleTitle": "Disponibilidad",
+      "source": "pages/03-disponibilidad--matriz-cobertura.html",
+      "product": "pms"
+    },
+    "04-reservaciones": {
+      "route": "04-reservaciones",
+      "title": "Reservaciones",
+      "module": "04-reservaciones",
+      "moduleTitle": "Reservaciones",
+      "source": "pages/04-reservaciones.html",
+      "product": "pms"
+    },
+    "04-reservaciones/01-pantalla-consulta-y-filtros": {
+      "route": "04-reservaciones/01-pantalla-consulta-y-filtros",
+      "title": "Pantalla, consulta y filtros",
+      "module": "04-reservaciones",
+      "moduleTitle": "Reservaciones",
+      "source": "pages/04-reservaciones--01-pantalla-consulta-y-filtros.html",
+      "product": "pms"
+    },
+    "04-reservaciones/02-crear-reservacion": {
+      "route": "04-reservaciones/02-crear-reservacion",
+      "title": "Crear una reservación",
+      "module": "04-reservaciones",
+      "moduleTitle": "Reservaciones",
+      "source": "pages/04-reservaciones--02-crear-reservacion.html",
+      "product": "pms"
+    },
+    "04-reservaciones/03-modificar-cancelar-y-reactivar": {
+      "route": "04-reservaciones/03-modificar-cancelar-y-reactivar",
+      "title": "Modificar, cancelar y reactivar",
+      "module": "04-reservaciones",
+      "moduleTitle": "Reservaciones",
+      "source": "pages/04-reservaciones--03-modificar-cancelar-y-reactivar.html",
+      "product": "pms"
+    },
+    "04-reservaciones/04-estado-de-cuenta-confirmacion-y-tarjeta": {
+      "route": "04-reservaciones/04-estado-de-cuenta-confirmacion-y-tarjeta",
+      "title": "Estado de cuenta, confirmación y tarjeta",
+      "module": "04-reservaciones",
+      "moduleTitle": "Reservaciones",
+      "source": "pages/04-reservaciones--04-estado-de-cuenta-confirmacion-y-tarjeta.html",
+      "product": "pms"
+    },
+    "04-reservaciones/05-notas-historico-y-trazabilidad": {
+      "route": "04-reservaciones/05-notas-historico-y-trazabilidad",
+      "title": "Notas, histórico y trazabilidad",
+      "module": "04-reservaciones",
+      "moduleTitle": "Reservaciones",
+      "source": "pages/04-reservaciones--05-notas-historico-y-trazabilidad.html",
+      "product": "pms"
+    },
+    "04-reservaciones/matriz-cobertura": {
+      "route": "04-reservaciones/matriz-cobertura",
+      "title": "Matriz de cobertura — Reservaciones",
+      "module": "04-reservaciones",
+      "moduleTitle": "Reservaciones",
+      "source": "pages/04-reservaciones--matriz-cobertura.html",
+      "product": "pms"
+    },
+    "04-reservaciones/06-opciones-fechas-y-desayunos": {
+      "route": "04-reservaciones/06-opciones-fechas-y-desayunos",
+      "title": "Opciones, cierre de fechas y desayunos",
+      "module": "04-reservaciones",
+      "moduleTitle": "Reservaciones",
+      "product": "pms",
+      "source": "pages/04-reservaciones--06-opciones-fechas-y-desayunos.html"
+    },
+    "05-registros-y-caja-recepcion": {
+      "route": "05-registros-y-caja-recepcion",
+      "title": "Registros y Caja Recepción",
+      "module": "05-registros-y-caja-recepcion",
+      "moduleTitle": "Registros y Caja Recepción",
+      "source": "pages/05-registros-y-caja-recepcion.html",
+      "product": "pms"
+    },
+    "05-registros-y-caja-recepcion/01-pantalla-caja-recepcion": {
+      "route": "05-registros-y-caja-recepcion/01-pantalla-caja-recepcion",
+      "title": "Pantalla Caja Recepción",
+      "module": "05-registros-y-caja-recepcion",
+      "moduleTitle": "Registros y Caja Recepción",
+      "source": "pages/05-registros-y-caja-recepcion--01-pantalla-caja-recepcion.html",
+      "product": "pms"
+    },
+    "05-registros-y-caja-recepcion/02-registro-directo-caja-y-rack": {
+      "route": "05-registros-y-caja-recepcion/02-registro-directo-caja-y-rack",
+      "title": "Registro directo desde Caja y Rack",
+      "module": "05-registros-y-caja-recepcion",
+      "moduleTitle": "Registros y Caja Recepción",
+      "source": "pages/05-registros-y-caja-recepcion--02-registro-directo-caja-y-rack.html",
+      "product": "pms"
+    },
+    "05-registros-y-caja-recepcion/03-registro-con-reservacion-y-modificacion": {
+      "route": "05-registros-y-caja-recepcion/03-registro-con-reservacion-y-modificacion",
+      "title": "Registro con reservación y modificación",
+      "module": "05-registros-y-caja-recepcion",
+      "moduleTitle": "Registros y Caja Recepción",
+      "source": "pages/05-registros-y-caja-recepcion--03-registro-con-reservacion-y-modificacion.html",
+      "product": "pms"
+    },
+    "05-registros-y-caja-recepcion/04-estado-de-cuenta": {
+      "route": "05-registros-y-caja-recepcion/04-estado-de-cuenta",
+      "title": "Estado de cuenta",
+      "module": "05-registros-y-caja-recepcion",
+      "moduleTitle": "Registros y Caja Recepción",
+      "source": "pages/05-registros-y-caja-recepcion--04-estado-de-cuenta.html",
+      "product": "pms"
+    },
+    "05-registros-y-caja-recepcion/05-movimientos-cargos-pagos-ajustes-y-traspasos": {
+      "route": "05-registros-y-caja-recepcion/05-movimientos-cargos-pagos-ajustes-y-traspasos",
+      "title": "Cargos, pagos, ajustes y traspasos",
+      "module": "05-registros-y-caja-recepcion",
+      "moduleTitle": "Registros y Caja Recepción",
+      "source": "pages/05-registros-y-caja-recepcion--05-movimientos-cargos-pagos-ajustes-y-traspasos.html",
+      "product": "pms"
+    },
+    "05-registros-y-caja-recepcion/06-dias-extras-destinos-y-cuenta-maestra": {
+      "route": "05-registros-y-caja-recepcion/06-dias-extras-destinos-y-cuenta-maestra",
+      "title": "Días, cargos extras, destinos y cuenta maestra",
+      "module": "05-registros-y-caja-recepcion",
+      "moduleTitle": "Registros y Caja Recepción",
+      "source": "pages/05-registros-y-caja-recepcion--06-dias-extras-destinos-y-cuenta-maestra.html",
+      "product": "pms"
+    },
+    "05-registros-y-caja-recepcion/07-checkout-cancelacion-notas-e-historico": {
+      "route": "05-registros-y-caja-recepcion/07-checkout-cancelacion-notas-e-historico",
+      "title": "Checkout, cancelación, reactivación, notas e histórico",
+      "module": "05-registros-y-caja-recepcion",
+      "moduleTitle": "Registros y Caja Recepción",
+      "source": "pages/05-registros-y-caja-recepcion--07-checkout-cancelacion-notas-e-historico.html",
+      "product": "pms"
+    },
+    "05-registros-y-caja-recepcion/08-selectores-y-subdialogos": {
+      "route": "05-registros-y-caja-recepcion/08-selectores-y-subdialogos",
+      "title": "Selectores y subdiálogos compartidos",
+      "module": "05-registros-y-caja-recepcion",
+      "moduleTitle": "Registros y Caja Recepción",
+      "source": "pages/05-registros-y-caja-recepcion--08-selectores-y-subdialogos.html",
+      "product": "pms"
+    },
+    "05-registros-y-caja-recepcion/matriz-cobertura": {
+      "route": "05-registros-y-caja-recepcion/matriz-cobertura",
+      "title": "Matriz de cobertura — Registros y Caja Recepción",
+      "module": "05-registros-y-caja-recepcion",
+      "moduleTitle": "Registros y Caja Recepción",
+      "source": "pages/05-registros-y-caja-recepcion--matriz-cobertura.html",
+      "product": "pms"
+    },
+    "05-registros-y-caja-recepcion/08-traspasos-y-salida-actuales": {
+      "route": "05-registros-y-caja-recepcion/08-traspasos-y-salida-actuales",
+      "title": "Traspasos y salida: controles actuales",
+      "module": "05-registros-y-caja-recepcion",
+      "moduleTitle": "Registros y Caja Recepción",
+      "product": "pms",
+      "source": "pages/05-registros-y-caja-recepcion--08-traspasos-y-salida-actuales.html"
+    },
+    "06-grupos-de-huespedes": {
+      "route": "06-grupos-de-huespedes",
+      "title": "Grupos de huéspedes",
+      "module": "06-grupos-de-huespedes",
+      "moduleTitle": "Grupos de huéspedes",
+      "source": "pages/06-grupos-de-huespedes.html",
+      "product": "pms"
+    },
+    "06-grupos-de-huespedes/01-pantalla-alta-edicion-y-cancelacion": {
+      "route": "06-grupos-de-huespedes/01-pantalla-alta-edicion-y-cancelacion",
+      "title": "Pantalla, alta, edición y cancelación",
+      "module": "06-grupos-de-huespedes",
+      "moduleTitle": "Grupos de huéspedes",
+      "source": "pages/06-grupos-de-huespedes--01-pantalla-alta-edicion-y-cancelacion.html",
+      "product": "pms"
+    },
+    "06-grupos-de-huespedes/02-detalle-reservas-registros-y-cuenta-maestra": {
+      "route": "06-grupos-de-huespedes/02-detalle-reservas-registros-y-cuenta-maestra",
+      "title": "Detalle, reservas, registros y cuenta maestra",
+      "module": "06-grupos-de-huespedes",
+      "moduleTitle": "Grupos de huéspedes",
+      "source": "pages/06-grupos-de-huespedes--02-detalle-reservas-registros-y-cuenta-maestra.html",
+      "product": "pms"
+    },
+    "06-grupos-de-huespedes/03-llegada-del-grupo": {
+      "route": "06-grupos-de-huespedes/03-llegada-del-grupo",
+      "title": "Llegada del grupo",
+      "module": "06-grupos-de-huespedes",
+      "moduleTitle": "Grupos de huéspedes",
+      "source": "pages/06-grupos-de-huespedes--03-llegada-del-grupo.html",
+      "product": "pms"
+    },
+    "06-grupos-de-huespedes/matriz-cobertura": {
+      "route": "06-grupos-de-huespedes/matriz-cobertura",
+      "title": "Matriz de cobertura — Grupos",
+      "module": "06-grupos-de-huespedes",
+      "moduleTitle": "Grupos de huéspedes",
+      "source": "pages/06-grupos-de-huespedes--matriz-cobertura.html",
+      "product": "pms"
+    },
+    "06-grupos-de-huespedes/07-acciones-en-masa": {
+      "route": "06-grupos-de-huespedes/07-acciones-en-masa",
+      "title": "Grupos: selección y acciones en masa",
+      "module": "06-grupos-de-huespedes",
+      "moduleTitle": "Grupos de huéspedes",
+      "product": "pms",
+      "source": "pages/06-grupos-de-huespedes--07-acciones-en-masa.html"
+    },
+    "07-cuentas-al-margen": {
+      "route": "07-cuentas-al-margen",
+      "title": "Cuentas al Margen",
+      "module": "07-cuentas-al-margen",
+      "moduleTitle": "Cuentas al margen",
+      "source": "pages/07-cuentas-al-margen.html",
+      "product": "pms"
+    },
+    "07-cuentas-al-margen/01-pantalla-y-alta": {
+      "route": "07-cuentas-al-margen/01-pantalla-y-alta",
+      "title": "Pantalla y alta",
+      "module": "07-cuentas-al-margen",
+      "moduleTitle": "Cuentas al margen",
+      "source": "pages/07-cuentas-al-margen--01-pantalla-y-alta.html",
+      "product": "pms"
+    },
+    "07-cuentas-al-margen/02-modificar-cancelar-y-vincular": {
+      "route": "07-cuentas-al-margen/02-modificar-cancelar-y-vincular",
+      "title": "Modificar, cancelar y vincular",
+      "module": "07-cuentas-al-margen",
+      "moduleTitle": "Cuentas al margen",
+      "source": "pages/07-cuentas-al-margen--02-modificar-cancelar-y-vincular.html",
+      "product": "pms"
+    },
+    "07-cuentas-al-margen/03-estado-de-cuenta-y-movimientos": {
+      "route": "07-cuentas-al-margen/03-estado-de-cuenta-y-movimientos",
+      "title": "Estado de cuenta y movimientos",
+      "module": "07-cuentas-al-margen",
+      "moduleTitle": "Cuentas al margen",
+      "source": "pages/07-cuentas-al-margen--03-estado-de-cuenta-y-movimientos.html",
+      "product": "pms"
+    },
+    "07-cuentas-al-margen/04-liberadas-notas-historico-y-reportes": {
+      "route": "07-cuentas-al-margen/04-liberadas-notas-historico-y-reportes",
+      "title": "Liberadas, notas, histórico y reportes",
+      "module": "07-cuentas-al-margen",
+      "moduleTitle": "Cuentas al margen",
+      "source": "pages/07-cuentas-al-margen--04-liberadas-notas-historico-y-reportes.html",
+      "product": "pms"
+    },
+    "07-cuentas-al-margen/matriz-cobertura": {
+      "route": "07-cuentas-al-margen/matriz-cobertura",
+      "title": "Matriz de cobertura — Cuentas al Margen",
+      "module": "07-cuentas-al-margen",
+      "moduleTitle": "Cuentas al margen",
+      "source": "pages/07-cuentas-al-margen--matriz-cobertura.html",
+      "product": "pms"
+    },
+    "08-ama-de-llaves": {
+      "route": "08-ama-de-llaves",
+      "title": "Ama de Llaves",
+      "module": "08-ama-de-llaves",
+      "moduleTitle": "Ama de llaves",
+      "source": "pages/08-ama-de-llaves.html",
+      "product": "pms"
+    },
+    "08-ama-de-llaves/01-tablero-estados-y-filtros": {
+      "route": "08-ama-de-llaves/01-tablero-estados-y-filtros",
+      "title": "Tablero, estados, tarjetas y filtros",
+      "module": "08-ama-de-llaves",
+      "moduleTitle": "Ama de llaves",
+      "source": "pages/08-ama-de-llaves--01-tablero-estados-y-filtros.html",
+      "product": "pms"
+    },
+    "08-ama-de-llaves/02-camaristas-en-turno": {
+      "route": "08-ama-de-llaves/02-camaristas-en-turno",
+      "title": "Seleccionar camaristas en turno",
+      "module": "08-ama-de-llaves",
+      "moduleTitle": "Ama de llaves",
+      "source": "pages/08-ama-de-llaves--02-camaristas-en-turno.html",
+      "product": "pms"
+    },
+    "08-ama-de-llaves/03-asignar-reasignar-y-quitar": {
+      "route": "08-ama-de-llaves/03-asignar-reasignar-y-quitar",
+      "title": "Asignar, reasignar y quitar una asignación",
+      "module": "08-ama-de-llaves",
+      "moduleTitle": "Ama de llaves",
+      "source": "pages/08-ama-de-llaves--03-asignar-reasignar-y-quitar.html",
+      "product": "pms"
+    },
+    "08-ama-de-llaves/04-iniciar-terminar-y-profunda": {
+      "route": "08-ama-de-llaves/04-iniciar-terminar-y-profunda",
+      "title": "Comenzar, terminar y convertir a limpieza profunda",
+      "module": "08-ama-de-llaves",
+      "moduleTitle": "Ama de llaves",
+      "source": "pages/08-ama-de-llaves--04-iniciar-terminar-y-profunda.html",
+      "product": "pms"
+    },
+    "08-ama-de-llaves/05-asignacion-rapida": {
+      "route": "08-ama-de-llaves/05-asignacion-rapida",
+      "title": "Asignación rápida manual y automática",
+      "module": "08-ama-de-llaves",
+      "moduleTitle": "Ama de llaves",
+      "source": "pages/08-ama-de-llaves--05-asignacion-rapida.html",
+      "product": "pms"
+    },
+    "08-ama-de-llaves/06-huesped-y-discrepancias": {
+      "route": "08-ama-de-llaves/06-huesped-y-discrepancias",
+      "title": "Consultar huésped y resolver discrepancias",
+      "module": "08-ama-de-llaves",
+      "moduleTitle": "Ama de llaves",
+      "source": "pages/08-ama-de-llaves--06-huesped-y-discrepancias.html",
+      "product": "pms"
+    },
+    "08-ama-de-llaves/07-historial-y-bitacora": {
+      "route": "08-ama-de-llaves/07-historial-y-bitacora",
+      "title": "Historial de limpiezas y bitácora",
+      "module": "08-ama-de-llaves",
+      "moduleTitle": "Ama de llaves",
+      "source": "pages/08-ama-de-llaves--07-historial-y-bitacora.html",
+      "product": "pms"
+    },
+    "08-ama-de-llaves/08-reportes": {
+      "route": "08-ama-de-llaves/08-reportes",
+      "title": "Reportes de Ama de Llaves",
+      "module": "08-ama-de-llaves",
+      "moduleTitle": "Ama de llaves",
+      "source": "pages/08-ama-de-llaves--08-reportes.html",
+      "product": "pms"
+    },
+    "08-ama-de-llaves/matriz-cobertura": {
+      "route": "08-ama-de-llaves/matriz-cobertura",
+      "title": "Matriz de cobertura — Ama de Llaves",
+      "module": "08-ama-de-llaves",
+      "moduleTitle": "Ama de llaves",
+      "source": "pages/08-ama-de-llaves--matriz-cobertura.html",
+      "product": "pms"
+    },
+    "09-mantenimientos": {
+      "route": "09-mantenimientos",
+      "title": "Mantenimientos",
+      "module": "09-mantenimientos",
+      "moduleTitle": "Mantenimientos",
+      "source": "pages/09-mantenimientos.html",
+      "product": "pms"
+    },
+    "09-mantenimientos/01-consultar-y-filtrar-activos": {
+      "route": "09-mantenimientos/01-consultar-y-filtrar-activos",
+      "title": "Consultar y filtrar mantenimientos activos",
+      "module": "09-mantenimientos",
+      "moduleTitle": "Mantenimientos",
+      "source": "pages/09-mantenimientos--01-consultar-y-filtrar-activos.html",
+      "product": "pms"
+    },
+    "09-mantenimientos/02-agregar-desde-el-modulo": {
+      "route": "09-mantenimientos/02-agregar-desde-el-modulo",
+      "title": "Agregar desde el módulo Mantenimientos",
+      "module": "09-mantenimientos",
+      "moduleTitle": "Mantenimientos",
+      "source": "pages/09-mantenimientos--02-agregar-desde-el-modulo.html",
+      "product": "pms"
+    },
+    "09-mantenimientos/03-modificar-y-liberar": {
+      "route": "09-mantenimientos/03-modificar-y-liberar",
+      "title": "Modificar y liberar",
+      "module": "09-mantenimientos",
+      "moduleTitle": "Mantenimientos",
+      "source": "pages/09-mantenimientos--03-modificar-y-liberar.html",
+      "product": "pms"
+    },
+    "09-mantenimientos/04-operaciones-desde-rack": {
+      "route": "09-mantenimientos/04-operaciones-desde-rack",
+      "title": "Agregar, editar y liberar desde el Rack",
+      "module": "09-mantenimientos",
+      "moduleTitle": "Mantenimientos",
+      "source": "pages/09-mantenimientos--04-operaciones-desde-rack.html",
+      "product": "pms"
+    },
+    "09-mantenimientos/05-historico-y-reportes": {
+      "route": "09-mantenimientos/05-historico-y-reportes",
+      "title": "Histórico y reportes",
+      "module": "09-mantenimientos",
+      "moduleTitle": "Mantenimientos",
+      "source": "pages/09-mantenimientos--05-historico-y-reportes.html",
+      "product": "pms"
+    },
+    "09-mantenimientos/matriz-cobertura": {
+      "route": "09-mantenimientos/matriz-cobertura",
+      "title": "Matriz de cobertura — Mantenimientos",
+      "module": "09-mantenimientos",
+      "moduleTitle": "Mantenimientos",
+      "source": "pages/09-mantenimientos--matriz-cobertura.html",
+      "product": "pms"
+    },
+    "10-gastos": {
+      "route": "10-gastos",
+      "title": "Gastos y Retiros",
+      "module": "10-gastos",
+      "moduleTitle": "Gastos",
+      "source": "pages/10-gastos.html",
+      "product": "pms"
+    },
+    "10-gastos/01-consultar-y-filtrar": {
+      "route": "10-gastos/01-consultar-y-filtrar",
+      "title": "Consultar, buscar, filtrar y visibilidad por rol",
+      "module": "10-gastos",
+      "moduleTitle": "Gastos",
+      "source": "pages/10-gastos--01-consultar-y-filtrar.html",
+      "product": "pms"
+    },
+    "10-gastos/02-agregar-gasto-o-retiro": {
+      "route": "10-gastos/02-agregar-gasto-o-retiro",
+      "title": "Agregar un gasto o retiro",
+      "module": "10-gastos",
+      "moduleTitle": "Gastos",
+      "source": "pages/10-gastos--02-agregar-gasto-o-retiro.html",
+      "product": "pms"
+    },
+    "10-gastos/03-modificar-y-eliminar": {
+      "route": "10-gastos/03-modificar-y-eliminar",
+      "title": "Modificar y eliminar",
+      "module": "10-gastos",
+      "moduleTitle": "Gastos",
+      "source": "pages/10-gastos--03-modificar-y-eliminar.html",
+      "product": "pms"
+    },
+    "10-gastos/04-reporte": {
+      "route": "10-gastos/04-reporte",
+      "title": "Generar el reporte",
+      "module": "10-gastos",
+      "moduleTitle": "Gastos",
+      "source": "pages/10-gastos--04-reporte.html",
+      "product": "pms"
+    },
+    "10-gastos/matriz-cobertura": {
+      "route": "10-gastos/matriz-cobertura",
+      "title": "Matriz de cobertura — Gastos y Retiros",
+      "module": "10-gastos",
+      "moduleTitle": "Gastos",
+      "source": "pages/10-gastos--matriz-cobertura.html",
+      "product": "pms"
+    },
+    "11-auditoria-y-cierre": {
+      "route": "11-auditoria-y-cierre",
+      "title": "Auditoría y Cierre Contable",
+      "module": "11-auditoria-y-cierre",
+      "moduleTitle": "Auditoría y cierre",
+      "source": "pages/11-auditoria-y-cierre.html",
+      "product": "pms"
+    },
+    "11-auditoria-y-cierre/01-movimientos-filtros-y-detalle": {
+      "route": "11-auditoria-y-cierre/01-movimientos-filtros-y-detalle",
+      "title": "Movimientos, filtros, agrupaciones y detalle",
+      "module": "11-auditoria-y-cierre",
+      "moduleTitle": "Auditoría y cierre",
+      "source": "pages/11-auditoria-y-cierre--01-movimientos-filtros-y-detalle.html",
+      "product": "pms"
+    },
+    "11-auditoria-y-cierre/02-resumenes-y-graficas": {
+      "route": "11-auditoria-y-cierre/02-resumenes-y-graficas",
+      "title": "Resúmenes por cuenta, por grupo y gráficas",
+      "module": "11-auditoria-y-cierre",
+      "moduleTitle": "Auditoría y cierre",
+      "source": "pages/11-auditoria-y-cierre--02-resumenes-y-graficas.html",
+      "product": "pms"
+    },
+    "11-auditoria-y-cierre/03-guia-integrada": {
+      "route": "11-auditoria-y-cierre/03-guia-integrada",
+      "title": "Guía integrada de Auditoría",
+      "module": "11-auditoria-y-cierre",
+      "moduleTitle": "Auditoría y cierre",
+      "source": "pages/11-auditoria-y-cierre--03-guia-integrada.html",
+      "product": "pms"
+    },
+    "11-auditoria-y-cierre/04-reporte-de-auditoria": {
+      "route": "11-auditoria-y-cierre/04-reporte-de-auditoria",
+      "title": "Reporte de Auditoría",
+      "module": "11-auditoria-y-cierre",
+      "moduleTitle": "Auditoría y cierre",
+      "source": "pages/11-auditoria-y-cierre--04-reporte-de-auditoria.html",
+      "product": "pms"
+    },
+    "11-auditoria-y-cierre/05-cargo-de-rentas": {
+      "route": "11-auditoria-y-cierre/05-cargo-de-rentas",
+      "title": "Cargo de Rentas",
+      "module": "11-auditoria-y-cierre",
+      "moduleTitle": "Auditoría y cierre",
+      "source": "pages/11-auditoria-y-cierre--05-cargo-de-rentas.html",
+      "product": "pms"
+    },
+    "11-auditoria-y-cierre/06-cierre-contable": {
+      "route": "11-auditoria-y-cierre/06-cierre-contable",
+      "title": "Cierre Contable y verificación de usuario",
+      "module": "11-auditoria-y-cierre",
+      "moduleTitle": "Auditoría y cierre",
+      "source": "pages/11-auditoria-y-cierre--06-cierre-contable.html",
+      "product": "pms"
+    },
+    "11-auditoria-y-cierre/07-aviso-automatico": {
+      "route": "11-auditoria-y-cierre/07-aviso-automatico",
+      "title": "Aviso automático de cierre pendiente",
+      "module": "11-auditoria-y-cierre",
+      "moduleTitle": "Auditoría y cierre",
+      "source": "pages/11-auditoria-y-cierre--07-aviso-automatico.html",
+      "product": "pms"
+    },
+    "11-auditoria-y-cierre/matriz-cobertura": {
+      "route": "11-auditoria-y-cierre/matriz-cobertura",
+      "title": "Matriz de cobertura — Auditoría y Cierre",
+      "module": "11-auditoria-y-cierre",
+      "moduleTitle": "Auditoría y cierre",
+      "source": "pages/11-auditoria-y-cierre--matriz-cobertura.html",
+      "product": "pms"
+    },
+    "12-facturacion": {
+      "route": "12-facturacion",
+      "title": "Facturación",
+      "module": "12-facturacion",
+      "moduleTitle": "Facturación",
+      "source": "pages/12-facturacion.html",
+      "product": "pms"
+    },
+    "12-facturacion/consultar-comprobantes": {
+      "route": "12-facturacion/consultar-comprobantes",
+      "title": "Consultar y administrar comprobantes",
+      "module": "12-facturacion",
+      "moduleTitle": "Facturación",
+      "source": "pages/12-facturacion--consultar-comprobantes.html",
+      "product": "pms"
+    },
+    "12-facturacion/clientes-receptores": {
+      "route": "12-facturacion/clientes-receptores",
+      "title": "Clientes o receptores fiscales",
+      "module": "12-facturacion",
+      "moduleTitle": "Facturación",
+      "source": "pages/12-facturacion--clientes-receptores.html",
+      "product": "pms"
+    },
+    "12-facturacion/generar-factura": {
+      "route": "12-facturacion/generar-factura",
+      "title": "Generar una factura",
+      "module": "12-facturacion",
+      "moduleTitle": "Facturación",
+      "source": "pages/12-facturacion--generar-factura.html",
+      "product": "pms"
+    },
+    "12-facturacion/generar-complemento-pago": {
+      "route": "12-facturacion/generar-complemento-pago",
+      "title": "Generar complemento de pago",
+      "module": "12-facturacion",
+      "moduleTitle": "Facturación",
+      "source": "pages/12-facturacion--generar-complemento-pago.html",
+      "product": "pms"
+    },
+    "12-facturacion/cancelar-cfdi": {
+      "route": "12-facturacion/cancelar-cfdi",
+      "title": "Cancelar un CFDI",
+      "module": "12-facturacion",
+      "moduleTitle": "Facturación",
+      "source": "pages/12-facturacion--cancelar-cfdi.html",
+      "product": "pms"
+    },
+    "12-facturacion/matriz-cobertura": {
+      "route": "12-facturacion/matriz-cobertura",
+      "title": "Matriz de cobertura de Facturación",
+      "module": "12-facturacion",
+      "moduleTitle": "Facturación",
+      "source": "pages/12-facturacion--matriz-cobertura.html",
+      "product": "pms"
+    },
+    "12-facturacion/opciones-extras-y-regenerar-pdf": {
+      "route": "12-facturacion/opciones-extras-y-regenerar-pdf",
+      "title": "Opciones Extras de CFDI y regenerar PDF",
+      "module": "12-facturacion",
+      "moduleTitle": "Facturación",
+      "product": "pms",
+      "source": "pages/12-facturacion--opciones-extras-y-regenerar-pdf.html"
+    },
+    "13-configuracion-y-seguridad": {
+      "route": "13-configuracion-y-seguridad",
+      "title": "Configuración y seguridad",
+      "module": "13-configuracion-y-seguridad",
+      "moduleTitle": "Configuración y seguridad",
+      "source": "pages/13-configuracion-y-seguridad.html",
+      "product": "pms"
+    },
+    "13-configuracion-y-seguridad/general-turnos-correo": {
+      "route": "13-configuracion-y-seguridad/general-turnos-correo",
+      "title": "Configuración general, disponibilidad, correo y turnos",
+      "module": "13-configuracion-y-seguridad",
+      "moduleTitle": "Configuración y seguridad",
+      "source": "pages/13-configuracion-y-seguridad--general-turnos-correo.html",
+      "product": "pms"
+    },
+    "13-configuracion-y-seguridad/usuarios-roles-permisos": {
+      "route": "13-configuracion-y-seguridad/usuarios-roles-permisos",
+      "title": "Usuarios, roles y permisos",
+      "module": "13-configuracion-y-seguridad",
+      "moduleTitle": "Configuración y seguridad",
+      "source": "pages/13-configuracion-y-seguridad--usuarios-roles-permisos.html",
+      "product": "pms"
+    },
+    "13-configuracion-y-seguridad/habitaciones-tarifas-limpieza": {
+      "route": "13-configuracion-y-seguridad/habitaciones-tarifas-limpieza",
+      "title": "Habitaciones, tipos, tarifas y tiempos de limpieza",
+      "module": "13-configuracion-y-seguridad",
+      "moduleTitle": "Configuración y seguridad",
+      "source": "pages/13-configuracion-y-seguridad--habitaciones-tarifas-limpieza.html",
+      "product": "pms"
+    },
+    "13-configuracion-y-seguridad/cuentas-impuestos-destinos": {
+      "route": "13-configuracion-y-seguridad/cuentas-impuestos-destinos",
+      "title": "Grupos, cuentas, impuestos y destinos de cargo",
+      "module": "13-configuracion-y-seguridad",
+      "moduleTitle": "Configuración y seguridad",
+      "source": "pages/13-configuracion-y-seguridad--cuentas-impuestos-destinos.html",
+      "product": "pms"
+    },
+    "13-configuracion-y-seguridad/mercado-agencias-asociados": {
+      "route": "13-configuracion-y-seguridad/mercado-agencias-asociados",
+      "title": "Mercado, agencias, crédito y asociados de negocio",
+      "module": "13-configuracion-y-seguridad",
+      "moduleTitle": "Configuración y seguridad",
+      "source": "pages/13-configuracion-y-seguridad--mercado-agencias-asociados.html",
+      "product": "pms"
+    },
+    "13-configuracion-y-seguridad/facturacion-reportes-restaurante-licencia": {
+      "route": "13-configuracion-y-seguridad/facturacion-reportes-restaurante-licencia",
+      "title": "Parámetros de facturación, reportes, restaurante y licencia",
+      "module": "13-configuracion-y-seguridad",
+      "moduleTitle": "Configuración y seguridad",
+      "source": "pages/13-configuracion-y-seguridad--facturacion-reportes-restaurante-licencia.html",
+      "product": "pms"
+    },
+    "13-configuracion-y-seguridad/matriz-cobertura": {
+      "route": "13-configuracion-y-seguridad/matriz-cobertura",
+      "title": "Matriz de cobertura de Configuración y seguridad",
+      "module": "13-configuracion-y-seguridad",
+      "moduleTitle": "Configuración y seguridad",
+      "source": "pages/13-configuracion-y-seguridad--matriz-cobertura.html",
+      "product": "pms"
+    },
+    "13-configuracion-y-seguridad/panel-actual-y-catalogos": {
+      "route": "13-configuracion-y-seguridad/panel-actual-y-catalogos",
+      "title": "Panel actual y catálogos de PMS",
+      "module": "13-configuracion-y-seguridad",
+      "moduleTitle": "Configuración y seguridad",
+      "product": "pms",
+      "source": "pages/13-configuracion-y-seguridad--panel-actual-y-catalogos.html"
+    },
+    "13-configuracion-y-seguridad/api-y-sesiones": {
+      "route": "13-configuracion-y-seguridad/api-y-sesiones",
+      "title": "Configuración API y Sesiones Activas",
+      "module": "13-configuracion-y-seguridad",
+      "moduleTitle": "Configuración y seguridad",
+      "product": "pms",
+      "source": "pages/13-configuracion-y-seguridad--api-y-sesiones.html"
+    },
+    "13-configuracion-y-seguridad/correo-y-layouts": {
+      "route": "13-configuracion-y-seguridad/correo-y-layouts",
+      "title": "Correo empresarial y layouts",
+      "module": "13-configuracion-y-seguridad",
+      "moduleTitle": "Configuración y seguridad",
+      "product": "pms",
+      "source": "pages/13-configuracion-y-seguridad--correo-y-layouts.html"
+    },
+    "13-configuracion-y-seguridad/inventario-de-items": {
+      "route": "13-configuracion-y-seguridad/inventario-de-items",
+      "title": "Inventario de items por habitación",
+      "module": "13-configuracion-y-seguridad",
+      "moduleTitle": "Configuración y seguridad",
+      "product": "pms",
+      "source": "pages/13-configuracion-y-seguridad--inventario-de-items.html"
+    },
+    "14-reportes": {
+      "route": "14-reportes",
+      "title": "Reportes de EndevourPMS",
+      "module": "14-reportes",
+      "moduleTitle": "Reportes",
+      "source": "pages/14-reportes.html",
+      "product": "pms"
+    },
+    "14-reportes/01-centro-de-reportes": {
+      "route": "14-reportes/01-centro-de-reportes",
+      "title": "Centro de Reportes del Rack",
+      "module": "14-reportes",
+      "moduleTitle": "Reportes",
+      "source": "pages/14-reportes--01-centro-de-reportes.html",
+      "product": "pms"
+    },
+    "14-reportes/02-reportes-por-modulo": {
+      "route": "14-reportes/02-reportes-por-modulo",
+      "title": "Reportes desde cada módulo",
+      "module": "14-reportes",
+      "moduleTitle": "Reportes",
+      "source": "pages/14-reportes--02-reportes-por-modulo.html",
+      "product": "pms"
+    },
+    "14-reportes/03-filtros-vista-previa-impresion-y-exportacion": {
+      "route": "14-reportes/03-filtros-vista-previa-impresion-y-exportacion",
+      "title": "Filtros, vista previa, impresión y exportación",
+      "module": "14-reportes",
+      "moduleTitle": "Reportes",
+      "source": "pages/14-reportes--03-filtros-vista-previa-impresion-y-exportacion.html",
+      "product": "pms"
+    },
+    "14-reportes/04-administracion-de-plantillas-repx": {
+      "route": "14-reportes/04-administracion-de-plantillas-repx",
+      "title": "Administración de plantillas .repx",
+      "module": "14-reportes",
+      "moduleTitle": "Reportes",
+      "source": "pages/14-reportes--04-administracion-de-plantillas-repx.html",
+      "product": "pms"
+    },
+    "14-reportes/05-reportes-dinamicos-administradores": {
+      "route": "14-reportes/05-reportes-dinamicos-administradores",
+      "title": "Reportes dinámicos",
+      "module": "14-reportes",
+      "moduleTitle": "Reportes",
+      "source": "pages/14-reportes--05-reportes-dinamicos-administradores.html",
+      "product": "pms"
+    },
+    "14-reportes/06-solucion-de-problemas": {
+      "route": "14-reportes/06-solucion-de-problemas",
+      "title": "Solución de problemas de reportes",
+      "module": "14-reportes",
+      "moduleTitle": "Reportes",
+      "source": "pages/14-reportes--06-solucion-de-problemas.html",
+      "product": "pms"
+    },
+    "14-reportes/07-tickets-impresion-y-diseno": {
+      "route": "14-reportes/07-tickets-impresion-y-diseno",
+      "title": "Tickets: impresión, vista previa y diseño",
+      "module": "14-reportes",
+      "moduleTitle": "Reportes",
+      "source": "pages/14-reportes--07-tickets-impresion-y-diseno.html",
+      "product": "pms"
+    },
+    "14-reportes/08-fichas-detalladas-de-cada-reporte": {
+      "route": "14-reportes/08-fichas-detalladas-de-cada-reporte",
+      "title": "Fichas detalladas de cada reporte operativo",
+      "module": "14-reportes",
+      "moduleTitle": "Reportes",
+      "source": "pages/14-reportes--08-fichas-detalladas-de-cada-reporte.html",
+      "product": "pms"
+    },
+    "14-reportes/09-procedimientos-administrativos-campo-por-campo": {
+      "route": "14-reportes/09-procedimientos-administrativos-campo-por-campo",
+      "title": "Procedimientos administrativos de reportes, campo por campo",
+      "module": "14-reportes",
+      "moduleTitle": "Reportes",
+      "source": "pages/14-reportes--09-procedimientos-administrativos-campo-por-campo.html",
+      "product": "pms"
+    },
+    "14-reportes/matriz-cobertura": {
+      "route": "14-reportes/matriz-cobertura",
+      "title": "Matriz de cobertura técnica y funcional",
+      "module": "14-reportes",
+      "moduleTitle": "Reportes",
+      "source": "pages/14-reportes--matriz-cobertura.html",
+      "product": "pms"
+    },
+    "14-reportes/10-reportes-y-filtros-actuales": {
+      "route": "14-reportes/10-reportes-y-filtros-actuales",
+      "title": "Reportes y filtros actuales de PMS",
+      "module": "14-reportes",
+      "moduleTitle": "Reportes",
+      "product": "pms",
+      "source": "pages/14-reportes--10-reportes-y-filtros-actuales.html"
+    },
+    "17-referencia": {
+      "route": "17-referencia",
+      "title": "Referencia rápida",
+      "module": "17-referencia",
+      "moduleTitle": "Referencia",
+      "source": "pages/17-referencia.html",
+      "product": "pms"
+    },
+    "17-referencia/glosario": {
+      "route": "17-referencia/glosario",
+      "title": "Glosario operativo",
+      "module": "17-referencia",
+      "moduleTitle": "Referencia",
+      "source": "pages/17-referencia--glosario.html",
+      "product": "pms"
+    },
+    "17-referencia/preguntas-frecuentes": {
+      "route": "17-referencia/preguntas-frecuentes",
+      "title": "Preguntas frecuentes",
+      "module": "17-referencia",
+      "moduleTitle": "Referencia",
+      "source": "pages/17-referencia--preguntas-frecuentes.html",
+      "product": "pms"
+    },
+    "17-referencia/matriz-cobertura-global": {
+      "route": "17-referencia/matriz-cobertura-global",
+      "title": "Matriz global de cobertura",
+      "module": "17-referencia",
+      "moduleTitle": "Referencia",
+      "source": "pages/17-referencia--matriz-cobertura-global.html",
+      "product": "pms"
+    },
+    "pos": {
+      "route": "pos",
+      "title": "Manual de Endevour POS",
+      "module": "pos",
+      "moduleTitle": "Endevour POS",
+      "product": "pos",
+      "source": "pages/pos.html"
+    },
+    "15-restaurante": {
+      "route": "15-restaurante",
+      "title": "Manual de usuario — Restaurante (Endevour POS)",
+      "module": "15-restaurante",
+      "moduleTitle": "Restaurante",
+      "source": "pages/15-restaurante.html",
+      "product": "pos"
+    },
+    "15-restaurante/01-acceso-y-rack-de-mesas": {
+      "route": "15-restaurante/01-acceso-y-rack-de-mesas",
+      "title": "Acceso, ventana principal y rack de mesas",
+      "module": "15-restaurante",
+      "moduleTitle": "Restaurante",
+      "source": "pages/15-restaurante--01-acceso-y-rack-de-mesas.html",
+      "product": "pos"
+    },
+    "15-restaurante/02-cuentas-cheques-y-estados": {
+      "route": "15-restaurante/02-cuentas-cheques-y-estados",
+      "title": "Cuentas, cheques y estado de cuenta",
+      "module": "15-restaurante",
+      "moduleTitle": "Restaurante",
+      "source": "pages/15-restaurante--02-cuentas-cheques-y-estados.html",
+      "product": "pos"
+    },
+    "15-restaurante/03-pedidos-y-comandas": {
+      "route": "15-restaurante/03-pedidos-y-comandas",
+      "title": "Pedidos y comandas",
+      "module": "15-restaurante",
+      "moduleTitle": "Restaurante",
+      "source": "pages/15-restaurante--03-pedidos-y-comandas.html",
+      "product": "pos"
+    },
+    "15-restaurante/04-movimientos-y-ajustes": {
+      "route": "15-restaurante/04-movimientos-y-ajustes",
+      "title": "Servicios, propinas, ajustes y cancelaciones",
+      "module": "15-restaurante",
+      "moduleTitle": "Restaurante",
+      "source": "pages/15-restaurante--04-movimientos-y-ajustes.html",
+      "product": "pos"
+    },
+    "15-restaurante/05-cobro-y-cargo-a-habitacion": {
+      "route": "15-restaurante/05-cobro-y-cargo-a-habitacion",
+      "title": "Cobro, pagos y cargo a habitación",
+      "module": "15-restaurante",
+      "moduleTitle": "Restaurante",
+      "source": "pages/15-restaurante--05-cobro-y-cargo-a-habitacion.html",
+      "product": "pos"
+    },
+    "15-restaurante/06-division-traspasos-y-unificacion": {
+      "route": "15-restaurante/06-division-traspasos-y-unificacion",
+      "title": "Reasignar, dividir, traspasar y unificar",
+      "module": "15-restaurante",
+      "moduleTitle": "Restaurante",
+      "source": "pages/15-restaurante--06-division-traspasos-y-unificacion.html",
+      "product": "pos"
+    },
+    "15-restaurante/07-historial-y-supervision": {
+      "route": "15-restaurante/07-historial-y-supervision",
+      "title": "Historial, reactivación y supervisión",
+      "module": "15-restaurante",
+      "moduleTitle": "Restaurante",
+      "source": "pages/15-restaurante--07-historial-y-supervision.html",
+      "product": "pos"
+    },
+    "15-restaurante/08-catalogos-y-configuracion": {
+      "route": "15-restaurante/08-catalogos-y-configuracion",
+      "title": "Catálogos y configuración de Restaurante",
+      "module": "15-restaurante",
+      "moduleTitle": "Restaurante",
+      "source": "pages/15-restaurante--08-catalogos-y-configuracion.html",
+      "product": "pos"
+    },
+    "15-restaurante/09-problemas-frecuentes": {
+      "route": "15-restaurante/09-problemas-frecuentes",
+      "title": "Problemas frecuentes y operación segura",
+      "module": "15-restaurante",
+      "moduleTitle": "Restaurante",
+      "source": "pages/15-restaurante--09-problemas-frecuentes.html",
+      "product": "pos"
+    },
+    "15-restaurante/10-procedimientos-operativos-completos": {
+      "route": "15-restaurante/10-procedimientos-operativos-completos",
+      "title": "Procedimientos operativos completos de Restaurante",
+      "module": "15-restaurante",
+      "moduleTitle": "Restaurante",
+      "source": "pages/15-restaurante--10-procedimientos-operativos-completos.html",
+      "product": "pos"
+    },
+    "15-restaurante/11-catalogos-procedimientos-completos": {
+      "route": "15-restaurante/11-catalogos-procedimientos-completos",
+      "title": "Catálogos de Restaurante: procedimientos completos",
+      "module": "15-restaurante",
+      "moduleTitle": "Restaurante",
+      "source": "pages/15-restaurante--11-catalogos-procedimientos-completos.html",
+      "product": "pos"
+    },
+    "15-restaurante/12-procedimientos-especiales-completos": {
+      "route": "15-restaurante/12-procedimientos-especiales-completos",
+      "title": "Procedimientos especiales de Restaurante",
+      "module": "15-restaurante",
+      "moduleTitle": "Restaurante",
+      "source": "pages/15-restaurante--12-procedimientos-especiales-completos.html",
+      "product": "pos"
+    },
+    "15-restaurante/matriz-cobertura": {
+      "route": "15-restaurante/matriz-cobertura",
+      "title": "Matriz de cobertura — Restaurante",
+      "module": "15-restaurante",
+      "moduleTitle": "Restaurante",
+      "source": "pages/15-restaurante--matriz-cobertura.html",
+      "product": "pos"
+    },
+    "15-restaurante/13-buscador-y-solo-rapidos": {
+      "route": "15-restaurante/13-buscador-y-solo-rapidos",
+      "title": "Buscador Global y vista Solo rápidos",
+      "module": "15-restaurante",
+      "moduleTitle": "Restaurante",
+      "product": "pos",
+      "source": "pages/15-restaurante--13-buscador-y-solo-rapidos.html"
+    },
+    "pos-configuracion": {
+      "route": "pos-configuracion",
+      "title": "Configuración de Endevour POS",
+      "module": "pos-configuracion",
+      "moduleTitle": "Configuración de POS",
+      "product": "pos",
+      "source": "pages/pos-configuracion.html"
+    },
+    "pos-configuracion/horarios-y-listas": {
+      "route": "pos-configuracion/horarios-y-listas",
+      "title": "Horarios y listas de platillos",
+      "module": "pos-configuracion",
+      "moduleTitle": "Configuración de POS",
+      "product": "pos",
+      "source": "pages/pos-configuracion--horarios-y-listas.html"
+    },
+    "pos-configuracion/impresoras": {
+      "route": "pos-configuracion/impresoras",
+      "title": "Configurar impresoras de POS",
+      "module": "pos-configuracion",
+      "moduleTitle": "Configuración de POS",
+      "product": "pos",
+      "source": "pages/pos-configuracion--impresoras.html"
+    },
+    "pos-configuracion/cuentas-de-pago": {
+      "route": "pos-configuracion/cuentas-de-pago",
+      "title": "Cuentas de Pago para cobrar",
+      "module": "pos-configuracion",
+      "moduleTitle": "Configuración de POS",
+      "product": "pos",
+      "source": "pages/pos-configuracion--cuentas-de-pago.html"
+    },
+    "pos-configuracion/usuarios-roles-licencia": {
+      "route": "pos-configuracion/usuarios-roles-licencia",
+      "title": "Usuarios, roles, permisos y licencia de POS",
+      "module": "pos-configuracion",
+      "moduleTitle": "Configuración de POS",
+      "product": "pos",
+      "source": "pages/pos-configuracion--usuarios-roles-licencia.html"
+    },
+    "pos-configuracion/platillos-e-imagenes": {
+      "route": "pos-configuracion/platillos-e-imagenes",
+      "title": "Platillos, iconos e imágenes",
+      "module": "pos-configuracion",
+      "moduleTitle": "Configuración de POS",
+      "product": "pos",
+      "source": "pages/pos-configuracion--platillos-e-imagenes.html"
+    },
+    "pos-reportes": {
+      "route": "pos-reportes",
+      "title": "Reportes disponibles de Endevour POS",
+      "module": "pos-reportes",
+      "moduleTitle": "Reportes de POS",
+      "product": "pos",
+      "source": "pages/pos-reportes.html"
+    }
+  }
+}

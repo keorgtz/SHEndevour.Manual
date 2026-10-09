@@ -15,7 +15,7 @@ from PIL import Image
 
 
 WEB_ROOT = Path(__file__).resolve().parents[1]
-SOURCE_ROOT = WEB_ROOT.parent / "SHEUserManual"
+from source_model import SOURCE_ROOT, load_sources
 PAGES_ROOT = WEB_ROOT / "content" / "pages"
 FORBIDDEN_RUNTIME = re.compile(
     r"\b(react|vue|angular|bootstrap|tailwind|jquery)\b|"
@@ -96,14 +96,15 @@ def main() -> int:
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     generated_report = json.loads(report_path.read_text(encoding="utf-8"))
     pages: dict[str, dict[str, object]] = catalog["pages"]
-    source_files = sorted(SOURCE_ROOT.rglob("*.md"))
+    source_manifest, source_documents = load_sources()
+    source_files = [document[0] for document in source_documents.values()]
     fragment_files = sorted(PAGES_ROOT.glob("*.html"))
 
-    check(len(source_files) == 138, f"Se esperaban 138 Markdown públicos y se encontraron {len(source_files)}", failures)
+    check(set(pages) == set(source_documents), "Source/catalog routes differ", failures)
     check(len(pages) == len(source_files), "El catálogo no conserva todos los documentos fuente", failures)
     check(len(fragment_files) == len(pages), "La cantidad de fragmentos HTML no coincide con el catálogo", failures)
     check(catalog["documentCount"] == len(pages), "documentCount del catálogo es incorrecto", failures)
-    check(catalog["moduleCount"] == 17 == len(catalog["modules"]), "El índice debe contener 17 módulos públicos", failures)
+    check(catalog["moduleCount"] == len(source_manifest["modules"]) == len(catalog["modules"]), "El índice no conserva los módulos fuente", failures)
     check(len(set(pages)) == len(pages), "Hay rutas duplicadas en el catálogo", failures)
 
     expected_routes = {"/" if key == "/" else key.lstrip("/") for key in pages}
@@ -171,24 +172,38 @@ def main() -> int:
         nxt = pages[cursor]["next"]
         cursor = None if nxt is None else ("/" if nxt == "/" else str(nxt).lstrip("/"))
     check(cursor is None, "La navegación anterior/siguiente contiene un ciclo", failures)
-    check(set(visited) == expected_routes, "La navegación anterior/siguiente no cubre las 138 páginas públicas", failures)
+    check(set(visited) == expected_routes, "La navegación anterior/siguiente no cubre todas las páginas públicas", failures)
 
-    source_texts = [path.read_text(encoding="utf-8") for path in source_files]
-    source_tables = sum(
-        sum(
-            1
-            for index, line in enumerate(lines[:-1])
-            if "|" in line and is_table_separator(lines[index + 1])
-        )
-        for lines in (text.replace("\r\n", "\n").split("\n") for text in source_texts)
-    )
-    source_diagrams = sum(text.count("```mermaid") for text in source_texts)
-    source_tasks = sum(len(re.findall(r"(?m)^\s*[-*+]\s+\[[ xX]\]\s+", text)) for text in source_texts)
-    source_headings = sum(len(re.findall(r"(?m)^#{1,6}\s+", text)) for text in source_texts)
-    check(source_tables == generated_tables == 168, f"Tablas: fuente={source_tables}, HTML={generated_tables}", failures)
-    check(source_diagrams == generated_diagrams == 14, f"Diagramas: fuente={source_diagrams}, HTML={generated_diagrams}", failures)
-    check(source_tasks == generated_tasks == 19, f"Tareas: fuente={source_tasks}, HTML={generated_tasks}", failures)
-    check(source_headings == len(search_index) == 926, f"Índice: encabezados={source_headings}, entradas={len(search_index)}", failures)
+    source_texts = [document[1] for document in source_documents.values()]
+    source_tables = sum(d[2].tables for d in source_documents.values())
+    source_diagrams = sum(d[2].diagrams for d in source_documents.values())
+    source_tasks = sum(d[2].tasks for d in source_documents.values())
+    source_headings = sum(len(d[2].headings) for d in source_documents.values())
+    check(source_tables == generated_tables, f"Tables: source={source_tables}, output={generated_tables}", failures)
+    check(source_diagrams == generated_diagrams, "Source/output diagrams differ", failures)
+    check(source_tasks == generated_tasks, "Source/output tasks differ", failures)
+    check(source_headings == len(search_index), "Headings/search index count differs", failures)
+    for route, (_, markup, _) in source_documents.items():
+        check((WEB_ROOT / pages[route]["content"]).read_text(encoding="utf-8") == markup, f"Source/output differs: {route}", failures)
+    legacy_links = json.loads((WEB_ROOT / "maintenance/legacy-links.json").read_text(encoding="utf-8"))
+    for route, anchors in legacy_links.items():
+        check(route in pages, f"Published route disappeared: {route}", failures)
+        if route in inspectors:
+            check(set(anchors).issubset(inspectors[route].ids), f"Published anchors disappeared: {route}", failures)
+    coverage = json.loads((WEB_ROOT / "maintenance/coverage.json").read_text(encoding="utf-8"))
+    for key, product in coverage["products"].items():
+        check(catalog["products"][key]["coveredVersion"] == product["coveredVersion"], f"Product checkpoint mismatch: {key}", failures)
+        check(pages[key]["product"] == key, f"Wrong product home: {key}", failures)
+        check(product["coveredVersion"] in source_documents[key][2].plain_text, f"Product home version missing: {key}", failures)
+        check(product["coveredVersion"] in source_documents["/"][2].plain_text, f"Landing version missing: {key}", failures)
+        for route in product["reviewedRoutes"]:
+            check(route in pages and pages[route]["product"] in {key, "shared"}, f"Review route scope mismatch: {key}/{route}", failures)
+    for module in catalog["modules"]:
+        check(module["product"] in {"pms", "pos", "shared"}, "Unknown product module", failures)
+        for page in module["pages"]:
+            check(pages[page["route"]]["product"] == module["product"], "Mixed product module", failures)
+    for entry in search_index:
+        check(entry["product"] == pages[entry["route"]]["product"], "Search product differs from page", failures)
     check(sum(1 for item in search_index if not item["anchor"]) == len(pages), "Falta una entrada principal de búsqueda por documento", failures)
     direct_registration_entries = [item for item in search_index if item["route"] == "02-rack/03-registro-directo"]
     check(
@@ -199,7 +214,7 @@ def main() -> int:
     )
 
     module_routes = {str(module["route"]) for module in catalog["modules"]}
-    check(len(module_routes) == 17, "Hay módulos repetidos en la navegación", failures)
+    check(len(module_routes) == len(catalog["modules"]), "Hay módulos repetidos en la navegación", failures)
     for module in catalog["modules"]:
         check(bool(module["pages"]), f"El módulo {module['title']} quedó vacío", failures)
         check(str(module["route"]) in expected_routes, f"El módulo {module['title']} no tiene portada", failures)
@@ -280,6 +295,8 @@ def main() -> int:
 
     checks.update(
         {
+            "products": catalog["products"],
+            "publishedRoutesAndAnchors": "preserved",
             "version": catalog["version"],
             "sourceDocuments": len(source_files),
             "generatedDocuments": len(fragment_files),

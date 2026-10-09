@@ -1,0 +1,1204 @@
+{
+  "/": [
+    "manual-de-usuario-de-endevourpms",
+    "como-usar-este-manual",
+    "indice-general-por-modulo",
+    "recorrido-general",
+    "alcance-y-fuente"
+  ],
+  "00-guia-general": [
+    "guia-general",
+    "indice"
+  ],
+  "00-guia-general/convenciones": [
+    "convenciones-del-manual",
+    "tipos-de-datos",
+    "acciones-habituales",
+    "fechas-y-fecha-de-trabajo"
+  ],
+  "00-guia-general/como-leer-cada-procedimiento": [
+    "como-leer-cada-procedimiento",
+    "regla-de-captura-minima",
+    "regla-de-confirmacion"
+  ],
+  "00-guia-general/permisos-configuracion-y-estados": [
+    "permisos-configuracion-y-estados",
+    "por-que-una-funcion-puede-no-estar-disponible",
+    "como-identificar-la-causa",
+    "como-afectan-los-estados",
+    "confirmaciones"
+  ],
+  "00-guia-general/seguridad-y-buenas-practicas": [
+    "seguridad-y-buenas-practicas",
+    "antes-de-comenzar-el-turno",
+    "antes-de-guardar-una-operacion",
+    "operaciones-financieras",
+    "datos-personales-y-fiscales",
+    "durante-cargas-errores-o-lentitud",
+    "al-terminar"
+  ],
+  "00-guia-general/solucion-de-problemas": [
+    "solucion-de-problemas-comunes",
+    "diagnostico-rapido",
+    "tabla-de-problemas",
+    "informacion-necesaria-para-soporte"
+  ],
+  "01-inicio-y-navegacion": [
+    "inicio-sesion-y-vista-principal",
+    "indice",
+    "ruta-inicial"
+  ],
+  "01-inicio-y-navegacion/01-iniciar-sesion": [
+    "iniciar-sesion-y-seleccionar-turno",
+    "proposito",
+    "requisitos-y-estado-previo",
+    "partes-de-la-pantalla",
+    "paso-a-paso-completo",
+    "resultado-esperado",
+    "mensajes-errores-y-bloqueos",
+    "como-cancelar",
+    "permisos-y-seguridad"
+  ],
+  "01-inicio-y-navegacion/02-vista-principal-y-navegacion": [
+    "vista-principal-y-navegacion",
+    "proposito",
+    "ruta",
+    "zonas-de-la-pantalla",
+    "navegar-modulo-por-modulo",
+    "perfil-y-menu-colapsable",
+    "barra-inferior-revision-obligatoria",
+    "menu-de-mas-opciones",
+    "controles-de-ventana",
+    "errores-y-bloqueos",
+    "como-cancelar"
+  ],
+  "01-inicio-y-navegacion/03-resumen-del-dia": [
+    "resumen-del-dia",
+    "proposito-y-ruta",
+    "paso-a-paso",
+    "indicadores-superiores",
+    "paneles-de-detalle",
+    "totales-de-caja",
+    "resultado-esperado",
+    "errores-permisos-y-cancelacion"
+  ],
+  "01-inicio-y-navegacion/04-sesion-actualizacion-y-salida": [
+    "actualizar-cerrar-sesion-y-salir",
+    "actualizar-toda-la-vista-principal",
+    "consultar-el-aviso-de-licencia",
+    "historial-de-cambios",
+    "cerrar-sesion",
+    "cerrar-la-aplicacion",
+    "errores-y-prevencion"
+  ],
+  "01-inicio-y-navegacion/flujos": [
+    "flujos-rapidos-de-inicio",
+    "entrar-y-comenzar-a-operar",
+    "terminar-el-uso-en-equipo-compartido"
+  ],
+  "01-inicio-y-navegacion/matriz-cobertura": [
+    "matriz-de-cobertura-inicio-y-navegacion"
+  ],
+  "02-rack": [
+    "rack-de-habitaciones",
+    "indice",
+    "ruta",
+    "regla-de-seguridad"
+  ],
+  "02-rack/01-entender-el-rack": [
+    "entender-el-rack-sus-tarjetas-y-estados",
+    "proposito",
+    "paso-a-paso-para-entrar",
+    "informacion-de-una-tarjeta",
+    "estados-y-accion-del-clic-unico",
+    "resultado-visual-y-errores",
+    "permisos-y-cancelacion"
+  ],
+  "02-rack/02-buscar-filtrar-y-pisos": [
+    "buscar-filtrar-y-cambiar-de-piso-o-zona",
+    "proposito",
+    "controles",
+    "paso-a-paso-buscar",
+    "paso-a-paso-filtrar-por-estado",
+    "variantes-bloqueos-y-cancelacion"
+  ],
+  "02-rack/03-registro-directo": [
+    "registrar-un-huesped-directo-desde-el-rack",
+    "proposito",
+    "ruta-y-estado-previo",
+    "etapa-1-seleccionar-fecha-de-salida",
+    "etapa-2-llenar-el-formulario-de-registro",
+    "estancia-y-relaciones",
+    "tarifa-y-ocupacion",
+    "cliente-origen-y-comercializacion",
+    "contacto-e-identificacion",
+    "acciones-auxiliares",
+    "etapa-3-validar-confirmar-y-comprobar",
+    "variantes-y-errores",
+    "como-cancelar"
+  ],
+  "02-rack/04-reserva-de-hoy-y-grupos": [
+    "registrar-una-reserva-de-hoy-o-un-grupo",
+    "reserva-individual-pendiente-para-hoy",
+    "proposito-y-ruta",
+    "paso-a-paso",
+    "alojar-a-otra-persona-en-vez-de-la-reserva",
+    "reserva-perteneciente-a-un-grupo",
+    "requisitos",
+    "bloqueo-por-cuenta-maestra",
+    "elegir-modo-de-llegada",
+    "modo-individual",
+    "registro-rapido",
+    "cancelacion-y-permisos"
+  ],
+  "02-rack/05-habitacion-ocupada": [
+    "habitacion-ocupada-estado-de-cuenta-y-modificacion",
+    "abrir-estado-de-cuenta-movimientos",
+    "modificar-los-datos-del-registro",
+    "cambio-de-habitacion",
+    "campos-y-reglas",
+    "como-cancelar"
+  ],
+  "02-rack/06-limpieza-desde-rack": [
+    "habitacion-sucia-y-funciones-de-limpieza",
+    "proposito-y-estados-previos",
+    "flujo-rapido-con-clic-unico-en-vacia-sucia",
+    "asignar",
+    "comenzar",
+    "terminar",
+    "menu-de-tres-puntos-funciones-completas",
+    "errores-y-bloqueos",
+    "permisos-y-cancelacion"
+  ],
+  "02-rack/07-mantenimiento-y-bloqueo": [
+    "mantenimiento-bloqueo-y-liberacion",
+    "dar-de-alta-desde-tres-puntos",
+    "editar-mantenimiento",
+    "liberar-con-clic-en-tarjeta",
+    "cancelacion-permisos-y-errores"
+  ],
+  "02-rack/08-menu-tres-puntos": [
+    "menu-de-tres-puntos-y-reactivacion",
+    "proposito",
+    "acciones-y-requisitos",
+    "reactivar-el-ultimo-checkout",
+    "bloqueos",
+    "cancelacion-y-seguridad"
+  ],
+  "02-rack/09-diseno-del-rack": [
+    "diseno-del-rack-y-cambios-masivos",
+    "proposito-y-permiso",
+    "entrar-mover-y-guardar",
+    "salir-sin-guardar",
+    "cambio-masivo",
+    "errores-y-cancelacion"
+  ],
+  "02-rack/10-acciones-superiores-y-reportes": [
+    "camaristas-asignacion-rapida-y-reportes",
+    "camaristas-en-turno",
+    "asignacion-rapida",
+    "reportes",
+    "permisos-y-cancelacion"
+  ],
+  "02-rack/flujos": [
+    "flujos-del-rack"
+  ],
+  "02-rack/matriz-cobertura": [
+    "matriz-de-cobertura-rack"
+  ],
+  "03-disponibilidad": [
+    "disponibilidad",
+    "indice",
+    "ruta"
+  ],
+  "03-disponibilidad/01-planificador-por-habitacion": [
+    "planificador-por-habitacion",
+    "proposito",
+    "ruta-y-requisitos",
+    "controles",
+    "paso-a-paso-consultar-un-periodo",
+    "interpretar-bloques",
+    "resultado-variantes-y-errores",
+    "como-cancelar"
+  ],
+  "03-disponibilidad/02-visores-del-planificador": [
+    "visores-del-planificador",
+    "abrir-y-cerrar",
+    "visor-de-registro",
+    "datos-de-registro",
+    "datos-de-huesped",
+    "acciones",
+    "visor-de-reservacion",
+    "visor-de-mantenimiento-bloqueo",
+    "errores-permisos-y-cancelacion"
+  ],
+  "03-disponibilidad/03-disponibilidad-por-tipo": [
+    "disponibilidad-por-tipo",
+    "proposito",
+    "ruta",
+    "controles-y-campos",
+    "paso-a-paso",
+    "como-se-calcula",
+    "variantes-y-precauciones",
+    "cancelacion-y-permisos"
+  ],
+  "03-disponibilidad/04-detalle-e-impresion": [
+    "detalle-por-celda-e-impresion",
+    "abrir-disponibilidad-detallada",
+    "imprimir-el-resumen-por-tipo",
+    "imprimir-el-detalle",
+    "errores-permisos-y-cancelacion"
+  ],
+  "03-disponibilidad/flujos": [
+    "flujos-de-disponibilidad"
+  ],
+  "03-disponibilidad/matriz-cobertura": [
+    "matriz-de-cobertura-disponibilidad"
+  ],
+  "04-reservaciones": [
+    "reservaciones",
+    "como-llegar-desde-la-vista-principal",
+    "indice-del-modulo",
+    "subindice-rapido-por-tarea"
+  ],
+  "04-reservaciones/01-pantalla-consulta-y-filtros": [
+    "pantalla-consulta-y-filtros",
+    "pestanas",
+    "localizar-y-seleccionar-una-reservacion",
+    "controles-generales",
+    "errores-y-permisos"
+  ],
+  "04-reservaciones/02-crear-reservacion": [
+    "crear-una-reservacion",
+    "requisitos-previos",
+    "procedimiento-completo",
+    "todos-los-campos",
+    "seleccionar-tipo-y-habitacion",
+    "validaciones-y-variantes"
+  ],
+  "04-reservaciones/03-modificar-cancelar-y-reactivar": [
+    "modificar-cancelar-y-reactivar",
+    "modificar-una-reservacion",
+    "cancelar-una-reservacion",
+    "reactivar-una-reservacion"
+  ],
+  "04-reservaciones/04-estado-de-cuenta-confirmacion-y-tarjeta": [
+    "estado-de-cuenta-confirmacion-y-tarjeta",
+    "abrir-el-estado-de-cuenta-de-una-reserva",
+    "enviar-confirmacion-por-correo",
+    "generar-tarjeta-o-confirmacion-imprimible",
+    "permisos-y-errores"
+  ],
+  "04-reservaciones/05-notas-historico-y-trazabilidad": [
+    "notas-historico-y-trazabilidad",
+    "consultar-el-detalle-de-una-nota",
+    "reactivar-una-nota",
+    "historico",
+    "historia-de-huesped"
+  ],
+  "04-reservaciones/matriz-cobertura": [
+    "matriz-de-cobertura-reservaciones",
+    "lista-funcional-verificada"
+  ],
+  "05-registros-y-caja-recepcion": [
+    "registros-y-caja-recepcion",
+    "indice",
+    "subindice-rapido"
+  ],
+  "05-registros-y-caja-recepcion/01-pantalla-caja-recepcion": [
+    "pantalla-caja-recepcion",
+    "llegar-desde-mainwindow",
+    "pestanas",
+    "seleccionar-y-ejecutar",
+    "errores-comunes"
+  ],
+  "05-registros-y-caja-recepcion/02-registro-directo-caja-y-rack": [
+    "registro-directo-desde-caja-y-rack",
+    "requisitos",
+    "alta-directa-desde-caja-recepcion",
+    "alta-directa-desde-una-habitacion-verde-del-rack",
+    "tabla-completa-del-formulario",
+    "botones-del-formulario",
+    "validaciones"
+  ],
+  "05-registros-y-caja-recepcion/03-registro-con-reservacion-y-modificacion": [
+    "registro-con-reservacion-y-modificacion",
+    "registrar-una-reservacion-desde-caja-recepcion",
+    "registrar-la-reserva-desde-rack",
+    "modificar-un-registro",
+    "cancelar-la-edicion-y-permisos"
+  ],
+  "05-registros-y-caja-recepcion/04-estado-de-cuenta": [
+    "estado-de-cuenta",
+    "abrir-y-reconocer-la-ventana",
+    "seleccionar-folio-y-movimiento",
+    "botones-y-alcance",
+    "cuenta-maestra-y-credito"
+  ],
+  "05-registros-y-caja-recepcion/05-movimientos-cargos-pagos-ajustes-y-traspasos": [
+    "cargos-pagos-ajustes-y-traspasos",
+    "agregar-un-cargo",
+    "registrar-abono-pago",
+    "descuento",
+    "devolucion",
+    "modificar-o-eliminar",
+    "modificar-un-cargo-o-abono",
+    "eliminar-un-movimiento",
+    "traspasar-movimientos"
+  ],
+  "05-registros-y-caja-recepcion/06-dias-extras-destinos-y-cuenta-maestra": [
+    "dias-cargos-extras-destinos-y-cuenta-maestra",
+    "configurar-fecha-desde-rack",
+    "cargos-extras-programados",
+    "destino-de-cargos",
+    "vincular-cuenta-maestra"
+  ],
+  "05-registros-y-caja-recepcion/07-checkout-cancelacion-notas-e-historico": [
+    "checkout-cancelacion-reactivacion-notas-e-historico",
+    "checkout-o-dar-salida",
+    "cancelar-registro-activo",
+    "reactivar-un-checkout",
+    "notas-de-venta",
+    "historico-e-historia-de-huesped"
+  ],
+  "05-registros-y-caja-recepcion/08-selectores-y-subdialogos": [
+    "selectores-y-subdialogos-compartidos",
+    "procedimiento-comun",
+    "cliente",
+    "asociado-de-negocio",
+    "agencia-agente",
+    "reservacion",
+    "registro",
+    "cuenta-maestra-cuenta-al-margen",
+    "selector-de-tipo-de-cuenta-maestra",
+    "detalle-de-nota",
+    "traspaso"
+  ],
+  "05-registros-y-caja-recepcion/matriz-cobertura": [
+    "matriz-de-cobertura-registros-y-caja-recepcion"
+  ],
+  "06-grupos-de-huespedes": [
+    "grupos-de-huespedes",
+    "indice",
+    "subindice"
+  ],
+  "06-grupos-de-huespedes/01-pantalla-alta-edicion-y-cancelacion": [
+    "pantalla-alta-edicion-y-cancelacion",
+    "llegar-y-consultar",
+    "crear-un-grupo",
+    "editar",
+    "cancelar-grupo",
+    "estados"
+  ],
+  "06-grupos-de-huespedes/02-detalle-reservas-registros-y-cuenta-maestra": [
+    "detalle-reservas-registros-y-cuenta-maestra",
+    "abrir-el-detalle",
+    "reservaciones-del-grupo",
+    "nueva-reserva",
+    "anexar-una-existente",
+    "editar-marcar-maestra-o-quitar",
+    "registros-del-grupo",
+    "anexar-existente",
+    "editar-marcar-maestra-o-quitar-1",
+    "cuenta-maestra-del-grupo",
+    "usar-cuenta-al-margen",
+    "limpiar-o-cambiar"
+  ],
+  "06-grupos-de-huespedes/03-llegada-del-grupo": [
+    "llegada-del-grupo",
+    "preparacion-obligatoria",
+    "elegir-modo",
+    "habitaciones-separadas",
+    "registro-rapido",
+    "resultado-parcial-y-errores"
+  ],
+  "06-grupos-de-huespedes/matriz-cobertura": [
+    "matriz-de-cobertura-grupos"
+  ],
+  "07-cuentas-al-margen": [
+    "cuentas-al-margen",
+    "indice",
+    "subindice-rapido"
+  ],
+  "07-cuentas-al-margen/01-pantalla-y-alta": [
+    "pantalla-y-alta",
+    "llegar-desde-mainwindow",
+    "crear-una-cuenta-paso-a-paso",
+    "tabla-completa-de-campos",
+    "cliente-e-identificacion",
+    "botones-cancelacion-y-errores"
+  ],
+  "07-cuentas-al-margen/02-modificar-cancelar-y-vincular": [
+    "modificar-cancelar-y-vincular",
+    "modificar",
+    "cancelar-o-eliminar-una-cuenta-activa",
+    "vincular-desde-un-registro",
+    "vincular-desde-un-grupo"
+  ],
+  "07-cuentas-al-margen/03-estado-de-cuenta-y-movimientos": [
+    "estado-de-cuenta-y-movimientos",
+    "abrir",
+    "cargo",
+    "abono",
+    "descuento-y-devolucion",
+    "modificar-eliminar-traspasar-e-imprimir",
+    "liberar-un-folio-o-la-cuenta"
+  ],
+  "07-cuentas-al-margen/04-liberadas-notas-historico-y-reportes": [
+    "liberadas-notas-historico-y-reportes",
+    "liberadas",
+    "detalle-de-nota",
+    "reactivar-nota",
+    "historico-y-reportes"
+  ],
+  "07-cuentas-al-margen/matriz-cobertura": [
+    "matriz-de-cobertura-cuentas-al-margen"
+  ],
+  "08-ama-de-llaves": [
+    "ama-de-llaves",
+    "como-llegar",
+    "indice-del-modulo",
+    "secuencia-operativa-normal"
+  ],
+  "08-ama-de-llaves/01-tablero-estados-y-filtros": [
+    "tablero-estados-tarjetas-y-filtros",
+    "proposito",
+    "que-muestra-la-parte-superior",
+    "como-consultar-el-tablero-paso-a-paso",
+    "como-leer-una-tarjeta",
+    "estados-de-limpieza",
+    "cambiar-el-estatus-manual",
+    "efectos-especiales-de-vacia-limpia-sucia",
+    "cancelacion-errores-y-bloqueos"
+  ],
+  "08-ama-de-llaves/02-camaristas-en-turno": [
+    "seleccionar-camaristas-en-turno",
+    "proposito-y-requisitos",
+    "campos-y-controles-del-dialogo",
+    "paso-a-paso-con-flechas",
+    "paso-a-paso-arrastrando",
+    "variantes-y-advertencias"
+  ],
+  "08-ama-de-llaves/03-asignar-reasignar-y-quitar": [
+    "asignar-reasignar-y-quitar-una-asignacion",
+    "asignar-una-habitacion-individual",
+    "campos-del-dialogo-asignar-limpieza",
+    "paso-a-paso",
+    "reasignar-antes-de-comenzar",
+    "quitar-una-asignacion-pendiente",
+    "estados-de-habilitacion"
+  ],
+  "08-ama-de-llaves/04-iniciar-terminar-y-profunda": [
+    "comenzar-terminar-y-convertir-a-limpieza-profunda",
+    "comenzar-una-limpieza-pendiente",
+    "bloqueo-la-camarista-ya-limpia-otra-habitacion",
+    "pasar-una-limpieza-normal-activa-a-profunda",
+    "terminar-una-limpieza",
+    "cancelacion-y-recuperacion"
+  ],
+  "08-ama-de-llaves/05-asignacion-rapida": [
+    "asignacion-rapida-manual-y-automatica",
+    "proposito-y-acceso",
+    "controles-del-dialogo",
+    "distribucion-manual-paso-a-paso",
+    "distribucion-automatica-paso-a-paso",
+    "casos-especiales"
+  ],
+  "08-ama-de-llaves/06-huesped-y-discrepancias": [
+    "consultar-huesped-y-resolver-discrepancias",
+    "ver-huesped-desde-una-tarjeta",
+    "consultar-discrepancias",
+    "procedimiento-para-resolver-una-discrepancia"
+  ],
+  "08-ama-de-llaves/07-historial-y-bitacora": [
+    "historial-de-limpiezas-y-bitacora",
+    "diferencia-entre-ambas-consultas",
+    "consultar-historial-de-limpiezas",
+    "consultar-bitacora",
+    "errores-y-permisos"
+  ],
+  "08-ama-de-llaves/08-reportes": [
+    "reportes-de-ama-de-llaves",
+    "abrir-el-selector",
+    "reporte-actual-paso-a-paso",
+    "reporte-historico-paso-a-paso",
+    "restriccion-por-rol",
+    "resultados-vacios-y-errores"
+  ],
+  "08-ama-de-llaves/matriz-cobertura": [
+    "matriz-de-cobertura-ama-de-llaves",
+    "evidencia-tecnica-revisada"
+  ],
+  "09-mantenimientos": [
+    "mantenimientos",
+    "como-llegar",
+    "indice"
+  ],
+  "09-mantenimientos/01-consultar-y-filtrar-activos": [
+    "consultar-y-filtrar-mantenimientos-activos",
+    "proposito-y-ruta",
+    "controles-de-consulta",
+    "datos-de-cada-tarjeta",
+    "paso-a-paso-para-localizar-un-activo",
+    "lista-vacia-y-errores"
+  ],
+  "09-mantenimientos/02-agregar-desde-el-modulo": [
+    "agregar-desde-el-modulo-mantenimientos",
+    "proposito-y-requisitos",
+    "todos-los-campos-del-formulario",
+    "seleccionar-habitacion",
+    "alta-completa-paso-a-paso",
+    "validaciones-y-resultado"
+  ],
+  "09-mantenimientos/03-modificar-y-liberar": [
+    "modificar-y-liberar",
+    "modificar-un-activo",
+    "liberar-un-activo-desde-el-modulo",
+    "permisos-y-atajos"
+  ],
+  "09-mantenimientos/04-operaciones-desde-rack": [
+    "agregar-editar-y-liberar-desde-el-rack",
+    "acceso-y-reglas-visuales",
+    "dar-de-alta-desde-rack",
+    "editar-desde-rack",
+    "liberar-con-un-clic-en-la-tarjeta",
+    "cuando-usar-cada-ruta"
+  ],
+  "09-mantenimientos/05-historico-y-reportes": [
+    "historico-y-reportes",
+    "consultar-el-historico",
+    "reporte-de-activos",
+    "reporte-historico"
+  ],
+  "09-mantenimientos/matriz-cobertura": [
+    "matriz-de-cobertura-mantenimientos",
+    "evidencia-revisada"
+  ],
+  "10-gastos": [
+    "gastos-y-retiros",
+    "como-llegar",
+    "indice"
+  ],
+  "10-gastos/01-consultar-y-filtrar": [
+    "consultar-buscar-filtrar-y-visibilidad-por-rol",
+    "proposito-y-ruta",
+    "que-puede-consultar-cada-rol",
+    "controles-y-datos-de-la-pantalla",
+    "consulta-paso-a-paso",
+    "lista-vacia-y-bloqueos"
+  ],
+  "10-gastos/02-agregar-gasto-o-retiro": [
+    "agregar-un-gasto-o-retiro",
+    "cuando-usar-cada-tipo",
+    "todos-los-campos",
+    "paso-a-paso-gasto",
+    "paso-a-paso-retiro",
+    "validacion-cancelacion-y-resultado"
+  ],
+  "10-gastos/03-modificar-y-eliminar": [
+    "modificar-y-eliminar",
+    "modificar",
+    "eliminar",
+    "permisos-cancelaciones-y-controles"
+  ],
+  "10-gastos/04-reporte": [
+    "generar-el-reporte",
+    "proposito-y-ruta",
+    "paso-a-paso",
+    "alcance-exacto"
+  ],
+  "10-gastos/matriz-cobertura": [
+    "matriz-de-cobertura-gastos-y-retiros",
+    "evidencia-revisada"
+  ],
+  "11-auditoria-y-cierre": [
+    "auditoria-y-cierre-contable",
+    "como-llegar",
+    "indice"
+  ],
+  "11-auditoria-y-cierre/01-movimientos-filtros-y-detalle": [
+    "movimientos-filtros-agrupaciones-y-detalle",
+    "proposito-y-ruta",
+    "encabezado-e-indicadores",
+    "filtros-de-movimientos",
+    "consulta-paso-a-paso",
+    "todos-los-datos-del-grupo-y-del-movimiento",
+    "resultados-vacios-errores-y-cancelacion"
+  ],
+  "11-auditoria-y-cierre/02-resumenes-y-graficas": [
+    "resumenes-por-cuenta-por-grupo-y-graficas",
+    "por-cuenta",
+    "por-grupo",
+    "graficas"
+  ],
+  "11-auditoria-y-cierre/03-guia-integrada": [
+    "guia-integrada-de-auditoria",
+    "abrir-y-cerrar",
+    "secuencia-que-presenta-la-guia",
+    "como-usarla-correctamente"
+  ],
+  "11-auditoria-y-cierre/04-reporte-de-auditoria": [
+    "reporte-de-auditoria",
+    "proposito-y-acceso",
+    "todos-los-campos",
+    "paso-a-paso",
+    "errores-y-diferencias"
+  ],
+  "11-auditoria-y-cierre/05-cargo-de-rentas": [
+    "cargo-de-rentas",
+    "proposito-y-requisitos",
+    "flujo-cuando-el-cargo-automatico-esta-desactivado",
+    "flujo-cuando-el-cargo-automatico-esta-activado",
+    "campos-y-datos",
+    "avisos-y-bloqueos"
+  ],
+  "11-auditoria-y-cierre/06-cierre-contable": [
+    "cierre-contable-y-verificacion-de-usuario",
+    "proposito-y-consecuencias",
+    "lista-previa-obligatoria",
+    "hora-permitida",
+    "confirmaciones-posibles",
+    "dialogo-verificacion-de-accion",
+    "ejecucion-y-resultado",
+    "errores-y-recuperacion"
+  ],
+  "11-auditoria-y-cierre/07-aviso-automatico": [
+    "aviso-automatico-de-cierre-pendiente",
+    "cuando-aparece",
+    "botones",
+    "cerrar-y-atender-despues",
+    "ejecutar-desde-el-aviso",
+    "reglas-de-seguridad"
+  ],
+  "11-auditoria-y-cierre/matriz-cobertura": [
+    "matriz-de-cobertura-auditoria-y-cierre",
+    "evidencia-revisada"
+  ],
+  "12-facturacion": [
+    "facturacion",
+    "como-llegar",
+    "contenido",
+    "orden-recomendado"
+  ],
+  "12-facturacion/consultar-comprobantes": [
+    "consultar-y-administrar-comprobantes",
+    "indice-de-funciones",
+    "como-llegar",
+    "identificar-un-comprobante",
+    "buscar-y-filtrar",
+    "cambiar-presentacion",
+    "seleccionar",
+    "visualizar-el-cfdi",
+    "enviar-por-correo",
+    "antes-de-comenzar",
+    "paso-a-paso",
+    "generar-factura-o-pago",
+    "cancelar",
+    "reporte"
+  ],
+  "12-facturacion/clientes-receptores": [
+    "clientes-o-receptores-fiscales",
+    "indice-de-funciones",
+    "para-que-sirve",
+    "como-llegar",
+    "consultar-y-buscar",
+    "agregar-un-receptor",
+    "antes-de-comenzar",
+    "paso-a-paso",
+    "campos-del-receptor",
+    "cancelar-sin-guardar",
+    "modificar-un-receptor",
+    "eliminar-un-receptor",
+    "reporte"
+  ],
+  "12-facturacion/generar-factura": [
+    "generar-una-factura",
+    "indice-de-funciones-y-subfunciones",
+    "para-que-sirve",
+    "como-llegar",
+    "antes-de-comenzar",
+    "paso-1-abrir-y-revisar-datos-del-comprobante",
+    "paso-2-seleccionar-receptor",
+    "paso-3a-facturar-una-nota-de-venta",
+    "paso-3b-capturar-conceptos-manuales",
+    "paso-4-forma-metodo-y-totales",
+    "paso-5-relacionar-otro-cfdi",
+    "paso-6-observaciones",
+    "paso-7a-generar-prefactura",
+    "paso-7b-generar-el-comprobante-definitivo",
+    "problemas-y-resultado-incierto",
+    "cancelar-sin-emitir",
+    "controles-de-la-ventana"
+  ],
+  "12-facturacion/generar-complemento-pago": [
+    "generar-complemento-de-pago",
+    "indice",
+    "para-que-sirve",
+    "como-llegar",
+    "antes-de-comenzar",
+    "paso-1-datos-del-comprobante-y-receptor",
+    "paso-2-informacion-del-pago",
+    "paso-3-datos-bancarios-opcionales",
+    "paso-4-agregar-documento-relacionado",
+    "paso-5-revisar-totales",
+    "paso-6-observaciones",
+    "paso-7a-generar-prefactura",
+    "paso-7b-generar-complemento-definitivo",
+    "cancelar-sin-generar"
+  ],
+  "12-facturacion/cancelar-cfdi": [
+    "cancelar-un-cfdi",
+    "para-que-sirve",
+    "como-llegar",
+    "antes-de-comenzar",
+    "paso-a-paso",
+    "campos",
+    "motivos-disponibles",
+    "relacionar-el-sustituto-para-motivo-01",
+    "cancelar-sin-enviar",
+    "resultado-y-seguimiento",
+    "mensajes-de-resultado-y-que-hacer"
+  ],
+  "12-facturacion/matriz-cobertura": [
+    "matriz-de-cobertura-de-facturacion"
+  ],
+  "13-configuracion-y-seguridad": [
+    "configuracion-y-seguridad",
+    "como-llegar",
+    "secciones",
+    "subindice-por-tarea",
+    "patron-de-los-catalogos"
+  ],
+  "13-configuracion-y-seguridad/general-turnos-correo": [
+    "configuracion-general-disponibilidad-correo-y-turnos",
+    "indice",
+    "abrir-configuracion-general",
+    "general-y-sistema",
+    "rentas-automaticas",
+    "configurar-el-proceso",
+    "recepcion-y-cierre-contable",
+    "reservaciones",
+    "tickets-impresion-rutas-y-respaldos",
+    "seleccionar-una-ruta",
+    "disenador-de-tickets",
+    "otros-ajustes",
+    "logo-del-hotel",
+    "cuenta-de-outlook",
+    "escala-de-interfaz",
+    "configuracion-de-disponibilidad",
+    "configuracion-de-correo",
+    "parametros-de-correos",
+    "administrar-turnos",
+    "consultar",
+    "agregar",
+    "editar",
+    "eliminar",
+    "imprimir"
+  ],
+  "13-configuracion-y-seguridad/usuarios-roles-permisos": [
+    "usuarios-roles-y-permisos",
+    "indice",
+    "abrir-la-administracion-de-perfiles",
+    "crear-un-usuario",
+    "antes-de-comenzar",
+    "paso-a-paso",
+    "cancelar-sin-guardar",
+    "modificar-un-usuario",
+    "eliminar-un-usuario",
+    "crear-modificar-o-eliminar-roles",
+    "crear-un-rol",
+    "modificar-un-rol",
+    "eliminar-un-rol",
+    "configurar-permisos-por-rol",
+    "cancelar-o-salir-sin-guardar",
+    "editar-excepciones-por-usuario",
+    "administrar-plantillas-de-roles",
+    "comprobar-los-permisos"
+  ],
+  "13-configuracion-y-seguridad/habitaciones-tarifas-limpieza": [
+    "habitaciones-tipos-tarifas-y-tiempos-de-limpieza",
+    "indice",
+    "abrir-la-configuracion-de-habitaciones",
+    "agregar-una-habitacion",
+    "modificar-o-eliminar-una-habitacion",
+    "modificar",
+    "eliminar",
+    "crear-un-tipo-de-habitacion",
+    "modificar-o-eliminar-un-tipo",
+    "crear-una-tarifa",
+    "modificar-o-eliminar-una-tarifa",
+    "confirmaciones-de-habitaciones-tipos-y-tarifas",
+    "configurar-tiempos-de-limpieza",
+    "administrar-mantenimientos-desde-configuracion",
+    "consultar-activos-e-historicos",
+    "agregar-un-bloqueo",
+    "modificar-un-bloqueo",
+    "liberar-un-bloqueo"
+  ],
+  "13-configuracion-y-seguridad/cuentas-impuestos-destinos": [
+    "grupos-cuentas-impuestos-y-destinos-de-cargo",
+    "indice",
+    "abrir-grupos-y-cuentas",
+    "crear-un-grupo-de-cuentas",
+    "asignar-impuestos-a-un-grupo",
+    "crear-una-cuenta-de-cargo",
+    "crear-una-cuenta-de-abono",
+    "crear-un-impuesto",
+    "modificar-o-eliminar-catalogos",
+    "confirmaciones-y-resultados-por-catalogo",
+    "imprimir",
+    "configurar-un-destino-de-cargo-o-abono",
+    "ejemplo-operativo",
+    "eliminar-un-destino"
+  ],
+  "13-configuracion-y-seguridad/mercado-agencias-asociados": [
+    "mercado-agencias-credito-y-asociados-de-negocio",
+    "indice",
+    "segmentos-de-mercado",
+    "crear-un-segmento",
+    "origenes-geograficos",
+    "agencias-y-agentes",
+    "soportes-de-pago-y-limites-de-credito",
+    "asociados-de-negocio",
+    "crear-un-asociado",
+    "uso-posterior",
+    "modificar-o-eliminar-registros",
+    "imprimir-cada-catalogo"
+  ],
+  "13-configuracion-y-seguridad/facturacion-reportes-restaurante-licencia": [
+    "parametros-de-facturacion-reportes-restaurante-y-licencia",
+    "indice",
+    "configurar-el-comportamiento-de-facturacion",
+    "modo-prueba-de-facturacion",
+    "enviar-factura-directamente-del-facturador",
+    "cuerpo-predeterminado-del-correo-cfdi",
+    "abrir-la-configuracion-de-reportes",
+    "abrir-los-catalogos-de-restaurante",
+    "consultar-y-actualizar-la-licencia",
+    "datos-mostrados",
+    "obtener-la-licencia-en-linea",
+    "guardar-credenciales-manualmente",
+    "vistas-condicionadas-o-no-expuestas",
+    "editor-alterno-de-permisos"
+  ],
+  "13-configuracion-y-seguridad/matriz-cobertura": [
+    "matriz-de-cobertura-de-configuracion-y-seguridad"
+  ],
+  "14-reportes": [
+    "reportes-de-endevourpms",
+    "desde-donde-se-abren",
+    "recorrido-recomendado",
+    "documentos-de-esta-carpeta",
+    "convenciones"
+  ],
+  "14-reportes/01-centro-de-reportes": [
+    "centro-de-reportes-del-rack",
+    "abrir-el-centro",
+    "caja-recepcion",
+    "reservas",
+    "cuentas-al-margen",
+    "ama-de-llaves"
+  ],
+  "14-reportes/02-reportes-por-modulo": [
+    "reportes-desde-cada-modulo",
+    "caja-recepcion",
+    "reservaciones",
+    "cuentas-al-margen",
+    "ama-de-llaves",
+    "auditoria",
+    "permisos-particulares-de-auditoria",
+    "reportes-generales-antiguos"
+  ],
+  "14-reportes/03-filtros-vista-previa-impresion-y-exportacion": [
+    "filtros-vista-previa-impresion-y-exportacion",
+    "campos-de-filtro",
+    "fechas",
+    "usuario-y-turno",
+    "generar-o-cancelar",
+    "reglas-de-permisos",
+    "vista-previa",
+    "imprimir",
+    "exportar",
+    "reportes-frente-a-tickets"
+  ],
+  "14-reportes/04-administracion-de-plantillas-repx": [
+    "administracion-de-plantillas-repx",
+    "acceso",
+    "almacenar-una-plantilla",
+    "editar-datos-o-reemplazar-archivo",
+    "subir-una-carpeta-completa",
+    "redisenar-una-plantilla",
+    "eliminar"
+  ],
+  "14-reportes/05-reportes-dinamicos-administradores": [
+    "reportes-dinamicos",
+    "administrar-definiciones",
+    "agregar-o-editar",
+    "parametros-permitidos",
+    "piloto-corte-de-caja",
+    "eliminar-o-desactivar",
+    "generar-un-reporte-dinamico",
+    "disponibilidad-actual"
+  ],
+  "14-reportes/06-solucion-de-problemas": [
+    "solucion-de-problemas-de-reportes",
+    "datos-que-conviene-incluir-al-reportar-una-falla"
+  ],
+  "14-reportes/07-tickets-impresion-y-diseno": [
+    "tickets-impresion-vista-previa-y-diseno",
+    "operacion-normal-elegir-impresora",
+    "operacion-normal-vista-previa-del-ticket",
+    "administracion-disenador-de-tickets",
+    "administracion-fuentes-de-datos"
+  ],
+  "14-reportes/08-fichas-detalladas-de-cada-reporte": [
+    "fichas-detalladas-de-cada-reporte-operativo",
+    "requisitos-y-campos-comunes",
+    "caja-recepcion",
+    "corte-de-caja",
+    "gastos",
+    "llegadas-del-dia",
+    "salidas-del-dia",
+    "salidas-probables",
+    "huespedes",
+    "saldos-de-registros",
+    "historico-de-habitaciones",
+    "reservas",
+    "llegadas-probables",
+    "reservaciones-canceladas",
+    "saldos-de-reservaciones",
+    "historico-de-reservaciones",
+    "cuentas-al-margen",
+    "cuentas-activas",
+    "saldos-de-cuentas-maestras",
+    "historico-de-cuentas-maestras",
+    "ama-de-llaves",
+    "ama-de-llaves-1",
+    "discrepancias",
+    "bitacora",
+    "historial-de-limpiezas",
+    "listado-de-asignaciones",
+    "salir-sin-generar-o-imprimir"
+  ],
+  "14-reportes/09-procedimientos-administrativos-campo-por-campo": [
+    "procedimientos-administrativos-de-reportes-campo-por-campo",
+    "almacenar-una-plantilla-repx",
+    "editar-o-sustituir-una-plantilla",
+    "subir-una-carpeta",
+    "redisenar-y-volver-a-almacenar",
+    "eliminar-una-plantilla",
+    "agregar-una-definicion-dinamica",
+    "editar-desactivar-o-eliminar-una-definicion",
+    "agregar-el-piloto-corte-de-caja"
+  ],
+  "14-reportes/matriz-cobertura": [
+    "matriz-de-cobertura-tecnica-y-funcional",
+    "conteo-del-catalogo-operativo-comprobado"
+  ],
+  "15-restaurante": [
+    "manual-de-usuario-restaurante-endevour-pos",
+    "como-usar-este-manual",
+    "flujo-general",
+    "conceptos-que-conviene-conocer",
+    "estados-principales",
+    "alcance-verificado"
+  ],
+  "15-restaurante/01-acceso-y-rack-de-mesas": [
+    "acceso-ventana-principal-y-rack-de-mesas",
+    "1-abrir-restaurante-desde-la-vista-principal",
+    "2-partes-de-la-ventana-endevour-pos",
+    "3-entender-el-rack",
+    "4-buscar-filtrar-y-actualizar",
+    "5-abrir-una-mesa-libre",
+    "6-crear-un-pedido-rapido-sin-mesa",
+    "7-abrir-una-mesa-ocupada",
+    "8-historial-rapido-del-rack",
+    "9-disenador-del-rack"
+  ],
+  "15-restaurante/02-cuentas-cheques-y-estados": [
+    "cuentas-cheques-y-estado-de-cuenta",
+    "1-que-muestra-el-estado-de-cuenta",
+    "2-abrir-otro-cheque-en-la-misma-cuenta",
+    "3-acciones-en-estado-abierto",
+    "4-revisar-seleccionar-y-expandir-movimientos",
+    "5-imprimir-o-congelar-la-cuenta",
+    "6-reabrir-una-cuenta-impresa",
+    "7-cobrar",
+    "8-cerrar-como-cortesia",
+    "9-reactivar-un-cheque-cerrado-o-cancelado"
+  ],
+  "15-restaurante/03-pedidos-y-comandas": [
+    "pedidos-y-comandas",
+    "1-crear-una-comanda",
+    "2-entender-la-seleccion",
+    "3-editar-una-linea-antes-de-guardar",
+    "4-quitar-una-linea-antes-de-guardar",
+    "5-cancelar-el-borrador-completo",
+    "6-editar-una-comanda-ya-guardada",
+    "7-cancelar-una-comanda-guardada",
+    "8-errores-frecuentes"
+  ],
+  "15-restaurante/04-movimientos-y-ajustes": [
+    "servicios-propinas-ajustes-y-cancelaciones",
+    "1-agregar-un-servicio",
+    "2-agregar-propina-manualmente",
+    "3-editar-servicio-o-propina",
+    "4-aplicar-un-ajuste-o-descuento",
+    "5-ajuste-por-encima-del-maximo",
+    "6-cancelar-un-movimiento"
+  ],
+  "15-restaurante/05-cobro-y-cargo-a-habitacion": [
+    "cobro-pagos-y-cargo-a-habitacion",
+    "1-preparar-el-cheque",
+    "2-leer-la-pantalla-de-cobro",
+    "3-capturar-un-pago-unico",
+    "4-pago-mixto",
+    "5-cambio-y-sobrepago",
+    "6-incluir-propina-en-el-cobro",
+    "7-cargar-consumos-a-una-habitacion",
+    "8-requisitos-de-configuracion-para-cargo-a-habitacion",
+    "9-que-ocurre-al-volver-del-cargo-a-habitacion",
+    "10-resultado-final"
+  ],
+  "15-restaurante/06-division-traspasos-y-unificacion": [
+    "reasignar-dividir-traspasar-y-unificar",
+    "1-diferencia-entre-las-funciones",
+    "2-reasignar-movimientos-en-la-misma-cuenta",
+    "3-traspasar-movimientos-a-otra-cuenta",
+    "4-unificar-mesas",
+    "5-division-automatica-no-accesible-actualmente",
+    "6-errores-y-prevencion"
+  ],
+  "15-restaurante/07-historial-y-supervision": [
+    "historial-reactivacion-y-supervision",
+    "1-abrir-el-historial",
+    "2-buscar-y-filtrar",
+    "3-consultar-otra-fecha",
+    "4-abrir-estado-de-cuenta-historico",
+    "5-reactivar-un-cheque-cuando-la-mesa-esta-libre",
+    "6-reactivar-cuando-la-mesa-ya-esta-ocupada",
+    "7-cambiar-forma-de-pago-de-un-cheque-pagado",
+    "8-reactivacion-desde-las-tarjetas-del-rack"
+  ],
+  "15-restaurante/08-catalogos-y-configuracion": [
+    "catalogos-y-configuracion-de-restaurante",
+    "1-como-llegar",
+    "2-orden-recomendado-de-configuracion",
+    "3-tipos-de-mesa",
+    "crear",
+    "modificar-o-eliminar",
+    "4-mesas",
+    "crear-1",
+    "modificar-o-eliminar-1",
+    "5-grupos-de-alimentos-y-servicios",
+    "crear-2",
+    "modificar-o-eliminar-2",
+    "6-gustos-y-preferencias",
+    "crear-3",
+    "modificar-o-eliminar-3",
+    "7-menus-y-submenus",
+    "crear-un-menu-raiz",
+    "crear-un-submenu",
+    "modificar-o-eliminar-4",
+    "8-platillos",
+    "crear-4",
+    "modificar-o-eliminar-5",
+    "9-cuentas-de-servicio",
+    "crear-5",
+    "buscar-modificar-o-eliminar",
+    "10-formas-de-pago",
+    "ruta-real-disponible",
+    "11-permisos-y-confirmaciones"
+  ],
+  "15-restaurante/09-problemas-frecuentes": [
+    "problemas-frecuentes-y-operacion-segura",
+    "el-boton-no-aparece-o-esta-deshabilitado",
+    "la-mesa-no-abre",
+    "no-aparecen-meseros",
+    "no-aparecen-platillos-o-gustos",
+    "no-puedo-guardar-servicio-o-propina",
+    "no-puedo-pagar",
+    "cargo-a-habitacion-rechazado",
+    "reimpresion-no-funciona",
+    "formas-de-pago-no-aparece-en-configuracion-de-restaurant",
+    "reglas-para-evitar-duplicados"
+  ],
+  "15-restaurante/10-procedimientos-operativos-completos": [
+    "procedimientos-operativos-completos-de-restaurante",
+    "abrir-una-cuenta-en-una-mesa-libre",
+    "crear-un-pedido-rapido",
+    "agregar-y-enviar-una-comanda",
+    "agregar-servicio-o-propina",
+    "aplicar-un-ajuste",
+    "imprimir-congelar-y-reabrir",
+    "cobrar-con-una-forma-de-pago",
+    "cargar-consumos-a-una-habitacion",
+    "cerrar-como-cortesia",
+    "cancelar-un-movimiento"
+  ],
+  "15-restaurante/11-catalogos-procedimientos-completos": [
+    "catalogos-de-restaurante-procedimientos-completos",
+    "ruta-y-reglas-comunes",
+    "tipos-de-mesa",
+    "mesas",
+    "grupos-de-alimentos-y-servicios",
+    "gustos-y-preferencias",
+    "menus-y-submenus",
+    "platillos",
+    "cuentas-de-servicio",
+    "formas-de-pago"
+  ],
+  "15-restaurante/12-procedimientos-especiales-completos": [
+    "procedimientos-especiales-de-restaurante",
+    "abrir-otro-cheque-en-la-misma-cuenta",
+    "reasignar-movimientos-dentro-de-la-misma-cuenta",
+    "traspasar-movimientos-a-otra-cuenta",
+    "unificar-cheques-de-cuentas-distintas",
+    "disenar-el-rack-de-mesas",
+    "consultar-historial",
+    "reactivar-desde-historial",
+    "cambiar-la-forma-de-pago-historica",
+    "reactivar-desde-el-estado-de-cuenta"
+  ],
+  "15-restaurante/matriz-cobertura": [
+    "matriz-de-cobertura-restaurante",
+    "contenedores-y-configuracion",
+    "rack-y-apertura",
+    "cuenta-cheques-y-transformaciones",
+    "comandas-movimientos-y-cobro",
+    "catalogos",
+    "resultado-de-auditoria"
+  ],
+  "17-referencia": [
+    "referencia-rapida",
+    "indice"
+  ],
+  "17-referencia/glosario": [
+    "glosario-operativo"
+  ],
+  "17-referencia/preguntas-frecuentes": [
+    "preguntas-frecuentes",
+    "debo-llenar-todos-los-campos",
+    "las-habitaciones-del-rack-se-abren-con-doble-clic",
+    "por-que-al-pulsar-una-habitacion-verde-aparece-primero-una-fecha",
+    "como-se-que-significa-el-color-de-una-habitacion",
+    "por-que-otro-usuario-ve-mas-botones",
+    "que-diferencia-hay-entre-reservacion-y-registro",
+    "que-diferencia-hay-entre-caja-recepcion-y-cuentas-al-margen",
+    "por-que-no-puedo-registrar-una-habitacion",
+    "que-hago-si-una-tarifa-cambia-al-escribirla",
+    "puedo-corregir-un-cobro-o-cfdi-borrandolo",
+    "que-es-la-fecha-de-trabajo-y-por-que-debo-revisarla",
+    "que-hago-si-hice-doble-clic-y-se-abrio-una-ventana",
+    "como-se-si-una-operacion-termino",
+    "que-hago-si-cerre-el-mensaje-y-no-recuerdo-si-guardo",
+    "cancelar-siempre-revierte-lo-anterior",
+    "por-que-un-reporte-aparece-vacio",
+    "cuando-debo-pedir-ayuda-al-administrador"
+  ],
+  "17-referencia/matriz-cobertura-global": [
+    "matriz-global-de-cobertura",
+    "criterio-de-cobertura",
+    "componentes-visuales-internos"
+  ]
+}

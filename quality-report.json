@@ -1,15 +1,30 @@
 {
-  "version": "d47a3a94333e",
-  "sourceDocuments": 138,
-  "generatedDocuments": 138,
-  "routes": 138,
-  "modules": 17,
-  "headingsAndSearchEntries": 926,
-  "tables": 168,
-  "mermaidDiagrams": 14,
+  "products": {
+    "pms": {
+      "name": "Endevour PMS",
+      "coveredVersion": "5.9.9.16",
+      "reviewedOn": "2026-10-09",
+      "homeRoute": "pms"
+    },
+    "pos": {
+      "name": "Endevour POS",
+      "coveredVersion": "1.0.3.5",
+      "reviewedOn": "2026-10-09",
+      "homeRoute": "pos"
+    }
+  },
+  "publishedRoutesAndAnchors": "preserved",
+  "version": "8c17d480c9af",
+  "sourceDocuments": 159,
+  "generatedDocuments": 159,
+  "routes": 159,
+  "modules": 21,
+  "headingsAndSearchEntries": 1024,
+  "tables": 165,
+  "mermaidDiagrams": 13,
   "taskItems": 19,
-  "internalLinksChecked": 1398,
-  "serviceWorkerPrecacheEntries": 154,
+  "internalLinksChecked": 1535,
+  "serviceWorkerPrecacheEntries": 175,
   "frameworksOrCdns": 0,
   "dockerDeployment": "validated",
   "responsiveUpdateControl": "sidebar-only",

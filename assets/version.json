@@ -1,4 +1,18 @@
 {
-  "version": "d47a3a94333e",
-  "documents": 138
+  "version": "8c17d480c9af",
+  "documents": 159,
+  "products": {
+    "pms": {
+      "name": "Endevour PMS",
+      "coveredVersion": "5.9.9.16",
+      "reviewedOn": "2026-10-09",
+      "homeRoute": "pms"
+    },
+    "pos": {
+      "name": "Endevour POS",
+      "coveredVersion": "1.0.3.5",
+      "reviewedOn": "2026-10-09",
+      "homeRoute": "pos"
+    }
+  }
 }

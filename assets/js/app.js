@@ -17,6 +17,10 @@
     moduleNavigation: byId("module-navigation"),
     documentCount: byId("document-count"),
     manualVersion: byId("manual-version"),
+    productNavigation: byId("product-navigation"),
+    productVersion: byId("product-version"),
+    productFaq: byId("product-faq"),
+    coverageLink: byId("coverage-link"),
     breadcrumbs: byId("breadcrumbs"),
     documentCard: byId("document-card"),
     documentContent: byId("document-content"),
@@ -34,6 +38,7 @@
     searchClose: byId("search-close"),
     searchInput: byId("search-input"),
     searchModuleFilter: byId("search-module-filter"),
+    searchProductFilter: byId("search-product-filter"),
     searchResults: byId("search-results"),
     searchHint: byId("search-hint"),
     installButton: byId("install-button"),
@@ -73,6 +78,7 @@
     toastTimer: null,
     headingObserver: null,
     routeRequest: 0,
+    activeProduct: "pms",
   };
 
   const normalize = (value) => value
@@ -123,7 +129,8 @@
 
   const renderSidebar = () => {
     const fragment = document.createDocumentFragment();
-    for (const module of state.catalog.modules) {
+    const modules = state.catalog.modules.filter((module) => module.product === state.activeProduct || module.product === "shared");
+    for (const module of modules) {
       const group = create("div", "module-group");
       group.dataset.module = module.id;
 
@@ -154,11 +161,21 @@
       fragment.append(group);
     }
     elements.moduleNavigation.replaceChildren(fragment);
-    elements.documentCount.textContent = `${state.catalog.documentCount} documentos`;
-    elements.manualVersion.textContent = `Versión ${state.catalog.version}`;
+    const count = Object.values(state.catalog.pages).filter((page) => page.product === state.activeProduct || page.product === "shared").length;
+    const product = state.catalog.products[state.activeProduct];
+    elements.documentCount.textContent = `${count} documentos`;
+    elements.manualVersion.textContent = `Edición del manual: ${state.catalog.version}`;
+    elements.productVersion.textContent = `${product.name} · versión cubierta ${product.coveredVersion}`;
+    elements.productFaq.href = state.activeProduct === "pos" ? "#/15-restaurante/09-problemas-frecuentes" : "#/17-referencia/preguntas-frecuentes";
+    elements.coverageLink.href = state.activeProduct === "pos" ? "#/15-restaurante/matriz-cobertura" : "#/17-referencia/matriz-cobertura-global";
+    for (const link of elements.productNavigation.querySelectorAll("a")) {
+      const active = link.dataset.product === state.activeProduct;
+      if (active) link.setAttribute("aria-current", "page");
+      else link.removeAttribute("aria-current");
+    }
 
     elements.searchModuleFilter.replaceChildren(new Option("Todos los módulos", ""));
-    for (const module of state.catalog.modules) {
+    for (const module of modules) {
       elements.searchModuleFilter.add(new Option(`${module.number} · ${module.title}`, module.id));
     }
   };
@@ -237,6 +254,11 @@
   };
 
   const renderPageNavigation = () => {
+    const routes = Object.keys(state.catalog.pages).filter((route) => {
+      const page = state.catalog.pages[route];
+      return page.product === state.activeProduct || page.product === "shared";
+    });
+    const currentIndex = routes.indexOf(state.currentRoute);
     const links = [];
     const makeLink = (route, direction) => {
       if (!route) return null;
@@ -249,8 +271,8 @@
       link.append(label, title);
       return link;
     };
-    const previous = makeLink(state.currentPage.prev, "prev");
-    const next = makeLink(state.currentPage.next, "next");
+    const previous = makeLink(routes[currentIndex - 1], "prev");
+    const next = makeLink(routes[currentIndex + 1], "next");
     if (previous) links.push(previous);
     else links.push(create("span"));
     if (next) links.push(next);
@@ -297,6 +319,9 @@
     state.currentRoute = route;
     state.currentPage = page;
     state.currentModule = page.module;
+    if (page.product !== "shared") state.activeProduct = page.product;
+    renderSidebar();
+    elements.searchProductFilter.value = state.activeProduct;
     elements.documentCard.classList.remove("loaded");
     elements.documentCard.setAttribute("aria-busy", "true");
     elements.documentContent.replaceChildren();
@@ -311,7 +336,7 @@
       elements.documentContent.innerHTML = markup;
       elements.documentCard.classList.add("loaded");
       elements.documentCard.setAttribute("aria-busy", "false");
-      document.title = `${page.title} · EndevourPMS`;
+      document.title = `${page.title} · ${state.catalog.products[state.activeProduct].name}`;
       renderBreadcrumbs();
       renderToc();
       renderPageNavigation();
@@ -389,6 +414,7 @@
     const query = elements.searchInput.value.trim();
     const normalizedQuery = normalize(query);
     const moduleFilter = elements.searchModuleFilter.value;
+    const productFilter = elements.searchProductFilter.value;
     state.searchSelection = -1;
     if (!state.searchIndex || normalizedQuery.length < 2) {
       elements.searchResults.replaceChildren();
@@ -397,6 +423,7 @@
     }
     const tokens = normalizedQuery.split(" ").filter(Boolean);
     const results = state.searchIndex
+      .filter((entry) => !productFilter || entry.product === productFilter || entry.product === "shared")
       .filter((entry) => !moduleFilter || entry.module === moduleFilter)
       .map((entry) => ({ entry, score: scoreEntry(entry, normalizedQuery, tokens) }))
       .filter((item) => item.score >= 0)
@@ -416,7 +443,8 @@
       link.href = routeHref(entry.route, entry.anchor);
       link.setAttribute("role", "option");
       link.setAttribute("aria-selected", "false");
-      const meta = create("span", "search-result-meta", entry.moduleTitle);
+      const productName = state.catalog.products[entry.product]?.name || "Guía compartida";
+      const meta = create("span", "search-result-meta", `${productName} · ${entry.moduleTitle}`);
       const title = create("span", "search-result-title");
       appendHighlighted(title, entry.title, query);
       link.append(meta, title);
@@ -561,6 +589,14 @@
     });
     elements.searchInput.addEventListener("input", runSearch);
     elements.searchModuleFilter.addEventListener("change", runSearch);
+    elements.searchProductFilter.addEventListener("change", () => {
+      const product = elements.searchProductFilter.value;
+      elements.searchModuleFilter.replaceChildren(new Option("Todos los módulos", ""));
+      for (const module of state.catalog.modules.filter((item) => !product || item.product === product || item.product === "shared")) {
+        elements.searchModuleFilter.add(new Option(`${module.number} · ${module.title}`, module.id));
+      }
+      runSearch();
+    });
     elements.searchResults.addEventListener("click", (event) => {
       if (event.target.closest("a")) closeDialogs();
     });

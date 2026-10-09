@@ -1,9 +1,37 @@
 {
-  "version": "d47a3a94333e",
-  "generatedFrom": "SHEUserManual",
-  "documentCount": 138,
-  "moduleCount": 17,
+  "version": "8c17d480c9af",
+  "generatedFrom": "sources/catalog.json",
+  "products": {
+    "pms": {
+      "name": "Endevour PMS",
+      "coveredVersion": "5.9.9.16",
+      "reviewedOn": "2026-10-09",
+      "homeRoute": "pms"
+    },
+    "pos": {
+      "name": "Endevour POS",
+      "coveredVersion": "1.0.3.5",
+      "reviewedOn": "2026-10-09",
+      "homeRoute": "pos"
+    }
+  },
+  "documentCount": 159,
+  "moduleCount": 21,
   "modules": [
+    {
+      "id": "pms",
+      "title": "Endevour PMS",
+      "product": "pms",
+      "number": "PMS",
+      "accent": "blue",
+      "route": "pms",
+      "pages": [
+        {
+          "route": "pms",
+          "title": "Manual de Endevour PMS"
+        }
+      ]
+    },
     {
       "id": "00-guia-general",
       "number": "00",
@@ -35,7 +63,8 @@
           "route": "00-guia-general/solucion-de-problemas",
           "title": "Solución de problemas comunes"
         }
-      ]
+      ],
+      "product": "shared"
     },
     {
       "id": "01-inicio-y-navegacion",
@@ -71,8 +100,13 @@
         {
           "route": "01-inicio-y-navegacion/matriz-cobertura",
           "title": "Matriz de cobertura — Inicio y navegación"
+        },
+        {
+          "route": "01-inicio-y-navegacion/05-forecast-y-novedades",
+          "title": "Forecast, ocupación y novedades de PMS"
         }
-      ]
+      ],
+      "product": "pms"
     },
     {
       "id": "02-rack",
@@ -132,8 +166,13 @@
         {
           "route": "02-rack/matriz-cobertura",
           "title": "Matriz de cobertura — Rack"
+        },
+        {
+          "route": "02-rack/09-preasignaciones-y-cuentas-maestras",
+          "title": "Preasignaciones, cuentas maestras y accesos del Rack"
         }
-      ]
+      ],
+      "product": "pms"
     },
     {
       "id": "03-disponibilidad",
@@ -170,7 +209,8 @@
           "route": "03-disponibilidad/matriz-cobertura",
           "title": "Matriz de cobertura — Disponibilidad"
         }
-      ]
+      ],
+      "product": "pms"
     },
     {
       "id": "04-reservaciones",
@@ -206,8 +246,13 @@
         {
           "route": "04-reservaciones/matriz-cobertura",
           "title": "Matriz de cobertura — Reservaciones"
+        },
+        {
+          "route": "04-reservaciones/06-opciones-fechas-y-desayunos",
+          "title": "Opciones, cierre de fechas y desayunos"
         }
-      ]
+      ],
+      "product": "pms"
     },
     {
       "id": "05-registros-y-caja-recepcion",
@@ -255,8 +300,13 @@
         {
           "route": "05-registros-y-caja-recepcion/matriz-cobertura",
           "title": "Matriz de cobertura — Registros y Caja Recepción"
+        },
+        {
+          "route": "05-registros-y-caja-recepcion/08-traspasos-y-salida-actuales",
+          "title": "Traspasos y salida: controles actuales"
         }
-      ]
+      ],
+      "product": "pms"
     },
     {
       "id": "06-grupos-de-huespedes",
@@ -284,8 +334,13 @@
         {
           "route": "06-grupos-de-huespedes/matriz-cobertura",
           "title": "Matriz de cobertura — Grupos"
+        },
+        {
+          "route": "06-grupos-de-huespedes/07-acciones-en-masa",
+          "title": "Grupos: selección y acciones en masa"
         }
-      ]
+      ],
+      "product": "pms"
     },
     {
       "id": "07-cuentas-al-margen",
@@ -318,7 +373,8 @@
           "route": "07-cuentas-al-margen/matriz-cobertura",
           "title": "Matriz de cobertura — Cuentas al Margen"
         }
-      ]
+      ],
+      "product": "pms"
     },
     {
       "id": "08-ama-de-llaves",
@@ -367,7 +423,8 @@
           "route": "08-ama-de-llaves/matriz-cobertura",
           "title": "Matriz de cobertura — Ama de Llaves"
         }
-      ]
+      ],
+      "product": "pms"
     },
     {
       "id": "09-mantenimientos",
@@ -404,7 +461,8 @@
           "route": "09-mantenimientos/matriz-cobertura",
           "title": "Matriz de cobertura — Mantenimientos"
         }
-      ]
+      ],
+      "product": "pms"
     },
     {
       "id": "10-gastos",
@@ -437,7 +495,8 @@
           "route": "10-gastos/matriz-cobertura",
           "title": "Matriz de cobertura — Gastos y Retiros"
         }
-      ]
+      ],
+      "product": "pms"
     },
     {
       "id": "11-auditoria-y-cierre",
@@ -482,7 +541,8 @@
           "route": "11-auditoria-y-cierre/matriz-cobertura",
           "title": "Matriz de cobertura — Auditoría y Cierre"
         }
-      ]
+      ],
+      "product": "pms"
     },
     {
       "id": "12-facturacion",
@@ -518,8 +578,13 @@
         {
           "route": "12-facturacion/matriz-cobertura",
           "title": "Matriz de cobertura de Facturación"
+        },
+        {
+          "route": "12-facturacion/opciones-extras-y-regenerar-pdf",
+          "title": "Opciones Extras de CFDI y regenerar PDF"
         }
-      ]
+      ],
+      "product": "pms"
     },
     {
       "id": "13-configuracion-y-seguridad",
@@ -559,8 +624,25 @@
         {
           "route": "13-configuracion-y-seguridad/matriz-cobertura",
           "title": "Matriz de cobertura de Configuración y seguridad"
+        },
+        {
+          "route": "13-configuracion-y-seguridad/panel-actual-y-catalogos",
+          "title": "Panel actual y catálogos de PMS"
+        },
+        {
+          "route": "13-configuracion-y-seguridad/api-y-sesiones",
+          "title": "Configuración API y Sesiones Activas"
+        },
+        {
+          "route": "13-configuracion-y-seguridad/correo-y-layouts",
+          "title": "Correo empresarial y layouts"
+        },
+        {
+          "route": "13-configuracion-y-seguridad/inventario-de-items",
+          "title": "Inventario de items por habitación"
         }
-      ]
+      ],
+      "product": "pms"
     },
     {
       "id": "14-reportes",
@@ -612,6 +694,51 @@
         {
           "route": "14-reportes/matriz-cobertura",
           "title": "Matriz de cobertura técnica y funcional"
+        },
+        {
+          "route": "14-reportes/10-reportes-y-filtros-actuales",
+          "title": "Reportes y filtros actuales de PMS"
+        }
+      ],
+      "product": "pms"
+    },
+    {
+      "id": "17-referencia",
+      "number": "17",
+      "title": "Referencia",
+      "route": "17-referencia",
+      "accent": "violet",
+      "pages": [
+        {
+          "route": "17-referencia",
+          "title": "Referencia rápida"
+        },
+        {
+          "route": "17-referencia/glosario",
+          "title": "Glosario operativo"
+        },
+        {
+          "route": "17-referencia/preguntas-frecuentes",
+          "title": "Preguntas frecuentes"
+        },
+        {
+          "route": "17-referencia/matriz-cobertura-global",
+          "title": "Matriz global de cobertura"
+        }
+      ],
+      "product": "pms"
+    },
+    {
+      "id": "pos",
+      "title": "Endevour POS",
+      "product": "pos",
+      "number": "POS",
+      "accent": "green",
+      "route": "pos",
+      "pages": [
+        {
+          "route": "pos",
+          "title": "Manual de Endevour POS"
         }
       ]
     },
@@ -677,31 +804,59 @@
         {
           "route": "15-restaurante/matriz-cobertura",
           "title": "Matriz de cobertura — Restaurante"
+        },
+        {
+          "route": "15-restaurante/13-buscador-y-solo-rapidos",
+          "title": "Buscador Global y vista Solo rápidos"
+        }
+      ],
+      "product": "pos"
+    },
+    {
+      "id": "pos-configuracion",
+      "title": "Configuración de POS",
+      "product": "pos",
+      "number": "CFG",
+      "accent": "green",
+      "route": "pos-configuracion",
+      "pages": [
+        {
+          "route": "pos-configuracion",
+          "title": "Configuración de Endevour POS"
+        },
+        {
+          "route": "pos-configuracion/horarios-y-listas",
+          "title": "Horarios y listas de platillos"
+        },
+        {
+          "route": "pos-configuracion/impresoras",
+          "title": "Configurar impresoras de POS"
+        },
+        {
+          "route": "pos-configuracion/cuentas-de-pago",
+          "title": "Cuentas de Pago para cobrar"
+        },
+        {
+          "route": "pos-configuracion/usuarios-roles-licencia",
+          "title": "Usuarios, roles, permisos y licencia de POS"
+        },
+        {
+          "route": "pos-configuracion/platillos-e-imagenes",
+          "title": "Platillos, iconos e imágenes"
         }
       ]
     },
     {
-      "id": "17-referencia",
-      "number": "17",
-      "title": "Referencia",
-      "route": "17-referencia",
-      "accent": "violet",
+      "id": "pos-reportes",
+      "title": "Reportes de POS",
+      "product": "pos",
+      "number": "REP",
+      "accent": "teal",
+      "route": "pos-reportes",
       "pages": [
         {
-          "route": "17-referencia",
-          "title": "Referencia rápida"
-        },
-        {
-          "route": "17-referencia/glosario",
-          "title": "Glosario operativo"
-        },
-        {
-          "route": "17-referencia/preguntas-frecuentes",
-          "title": "Preguntas frecuentes"
-        },
-        {
-          "route": "17-referencia/matriz-cobertura-global",
-          "title": "Matriz global de cobertura"
+          "route": "pos-reportes",
+          "title": "Reportes disponibles de Endevour POS"
         }
       ]
     }
@@ -709,33 +864,61 @@
   "pages": {
     "/": {
       "route": "/",
-      "title": "Manual de usuario de EndevourPMS",
+      "title": "Manual de Endevour PMS y Endevour POS",
       "module": null,
       "moduleTitle": "Manual de usuario",
+      "product": "shared",
       "content": "content/pages/home.html",
       "headings": [
         {
           "level": 2,
-          "title": "Cómo usar este manual",
-          "anchor": "como-usar-este-manual"
+          "title": "Endevour PMS",
+          "anchor": "endevour-pms"
         },
         {
           "level": 2,
-          "title": "Índice general por módulo",
-          "anchor": "indice-general-por-modulo"
+          "title": "Endevour POS",
+          "anchor": "endevour-pos"
         },
         {
           "level": 2,
-          "title": "Recorrido general",
-          "anchor": "recorrido-general"
+          "title": "Leer y buscar",
+          "anchor": "leer-y-buscar"
         },
         {
           "level": 2,
-          "title": "Alcance y fuente",
-          "anchor": "alcance-y-fuente"
+          "title": "Versión y alcance",
+          "anchor": "version-y-alcance"
         }
       ],
       "prev": null,
+      "next": "pms"
+    },
+    "pms": {
+      "route": "pms",
+      "title": "Manual de Endevour PMS",
+      "module": "pms",
+      "moduleTitle": "Endevour PMS",
+      "product": "pms",
+      "content": "content/pages/pms.html",
+      "headings": [
+        {
+          "level": 2,
+          "title": "Elegir una tarea",
+          "anchor": "elegir-una-tarea"
+        },
+        {
+          "level": 2,
+          "title": "Antes de operar",
+          "anchor": "antes-de-operar"
+        },
+        {
+          "level": 2,
+          "title": "Restaurante",
+          "anchor": "restaurante"
+        }
+      ],
+      "prev": "/",
       "next": "00-guia-general"
     },
     "00-guia-general": {
@@ -743,6 +926,7 @@
       "title": "Guía general",
       "module": "00-guia-general",
       "moduleTitle": "Guía general",
+      "product": "shared",
       "content": "content/pages/00-guia-general.html",
       "headings": [
         {
@@ -751,7 +935,7 @@
           "anchor": "indice"
         }
       ],
-      "prev": "/",
+      "prev": "pms",
       "next": "00-guia-general/convenciones"
     },
     "00-guia-general/convenciones": {
@@ -759,6 +943,7 @@
       "title": "Convenciones del manual",
       "module": "00-guia-general",
       "moduleTitle": "Guía general",
+      "product": "shared",
       "content": "content/pages/00-guia-general--convenciones.html",
       "headings": [
         {
@@ -785,6 +970,7 @@
       "title": "Cómo leer cada procedimiento",
       "module": "00-guia-general",
       "moduleTitle": "Guía general",
+      "product": "shared",
       "content": "content/pages/00-guia-general--como-leer-cada-procedimiento.html",
       "headings": [
         {
@@ -806,6 +992,7 @@
       "title": "Permisos, configuración y estados",
       "module": "00-guia-general",
       "moduleTitle": "Guía general",
+      "product": "shared",
       "content": "content/pages/00-guia-general--permisos-configuracion-y-estados.html",
       "headings": [
         {
@@ -837,6 +1024,7 @@
       "title": "Seguridad y buenas prácticas",
       "module": "00-guia-general",
       "moduleTitle": "Guía general",
+      "product": "shared",
       "content": "content/pages/00-guia-general--seguridad-y-buenas-practicas.html",
       "headings": [
         {
@@ -878,6 +1066,7 @@
       "title": "Solución de problemas comunes",
       "module": "00-guia-general",
       "moduleTitle": "Guía general",
+      "product": "shared",
       "content": "content/pages/00-guia-general--solucion-de-problemas.html",
       "headings": [
         {
@@ -904,6 +1093,7 @@
       "title": "Inicio, sesión y Vista Principal",
       "module": "01-inicio-y-navegacion",
       "moduleTitle": "Inicio y navegación",
+      "product": "pms",
       "content": "content/pages/01-inicio-y-navegacion.html",
       "headings": [
         {
@@ -925,6 +1115,7 @@
       "title": "Iniciar sesión y seleccionar turno",
       "module": "01-inicio-y-navegacion",
       "moduleTitle": "Inicio y navegación",
+      "product": "pms",
       "content": "content/pages/01-inicio-y-navegacion--01-iniciar-sesion.html",
       "headings": [
         {
@@ -976,6 +1167,7 @@
       "title": "Vista Principal y navegación",
       "module": "01-inicio-y-navegacion",
       "moduleTitle": "Inicio y navegación",
+      "product": "pms",
       "content": "content/pages/01-inicio-y-navegacion--02-vista-principal-y-navegacion.html",
       "headings": [
         {
@@ -1037,6 +1229,7 @@
       "title": "Resumen del Día",
       "module": "01-inicio-y-navegacion",
       "moduleTitle": "Inicio y navegación",
+      "product": "pms",
       "content": "content/pages/01-inicio-y-navegacion--03-resumen-del-dia.html",
       "headings": [
         {
@@ -1073,6 +1266,11 @@
           "level": 2,
           "title": "Errores, permisos y cancelación",
           "anchor": "errores-permisos-y-cancelacion"
+        },
+        {
+          "level": 2,
+          "title": "Forecast y ocupación de hoy",
+          "anchor": "forecast-y-ocupacion-de-hoy"
         }
       ],
       "prev": "01-inicio-y-navegacion/02-vista-principal-y-navegacion",
@@ -1083,6 +1281,7 @@
       "title": "Actualizar, cerrar sesión y salir",
       "module": "01-inicio-y-navegacion",
       "moduleTitle": "Inicio y navegación",
+      "product": "pms",
       "content": "content/pages/01-inicio-y-navegacion--04-sesion-actualizacion-y-salida.html",
       "headings": [
         {
@@ -1124,6 +1323,7 @@
       "title": "Flujos rápidos de Inicio",
       "module": "01-inicio-y-navegacion",
       "moduleTitle": "Inicio y navegación",
+      "product": "pms",
       "content": "content/pages/01-inicio-y-navegacion--flujos.html",
       "headings": [
         {
@@ -1145,9 +1345,37 @@
       "title": "Matriz de cobertura — Inicio y navegación",
       "module": "01-inicio-y-navegacion",
       "moduleTitle": "Inicio y navegación",
+      "product": "pms",
       "content": "content/pages/01-inicio-y-navegacion--matriz-cobertura.html",
       "headings": [],
       "prev": "01-inicio-y-navegacion/flujos",
+      "next": "01-inicio-y-navegacion/05-forecast-y-novedades"
+    },
+    "01-inicio-y-navegacion/05-forecast-y-novedades": {
+      "route": "01-inicio-y-navegacion/05-forecast-y-novedades",
+      "title": "Forecast, ocupación y novedades de PMS",
+      "module": "01-inicio-y-navegacion",
+      "moduleTitle": "Inicio y navegación",
+      "product": "pms",
+      "content": "content/pages/01-inicio-y-navegacion--05-forecast-y-novedades.html",
+      "headings": [
+        {
+          "level": 2,
+          "title": "Consultar el Forecast",
+          "anchor": "consultar-el-forecast"
+        },
+        {
+          "level": 2,
+          "title": "Ocupación del Resumen del Día",
+          "anchor": "ocupacion-del-resumen-del-dia"
+        },
+        {
+          "level": 2,
+          "title": "Historial de Cambios y versión",
+          "anchor": "historial-de-cambios-y-version"
+        }
+      ],
+      "prev": "01-inicio-y-navegacion/matriz-cobertura",
       "next": "02-rack"
     },
     "02-rack": {
@@ -1155,6 +1383,7 @@
       "title": "Rack de Habitaciones",
       "module": "02-rack",
       "moduleTitle": "Rack",
+      "product": "pms",
       "content": "content/pages/02-rack.html",
       "headings": [
         {
@@ -1173,7 +1402,7 @@
           "anchor": "regla-de-seguridad"
         }
       ],
-      "prev": "01-inicio-y-navegacion/matriz-cobertura",
+      "prev": "01-inicio-y-navegacion/05-forecast-y-novedades",
       "next": "02-rack/01-entender-el-rack"
     },
     "02-rack/01-entender-el-rack": {
@@ -1181,6 +1410,7 @@
       "title": "Entender el Rack, sus tarjetas y estados",
       "module": "02-rack",
       "moduleTitle": "Rack",
+      "product": "pms",
       "content": "content/pages/02-rack--01-entender-el-rack.html",
       "headings": [
         {
@@ -1222,6 +1452,7 @@
       "title": "Buscar, filtrar y cambiar de piso o zona",
       "module": "02-rack",
       "moduleTitle": "Rack",
+      "product": "pms",
       "content": "content/pages/02-rack--02-buscar-filtrar-y-pisos.html",
       "headings": [
         {
@@ -1258,6 +1489,7 @@
       "title": "Registrar un huésped directo desde el Rack",
       "module": "02-rack",
       "moduleTitle": "Rack",
+      "product": "pms",
       "content": "content/pages/02-rack--03-registro-directo.html",
       "headings": [
         {
@@ -1329,6 +1561,7 @@
       "title": "Registrar una reserva de hoy o un grupo",
       "module": "02-rack",
       "moduleTitle": "Rack",
+      "product": "pms",
       "content": "content/pages/02-rack--04-reserva-de-hoy-y-grupos.html",
       "headings": [
         {
@@ -1395,6 +1628,7 @@
       "title": "Habitación ocupada: estado de cuenta y modificación",
       "module": "02-rack",
       "moduleTitle": "Rack",
+      "product": "pms",
       "content": "content/pages/02-rack--05-habitacion-ocupada.html",
       "headings": [
         {
@@ -1431,6 +1665,7 @@
       "title": "Habitación sucia y funciones de limpieza",
       "module": "02-rack",
       "moduleTitle": "Rack",
+      "product": "pms",
       "content": "content/pages/02-rack--06-limpieza-desde-rack.html",
       "headings": [
         {
@@ -1482,6 +1717,7 @@
       "title": "Mantenimiento, bloqueo y liberación",
       "module": "02-rack",
       "moduleTitle": "Rack",
+      "product": "pms",
       "content": "content/pages/02-rack--07-mantenimiento-y-bloqueo.html",
       "headings": [
         {
@@ -1513,6 +1749,7 @@
       "title": "Menú de tres puntos y reactivación",
       "module": "02-rack",
       "moduleTitle": "Rack",
+      "product": "pms",
       "content": "content/pages/02-rack--08-menu-tres-puntos.html",
       "headings": [
         {
@@ -1549,6 +1786,7 @@
       "title": "Diseño del Rack y cambios masivos",
       "module": "02-rack",
       "moduleTitle": "Rack",
+      "product": "pms",
       "content": "content/pages/02-rack--09-diseno-del-rack.html",
       "headings": [
         {
@@ -1585,6 +1823,7 @@
       "title": "Camaristas, asignación rápida y reportes",
       "module": "02-rack",
       "moduleTitle": "Rack",
+      "product": "pms",
       "content": "content/pages/02-rack--10-acciones-superiores-y-reportes.html",
       "headings": [
         {
@@ -1616,6 +1855,7 @@
       "title": "Flujos del Rack",
       "module": "02-rack",
       "moduleTitle": "Rack",
+      "product": "pms",
       "content": "content/pages/02-rack--flujos.html",
       "headings": [],
       "prev": "02-rack/10-acciones-superiores-y-reportes",
@@ -1626,9 +1866,37 @@
       "title": "Matriz de cobertura — Rack",
       "module": "02-rack",
       "moduleTitle": "Rack",
+      "product": "pms",
       "content": "content/pages/02-rack--matriz-cobertura.html",
       "headings": [],
       "prev": "02-rack/flujos",
+      "next": "02-rack/09-preasignaciones-y-cuentas-maestras"
+    },
+    "02-rack/09-preasignaciones-y-cuentas-maestras": {
+      "route": "02-rack/09-preasignaciones-y-cuentas-maestras",
+      "title": "Preasignaciones, cuentas maestras y accesos del Rack",
+      "module": "02-rack",
+      "moduleTitle": "Rack",
+      "product": "pms",
+      "content": "content/pages/02-rack--09-preasignaciones-y-cuentas-maestras.html",
+      "headings": [
+        {
+          "level": 2,
+          "title": "Preasignar las llegadas del día",
+          "anchor": "preasignar-las-llegadas-del-dia"
+        },
+        {
+          "level": 2,
+          "title": "Revisar cuentas maestras",
+          "anchor": "revisar-cuentas-maestras"
+        },
+        {
+          "level": 2,
+          "title": "Opciones y consultas rápidas",
+          "anchor": "opciones-y-consultas-rapidas"
+        }
+      ],
+      "prev": "02-rack/matriz-cobertura",
       "next": "03-disponibilidad"
     },
     "03-disponibilidad": {
@@ -1636,6 +1904,7 @@
       "title": "Disponibilidad",
       "module": "03-disponibilidad",
       "moduleTitle": "Disponibilidad",
+      "product": "pms",
       "content": "content/pages/03-disponibilidad.html",
       "headings": [
         {
@@ -1649,7 +1918,7 @@
           "anchor": "ruta"
         }
       ],
-      "prev": "02-rack/matriz-cobertura",
+      "prev": "02-rack/09-preasignaciones-y-cuentas-maestras",
       "next": "03-disponibilidad/01-planificador-por-habitacion"
     },
     "03-disponibilidad/01-planificador-por-habitacion": {
@@ -1657,6 +1926,7 @@
       "title": "Planificador Por Habitación",
       "module": "03-disponibilidad",
       "moduleTitle": "Disponibilidad",
+      "product": "pms",
       "content": "content/pages/03-disponibilidad--01-planificador-por-habitacion.html",
       "headings": [
         {
@@ -1703,6 +1973,7 @@
       "title": "Visores del planificador",
       "module": "03-disponibilidad",
       "moduleTitle": "Disponibilidad",
+      "product": "pms",
       "content": "content/pages/03-disponibilidad--02-visores-del-planificador.html",
       "headings": [
         {
@@ -1754,6 +2025,7 @@
       "title": "Disponibilidad Por Tipo",
       "module": "03-disponibilidad",
       "moduleTitle": "Disponibilidad",
+      "product": "pms",
       "content": "content/pages/03-disponibilidad--03-disponibilidad-por-tipo.html",
       "headings": [
         {
@@ -1800,6 +2072,7 @@
       "title": "Detalle por celda e impresión",
       "module": "03-disponibilidad",
       "moduleTitle": "Disponibilidad",
+      "product": "pms",
       "content": "content/pages/03-disponibilidad--04-detalle-e-impresion.html",
       "headings": [
         {
@@ -1831,6 +2104,7 @@
       "title": "Flujos de Disponibilidad",
       "module": "03-disponibilidad",
       "moduleTitle": "Disponibilidad",
+      "product": "pms",
       "content": "content/pages/03-disponibilidad--flujos.html",
       "headings": [],
       "prev": "03-disponibilidad/04-detalle-e-impresion",
@@ -1841,6 +2115,7 @@
       "title": "Matriz de cobertura — Disponibilidad",
       "module": "03-disponibilidad",
       "moduleTitle": "Disponibilidad",
+      "product": "pms",
       "content": "content/pages/03-disponibilidad--matriz-cobertura.html",
       "headings": [],
       "prev": "03-disponibilidad/flujos",
@@ -1851,6 +2126,7 @@
       "title": "Reservaciones",
       "module": "04-reservaciones",
       "moduleTitle": "Reservaciones",
+      "product": "pms",
       "content": "content/pages/04-reservaciones.html",
       "headings": [
         {
@@ -1877,6 +2153,7 @@
       "title": "Pantalla, consulta y filtros",
       "module": "04-reservaciones",
       "moduleTitle": "Reservaciones",
+      "product": "pms",
       "content": "content/pages/04-reservaciones--01-pantalla-consulta-y-filtros.html",
       "headings": [
         {
@@ -1908,6 +2185,7 @@
       "title": "Crear una reservación",
       "module": "04-reservaciones",
       "moduleTitle": "Reservaciones",
+      "product": "pms",
       "content": "content/pages/04-reservaciones--02-crear-reservacion.html",
       "headings": [
         {
@@ -1944,6 +2222,7 @@
       "title": "Modificar, cancelar y reactivar",
       "module": "04-reservaciones",
       "moduleTitle": "Reservaciones",
+      "product": "pms",
       "content": "content/pages/04-reservaciones--03-modificar-cancelar-y-reactivar.html",
       "headings": [
         {
@@ -1970,6 +2249,7 @@
       "title": "Estado de cuenta, confirmación y tarjeta",
       "module": "04-reservaciones",
       "moduleTitle": "Reservaciones",
+      "product": "pms",
       "content": "content/pages/04-reservaciones--04-estado-de-cuenta-confirmacion-y-tarjeta.html",
       "headings": [
         {
@@ -2001,6 +2281,7 @@
       "title": "Notas, histórico y trazabilidad",
       "module": "04-reservaciones",
       "moduleTitle": "Reservaciones",
+      "product": "pms",
       "content": "content/pages/04-reservaciones--05-notas-historico-y-trazabilidad.html",
       "headings": [
         {
@@ -2032,6 +2313,7 @@
       "title": "Matriz de cobertura — Reservaciones",
       "module": "04-reservaciones",
       "moduleTitle": "Reservaciones",
+      "product": "pms",
       "content": "content/pages/04-reservaciones--matriz-cobertura.html",
       "headings": [
         {
@@ -2041,6 +2323,38 @@
         }
       ],
       "prev": "04-reservaciones/05-notas-historico-y-trazabilidad",
+      "next": "04-reservaciones/06-opciones-fechas-y-desayunos"
+    },
+    "04-reservaciones/06-opciones-fechas-y-desayunos": {
+      "route": "04-reservaciones/06-opciones-fechas-y-desayunos",
+      "title": "Opciones, cierre de fechas y desayunos",
+      "module": "04-reservaciones",
+      "moduleTitle": "Reservaciones",
+      "product": "pms",
+      "content": "content/pages/04-reservaciones--06-opciones-fechas-y-desayunos.html",
+      "headings": [
+        {
+          "level": 2,
+          "title": "Menú Opciones de Reservaciones",
+          "anchor": "menu-opciones-de-reservaciones"
+        },
+        {
+          "level": 2,
+          "title": "Cierre de Fechas y disponibilidad",
+          "anchor": "cierre-de-fechas-y-disponibilidad"
+        },
+        {
+          "level": 2,
+          "title": "Desayunos",
+          "anchor": "desayunos"
+        },
+        {
+          "level": 2,
+          "title": "Histórico e historia del huésped",
+          "anchor": "historico-e-historia-del-huesped"
+        }
+      ],
+      "prev": "04-reservaciones/matriz-cobertura",
       "next": "05-registros-y-caja-recepcion"
     },
     "05-registros-y-caja-recepcion": {
@@ -2048,6 +2362,7 @@
       "title": "Registros y Caja Recepción",
       "module": "05-registros-y-caja-recepcion",
       "moduleTitle": "Registros y Caja Recepción",
+      "product": "pms",
       "content": "content/pages/05-registros-y-caja-recepcion.html",
       "headings": [
         {
@@ -2061,7 +2376,7 @@
           "anchor": "subindice-rapido"
         }
       ],
-      "prev": "04-reservaciones/matriz-cobertura",
+      "prev": "04-reservaciones/06-opciones-fechas-y-desayunos",
       "next": "05-registros-y-caja-recepcion/01-pantalla-caja-recepcion"
     },
     "05-registros-y-caja-recepcion/01-pantalla-caja-recepcion": {
@@ -2069,6 +2384,7 @@
       "title": "Pantalla Caja Recepción",
       "module": "05-registros-y-caja-recepcion",
       "moduleTitle": "Registros y Caja Recepción",
+      "product": "pms",
       "content": "content/pages/05-registros-y-caja-recepcion--01-pantalla-caja-recepcion.html",
       "headings": [
         {
@@ -2100,6 +2416,7 @@
       "title": "Registro directo desde Caja y Rack",
       "module": "05-registros-y-caja-recepcion",
       "moduleTitle": "Registros y Caja Recepción",
+      "product": "pms",
       "content": "content/pages/05-registros-y-caja-recepcion--02-registro-directo-caja-y-rack.html",
       "headings": [
         {
@@ -2141,6 +2458,7 @@
       "title": "Registro con reservación y modificación",
       "module": "05-registros-y-caja-recepcion",
       "moduleTitle": "Registros y Caja Recepción",
+      "product": "pms",
       "content": "content/pages/05-registros-y-caja-recepcion--03-registro-con-reservacion-y-modificacion.html",
       "headings": [
         {
@@ -2172,6 +2490,7 @@
       "title": "Estado de cuenta",
       "module": "05-registros-y-caja-recepcion",
       "moduleTitle": "Registros y Caja Recepción",
+      "product": "pms",
       "content": "content/pages/05-registros-y-caja-recepcion--04-estado-de-cuenta.html",
       "headings": [
         {
@@ -2203,6 +2522,7 @@
       "title": "Cargos, pagos, ajustes y traspasos",
       "module": "05-registros-y-caja-recepcion",
       "moduleTitle": "Registros y Caja Recepción",
+      "product": "pms",
       "content": "content/pages/05-registros-y-caja-recepcion--05-movimientos-cargos-pagos-ajustes-y-traspasos.html",
       "headings": [
         {
@@ -2254,6 +2574,7 @@
       "title": "Días, cargos extras, destinos y cuenta maestra",
       "module": "05-registros-y-caja-recepcion",
       "moduleTitle": "Registros y Caja Recepción",
+      "product": "pms",
       "content": "content/pages/05-registros-y-caja-recepcion--06-dias-extras-destinos-y-cuenta-maestra.html",
       "headings": [
         {
@@ -2285,6 +2606,7 @@
       "title": "Checkout, cancelación, reactivación, notas e histórico",
       "module": "05-registros-y-caja-recepcion",
       "moduleTitle": "Registros y Caja Recepción",
+      "product": "pms",
       "content": "content/pages/05-registros-y-caja-recepcion--07-checkout-cancelacion-notas-e-historico.html",
       "headings": [
         {
@@ -2321,6 +2643,7 @@
       "title": "Selectores y subdiálogos compartidos",
       "module": "05-registros-y-caja-recepcion",
       "moduleTitle": "Registros y Caja Recepción",
+      "product": "pms",
       "content": "content/pages/05-registros-y-caja-recepcion--08-selectores-y-subdialogos.html",
       "headings": [
         {
@@ -2382,9 +2705,37 @@
       "title": "Matriz de cobertura — Registros y Caja Recepción",
       "module": "05-registros-y-caja-recepcion",
       "moduleTitle": "Registros y Caja Recepción",
+      "product": "pms",
       "content": "content/pages/05-registros-y-caja-recepcion--matriz-cobertura.html",
       "headings": [],
       "prev": "05-registros-y-caja-recepcion/08-selectores-y-subdialogos",
+      "next": "05-registros-y-caja-recepcion/08-traspasos-y-salida-actuales"
+    },
+    "05-registros-y-caja-recepcion/08-traspasos-y-salida-actuales": {
+      "route": "05-registros-y-caja-recepcion/08-traspasos-y-salida-actuales",
+      "title": "Traspasos y salida: controles actuales",
+      "module": "05-registros-y-caja-recepcion",
+      "moduleTitle": "Registros y Caja Recepción",
+      "product": "pms",
+      "content": "content/pages/05-registros-y-caja-recepcion--08-traspasos-y-salida-actuales.html",
+      "headings": [
+        {
+          "level": 2,
+          "title": "Traspasar movimientos",
+          "anchor": "traspasar-movimientos"
+        },
+        {
+          "level": 2,
+          "title": "Salida en Modo Ejecutivo",
+          "anchor": "salida-en-modo-ejecutivo"
+        },
+        {
+          "level": 2,
+          "title": "Permisos para eliminar",
+          "anchor": "permisos-para-eliminar"
+        }
+      ],
+      "prev": "05-registros-y-caja-recepcion/matriz-cobertura",
       "next": "06-grupos-de-huespedes"
     },
     "06-grupos-de-huespedes": {
@@ -2392,6 +2743,7 @@
       "title": "Grupos de huéspedes",
       "module": "06-grupos-de-huespedes",
       "moduleTitle": "Grupos de huéspedes",
+      "product": "pms",
       "content": "content/pages/06-grupos-de-huespedes.html",
       "headings": [
         {
@@ -2405,7 +2757,7 @@
           "anchor": "subindice"
         }
       ],
-      "prev": "05-registros-y-caja-recepcion/matriz-cobertura",
+      "prev": "05-registros-y-caja-recepcion/08-traspasos-y-salida-actuales",
       "next": "06-grupos-de-huespedes/01-pantalla-alta-edicion-y-cancelacion"
     },
     "06-grupos-de-huespedes/01-pantalla-alta-edicion-y-cancelacion": {
@@ -2413,6 +2765,7 @@
       "title": "Pantalla, alta, edición y cancelación",
       "module": "06-grupos-de-huespedes",
       "moduleTitle": "Grupos de huéspedes",
+      "product": "pms",
       "content": "content/pages/06-grupos-de-huespedes--01-pantalla-alta-edicion-y-cancelacion.html",
       "headings": [
         {
@@ -2449,6 +2802,7 @@
       "title": "Detalle, reservas, registros y cuenta maestra",
       "module": "06-grupos-de-huespedes",
       "moduleTitle": "Grupos de huéspedes",
+      "product": "pms",
       "content": "content/pages/06-grupos-de-huespedes--02-detalle-reservas-registros-y-cuenta-maestra.html",
       "headings": [
         {
@@ -2515,6 +2869,7 @@
       "title": "Llegada del grupo",
       "module": "06-grupos-de-huespedes",
       "moduleTitle": "Grupos de huéspedes",
+      "product": "pms",
       "content": "content/pages/06-grupos-de-huespedes--03-llegada-del-grupo.html",
       "headings": [
         {
@@ -2551,9 +2906,47 @@
       "title": "Matriz de cobertura — Grupos",
       "module": "06-grupos-de-huespedes",
       "moduleTitle": "Grupos de huéspedes",
+      "product": "pms",
       "content": "content/pages/06-grupos-de-huespedes--matriz-cobertura.html",
       "headings": [],
       "prev": "06-grupos-de-huespedes/03-llegada-del-grupo",
+      "next": "06-grupos-de-huespedes/07-acciones-en-masa"
+    },
+    "06-grupos-de-huespedes/07-acciones-en-masa": {
+      "route": "06-grupos-de-huespedes/07-acciones-en-masa",
+      "title": "Grupos: selección y acciones en masa",
+      "module": "06-grupos-de-huespedes",
+      "moduleTitle": "Grupos de huéspedes",
+      "product": "pms",
+      "content": "content/pages/06-grupos-de-huespedes--07-acciones-en-masa.html",
+      "headings": [
+        {
+          "level": 2,
+          "title": "Consultar el detalle",
+          "anchor": "consultar-el-detalle"
+        },
+        {
+          "level": 2,
+          "title": "Anexar reservaciones existentes",
+          "anchor": "anexar-reservaciones-existentes"
+        },
+        {
+          "level": 2,
+          "title": "Editar varias reservaciones",
+          "anchor": "editar-varias-reservaciones"
+        },
+        {
+          "level": 2,
+          "title": "Cancelar o desvincular en masa",
+          "anchor": "cancelar-o-desvincular-en-masa"
+        },
+        {
+          "level": 2,
+          "title": "Reservar y registrar el grupo",
+          "anchor": "reservar-y-registrar-el-grupo"
+        }
+      ],
+      "prev": "06-grupos-de-huespedes/matriz-cobertura",
       "next": "07-cuentas-al-margen"
     },
     "07-cuentas-al-margen": {
@@ -2561,6 +2954,7 @@
       "title": "Cuentas al Margen",
       "module": "07-cuentas-al-margen",
       "moduleTitle": "Cuentas al margen",
+      "product": "pms",
       "content": "content/pages/07-cuentas-al-margen.html",
       "headings": [
         {
@@ -2574,7 +2968,7 @@
           "anchor": "subindice-rapido"
         }
       ],
-      "prev": "06-grupos-de-huespedes/matriz-cobertura",
+      "prev": "06-grupos-de-huespedes/07-acciones-en-masa",
       "next": "07-cuentas-al-margen/01-pantalla-y-alta"
     },
     "07-cuentas-al-margen/01-pantalla-y-alta": {
@@ -2582,6 +2976,7 @@
       "title": "Pantalla y alta",
       "module": "07-cuentas-al-margen",
       "moduleTitle": "Cuentas al margen",
+      "product": "pms",
       "content": "content/pages/07-cuentas-al-margen--01-pantalla-y-alta.html",
       "headings": [
         {
@@ -2618,6 +3013,7 @@
       "title": "Modificar, cancelar y vincular",
       "module": "07-cuentas-al-margen",
       "moduleTitle": "Cuentas al margen",
+      "product": "pms",
       "content": "content/pages/07-cuentas-al-margen--02-modificar-cancelar-y-vincular.html",
       "headings": [
         {
@@ -2649,6 +3045,7 @@
       "title": "Estado de cuenta y movimientos",
       "module": "07-cuentas-al-margen",
       "moduleTitle": "Cuentas al margen",
+      "product": "pms",
       "content": "content/pages/07-cuentas-al-margen--03-estado-de-cuenta-y-movimientos.html",
       "headings": [
         {
@@ -2690,6 +3087,7 @@
       "title": "Liberadas, notas, histórico y reportes",
       "module": "07-cuentas-al-margen",
       "moduleTitle": "Cuentas al margen",
+      "product": "pms",
       "content": "content/pages/07-cuentas-al-margen--04-liberadas-notas-historico-y-reportes.html",
       "headings": [
         {
@@ -2711,6 +3109,11 @@
           "level": 2,
           "title": "Histórico y reportes",
           "anchor": "historico-y-reportes"
+        },
+        {
+          "level": 2,
+          "title": "Histórico y cuentas ancladas actuales",
+          "anchor": "historico-y-cuentas-ancladas-actuales"
         }
       ],
       "prev": "07-cuentas-al-margen/03-estado-de-cuenta-y-movimientos",
@@ -2721,6 +3124,7 @@
       "title": "Matriz de cobertura — Cuentas al Margen",
       "module": "07-cuentas-al-margen",
       "moduleTitle": "Cuentas al margen",
+      "product": "pms",
       "content": "content/pages/07-cuentas-al-margen--matriz-cobertura.html",
       "headings": [],
       "prev": "07-cuentas-al-margen/04-liberadas-notas-historico-y-reportes",
@@ -2731,6 +3135,7 @@
       "title": "Ama de Llaves",
       "module": "08-ama-de-llaves",
       "moduleTitle": "Ama de llaves",
+      "product": "pms",
       "content": "content/pages/08-ama-de-llaves.html",
       "headings": [
         {
@@ -2757,6 +3162,7 @@
       "title": "Tablero, estados, tarjetas y filtros",
       "module": "08-ama-de-llaves",
       "moduleTitle": "Ama de llaves",
+      "product": "pms",
       "content": "content/pages/08-ama-de-llaves--01-tablero-estados-y-filtros.html",
       "headings": [
         {
@@ -2808,6 +3214,7 @@
       "title": "Seleccionar camaristas en turno",
       "module": "08-ama-de-llaves",
       "moduleTitle": "Ama de llaves",
+      "product": "pms",
       "content": "content/pages/08-ama-de-llaves--02-camaristas-en-turno.html",
       "headings": [
         {
@@ -2844,6 +3251,7 @@
       "title": "Asignar, reasignar y quitar una asignación",
       "module": "08-ama-de-llaves",
       "moduleTitle": "Ama de llaves",
+      "product": "pms",
       "content": "content/pages/08-ama-de-llaves--03-asignar-reasignar-y-quitar.html",
       "headings": [
         {
@@ -2885,6 +3293,7 @@
       "title": "Comenzar, terminar y convertir a limpieza profunda",
       "module": "08-ama-de-llaves",
       "moduleTitle": "Ama de llaves",
+      "product": "pms",
       "content": "content/pages/08-ama-de-llaves--04-iniciar-terminar-y-profunda.html",
       "headings": [
         {
@@ -2921,6 +3330,7 @@
       "title": "Asignación rápida manual y automática",
       "module": "08-ama-de-llaves",
       "moduleTitle": "Ama de llaves",
+      "product": "pms",
       "content": "content/pages/08-ama-de-llaves--05-asignacion-rapida.html",
       "headings": [
         {
@@ -2957,6 +3367,7 @@
       "title": "Consultar huésped y resolver discrepancias",
       "module": "08-ama-de-llaves",
       "moduleTitle": "Ama de llaves",
+      "product": "pms",
       "content": "content/pages/08-ama-de-llaves--06-huesped-y-discrepancias.html",
       "headings": [
         {
@@ -2983,6 +3394,7 @@
       "title": "Historial de limpiezas y bitácora",
       "module": "08-ama-de-llaves",
       "moduleTitle": "Ama de llaves",
+      "product": "pms",
       "content": "content/pages/08-ama-de-llaves--07-historial-y-bitacora.html",
       "headings": [
         {
@@ -3014,6 +3426,7 @@
       "title": "Reportes de Ama de Llaves",
       "module": "08-ama-de-llaves",
       "moduleTitle": "Ama de llaves",
+      "product": "pms",
       "content": "content/pages/08-ama-de-llaves--08-reportes.html",
       "headings": [
         {
@@ -3050,6 +3463,7 @@
       "title": "Matriz de cobertura — Ama de Llaves",
       "module": "08-ama-de-llaves",
       "moduleTitle": "Ama de llaves",
+      "product": "pms",
       "content": "content/pages/08-ama-de-llaves--matriz-cobertura.html",
       "headings": [
         {
@@ -3066,6 +3480,7 @@
       "title": "Mantenimientos",
       "module": "09-mantenimientos",
       "moduleTitle": "Mantenimientos",
+      "product": "pms",
       "content": "content/pages/09-mantenimientos.html",
       "headings": [
         {
@@ -3087,6 +3502,7 @@
       "title": "Consultar y filtrar mantenimientos activos",
       "module": "09-mantenimientos",
       "moduleTitle": "Mantenimientos",
+      "product": "pms",
       "content": "content/pages/09-mantenimientos--01-consultar-y-filtrar-activos.html",
       "headings": [
         {
@@ -3123,6 +3539,7 @@
       "title": "Agregar desde el módulo Mantenimientos",
       "module": "09-mantenimientos",
       "moduleTitle": "Mantenimientos",
+      "product": "pms",
       "content": "content/pages/09-mantenimientos--02-agregar-desde-el-modulo.html",
       "headings": [
         {
@@ -3159,6 +3576,7 @@
       "title": "Modificar y liberar",
       "module": "09-mantenimientos",
       "moduleTitle": "Mantenimientos",
+      "product": "pms",
       "content": "content/pages/09-mantenimientos--03-modificar-y-liberar.html",
       "headings": [
         {
@@ -3185,6 +3603,7 @@
       "title": "Agregar, editar y liberar desde el Rack",
       "module": "09-mantenimientos",
       "moduleTitle": "Mantenimientos",
+      "product": "pms",
       "content": "content/pages/09-mantenimientos--04-operaciones-desde-rack.html",
       "headings": [
         {
@@ -3221,6 +3640,7 @@
       "title": "Histórico y reportes",
       "module": "09-mantenimientos",
       "moduleTitle": "Mantenimientos",
+      "product": "pms",
       "content": "content/pages/09-mantenimientos--05-historico-y-reportes.html",
       "headings": [
         {
@@ -3247,6 +3667,7 @@
       "title": "Matriz de cobertura — Mantenimientos",
       "module": "09-mantenimientos",
       "moduleTitle": "Mantenimientos",
+      "product": "pms",
       "content": "content/pages/09-mantenimientos--matriz-cobertura.html",
       "headings": [
         {
@@ -3263,6 +3684,7 @@
       "title": "Gastos y Retiros",
       "module": "10-gastos",
       "moduleTitle": "Gastos",
+      "product": "pms",
       "content": "content/pages/10-gastos.html",
       "headings": [
         {
@@ -3284,6 +3706,7 @@
       "title": "Consultar, buscar, filtrar y visibilidad por rol",
       "module": "10-gastos",
       "moduleTitle": "Gastos",
+      "product": "pms",
       "content": "content/pages/10-gastos--01-consultar-y-filtrar.html",
       "headings": [
         {
@@ -3320,6 +3743,7 @@
       "title": "Agregar un gasto o retiro",
       "module": "10-gastos",
       "moduleTitle": "Gastos",
+      "product": "pms",
       "content": "content/pages/10-gastos--02-agregar-gasto-o-retiro.html",
       "headings": [
         {
@@ -3356,6 +3780,7 @@
       "title": "Modificar y eliminar",
       "module": "10-gastos",
       "moduleTitle": "Gastos",
+      "product": "pms",
       "content": "content/pages/10-gastos--03-modificar-y-eliminar.html",
       "headings": [
         {
@@ -3382,6 +3807,7 @@
       "title": "Generar el reporte",
       "module": "10-gastos",
       "moduleTitle": "Gastos",
+      "product": "pms",
       "content": "content/pages/10-gastos--04-reporte.html",
       "headings": [
         {
@@ -3408,6 +3834,7 @@
       "title": "Matriz de cobertura — Gastos y Retiros",
       "module": "10-gastos",
       "moduleTitle": "Gastos",
+      "product": "pms",
       "content": "content/pages/10-gastos--matriz-cobertura.html",
       "headings": [
         {
@@ -3424,6 +3851,7 @@
       "title": "Auditoría y Cierre Contable",
       "module": "11-auditoria-y-cierre",
       "moduleTitle": "Auditoría y cierre",
+      "product": "pms",
       "content": "content/pages/11-auditoria-y-cierre.html",
       "headings": [
         {
@@ -3445,6 +3873,7 @@
       "title": "Movimientos, filtros, agrupaciones y detalle",
       "module": "11-auditoria-y-cierre",
       "moduleTitle": "Auditoría y cierre",
+      "product": "pms",
       "content": "content/pages/11-auditoria-y-cierre--01-movimientos-filtros-y-detalle.html",
       "headings": [
         {
@@ -3486,6 +3915,7 @@
       "title": "Resúmenes por cuenta, por grupo y gráficas",
       "module": "11-auditoria-y-cierre",
       "moduleTitle": "Auditoría y cierre",
+      "product": "pms",
       "content": "content/pages/11-auditoria-y-cierre--02-resumenes-y-graficas.html",
       "headings": [
         {
@@ -3512,6 +3942,7 @@
       "title": "Guía integrada de Auditoría",
       "module": "11-auditoria-y-cierre",
       "moduleTitle": "Auditoría y cierre",
+      "product": "pms",
       "content": "content/pages/11-auditoria-y-cierre--03-guia-integrada.html",
       "headings": [
         {
@@ -3528,6 +3959,11 @@
           "level": 2,
           "title": "Cómo usarla correctamente",
           "anchor": "como-usarla-correctamente"
+        },
+        {
+          "level": 2,
+          "title": "Guía interactiva actual",
+          "anchor": "guia-interactiva-actual"
         }
       ],
       "prev": "11-auditoria-y-cierre/02-resumenes-y-graficas",
@@ -3538,6 +3974,7 @@
       "title": "Reporte de Auditoría",
       "module": "11-auditoria-y-cierre",
       "moduleTitle": "Auditoría y cierre",
+      "product": "pms",
       "content": "content/pages/11-auditoria-y-cierre--04-reporte-de-auditoria.html",
       "headings": [
         {
@@ -3569,6 +4006,7 @@
       "title": "Cargo de Rentas",
       "module": "11-auditoria-y-cierre",
       "moduleTitle": "Auditoría y cierre",
+      "product": "pms",
       "content": "content/pages/11-auditoria-y-cierre--05-cargo-de-rentas.html",
       "headings": [
         {
@@ -3605,6 +4043,7 @@
       "title": "Cierre Contable y verificación de usuario",
       "module": "11-auditoria-y-cierre",
       "moduleTitle": "Auditoría y cierre",
+      "product": "pms",
       "content": "content/pages/11-auditoria-y-cierre--06-cierre-contable.html",
       "headings": [
         {
@@ -3641,6 +4080,11 @@
           "level": 2,
           "title": "Errores y recuperación",
           "anchor": "errores-y-recuperacion"
+        },
+        {
+          "level": 2,
+          "title": "Resultado y horario permitidos",
+          "anchor": "resultado-y-horario-permitidos"
         }
       ],
       "prev": "11-auditoria-y-cierre/05-cargo-de-rentas",
@@ -3651,6 +4095,7 @@
       "title": "Aviso automático de cierre pendiente",
       "module": "11-auditoria-y-cierre",
       "moduleTitle": "Auditoría y cierre",
+      "product": "pms",
       "content": "content/pages/11-auditoria-y-cierre--07-aviso-automatico.html",
       "headings": [
         {
@@ -3687,6 +4132,7 @@
       "title": "Matriz de cobertura — Auditoría y Cierre",
       "module": "11-auditoria-y-cierre",
       "moduleTitle": "Auditoría y cierre",
+      "product": "pms",
       "content": "content/pages/11-auditoria-y-cierre--matriz-cobertura.html",
       "headings": [
         {
@@ -3703,6 +4149,7 @@
       "title": "Facturación",
       "module": "12-facturacion",
       "moduleTitle": "Facturación",
+      "product": "pms",
       "content": "content/pages/12-facturacion.html",
       "headings": [
         {
@@ -3729,6 +4176,7 @@
       "title": "Consultar y administrar comprobantes",
       "module": "12-facturacion",
       "moduleTitle": "Facturación",
+      "product": "pms",
       "content": "content/pages/12-facturacion--consultar-comprobantes.html",
       "headings": [
         {
@@ -3805,6 +4253,7 @@
       "title": "Clientes o receptores fiscales",
       "module": "12-facturacion",
       "moduleTitle": "Facturación",
+      "product": "pms",
       "content": "content/pages/12-facturacion--clientes-receptores.html",
       "headings": [
         {
@@ -3876,6 +4325,7 @@
       "title": "Generar una factura",
       "module": "12-facturacion",
       "moduleTitle": "Facturación",
+      "product": "pms",
       "content": "content/pages/12-facturacion--generar-factura.html",
       "headings": [
         {
@@ -3967,6 +4417,7 @@
       "title": "Generar complemento de pago",
       "module": "12-facturacion",
       "moduleTitle": "Facturación",
+      "product": "pms",
       "content": "content/pages/12-facturacion--generar-complemento-pago.html",
       "headings": [
         {
@@ -4043,6 +4494,7 @@
       "title": "Cancelar un CFDI",
       "module": "12-facturacion",
       "moduleTitle": "Facturación",
+      "product": "pms",
       "content": "content/pages/12-facturacion--cancelar-cfdi.html",
       "headings": [
         {
@@ -4104,9 +4556,42 @@
       "title": "Matriz de cobertura de Facturación",
       "module": "12-facturacion",
       "moduleTitle": "Facturación",
+      "product": "pms",
       "content": "content/pages/12-facturacion--matriz-cobertura.html",
       "headings": [],
       "prev": "12-facturacion/cancelar-cfdi",
+      "next": "12-facturacion/opciones-extras-y-regenerar-pdf"
+    },
+    "12-facturacion/opciones-extras-y-regenerar-pdf": {
+      "route": "12-facturacion/opciones-extras-y-regenerar-pdf",
+      "title": "Opciones Extras de CFDI y regenerar PDF",
+      "module": "12-facturacion",
+      "moduleTitle": "Facturación",
+      "product": "pms",
+      "content": "content/pages/12-facturacion--opciones-extras-y-regenerar-pdf.html",
+      "headings": [
+        {
+          "level": 2,
+          "title": "Abrir la vista actual",
+          "anchor": "abrir-la-vista-actual"
+        },
+        {
+          "level": 2,
+          "title": "Regenerar archivos PDF",
+          "anchor": "regenerar-archivos-pdf"
+        },
+        {
+          "level": 2,
+          "title": "Re-extraer bases del XML",
+          "anchor": "re-extraer-bases-del-xml"
+        },
+        {
+          "level": 2,
+          "title": "Consultar comprobantes y emisión",
+          "anchor": "consultar-comprobantes-y-emision"
+        }
+      ],
+      "prev": "12-facturacion/matriz-cobertura",
       "next": "13-configuracion-y-seguridad"
     },
     "13-configuracion-y-seguridad": {
@@ -4114,6 +4599,7 @@
       "title": "Configuración y seguridad",
       "module": "13-configuracion-y-seguridad",
       "moduleTitle": "Configuración y seguridad",
+      "product": "pms",
       "content": "content/pages/13-configuracion-y-seguridad.html",
       "headings": [
         {
@@ -4137,7 +4623,7 @@
           "anchor": "patron-de-los-catalogos"
         }
       ],
-      "prev": "12-facturacion/matriz-cobertura",
+      "prev": "12-facturacion/opciones-extras-y-regenerar-pdf",
       "next": "13-configuracion-y-seguridad/general-turnos-correo"
     },
     "13-configuracion-y-seguridad/general-turnos-correo": {
@@ -4145,6 +4631,7 @@
       "title": "Configuración general, disponibilidad, correo y turnos",
       "module": "13-configuracion-y-seguridad",
       "moduleTitle": "Configuración y seguridad",
+      "product": "pms",
       "content": "content/pages/13-configuracion-y-seguridad--general-turnos-correo.html",
       "headings": [
         {
@@ -4271,6 +4758,7 @@
       "title": "Usuarios, roles y permisos",
       "module": "13-configuracion-y-seguridad",
       "moduleTitle": "Configuración y seguridad",
+      "product": "pms",
       "content": "content/pages/13-configuracion-y-seguridad--usuarios-roles-permisos.html",
       "headings": [
         {
@@ -4367,6 +4855,7 @@
       "title": "Habitaciones, tipos, tarifas y tiempos de limpieza",
       "module": "13-configuracion-y-seguridad",
       "moduleTitle": "Configuración y seguridad",
+      "product": "pms",
       "content": "content/pages/13-configuracion-y-seguridad--habitaciones-tarifas-limpieza.html",
       "headings": [
         {
@@ -4453,6 +4942,11 @@
           "level": 3,
           "title": "Liberar un bloqueo",
           "anchor": "liberar-un-bloqueo"
+        },
+        {
+          "level": 2,
+          "title": "Corregir estatus al modificar una habitación",
+          "anchor": "corregir-estatus-al-modificar-una-habitacion"
         }
       ],
       "prev": "13-configuracion-y-seguridad/usuarios-roles-permisos",
@@ -4463,6 +4957,7 @@
       "title": "Grupos, cuentas, impuestos y destinos de cargo",
       "module": "13-configuracion-y-seguridad",
       "moduleTitle": "Configuración y seguridad",
+      "product": "pms",
       "content": "content/pages/13-configuracion-y-seguridad--cuentas-impuestos-destinos.html",
       "headings": [
         {
@@ -4521,11 +5016,6 @@
           "anchor": "configurar-un-destino-de-cargo-o-abono"
         },
         {
-          "level": 3,
-          "title": "Ejemplo operativo",
-          "anchor": "ejemplo-operativo"
-        },
-        {
           "level": 2,
           "title": "Eliminar un destino",
           "anchor": "eliminar-un-destino"
@@ -4539,6 +5029,7 @@
       "title": "Mercado, agencias, crédito y asociados de negocio",
       "module": "13-configuracion-y-seguridad",
       "moduleTitle": "Configuración y seguridad",
+      "product": "pms",
       "content": "content/pages/13-configuracion-y-seguridad--mercado-agencias-asociados.html",
       "headings": [
         {
@@ -4605,6 +5096,7 @@
       "title": "Parámetros de facturación, reportes, restaurante y licencia",
       "module": "13-configuracion-y-seguridad",
       "moduleTitle": "Configuración y seguridad",
+      "product": "pms",
       "content": "content/pages/13-configuracion-y-seguridad--facturacion-reportes-restaurante-licencia.html",
       "headings": [
         {
@@ -4671,6 +5163,11 @@
           "level": 3,
           "title": "Editor alterno de permisos",
           "anchor": "editor-alterno-de-permisos"
+        },
+        {
+          "level": 2,
+          "title": "Opciones Extras de CFDI",
+          "anchor": "opciones-extras-de-cfdi"
         }
       ],
       "prev": "13-configuracion-y-seguridad/mercado-agencias-asociados",
@@ -4681,9 +5178,123 @@
       "title": "Matriz de cobertura de Configuración y seguridad",
       "module": "13-configuracion-y-seguridad",
       "moduleTitle": "Configuración y seguridad",
+      "product": "pms",
       "content": "content/pages/13-configuracion-y-seguridad--matriz-cobertura.html",
       "headings": [],
       "prev": "13-configuracion-y-seguridad/facturacion-reportes-restaurante-licencia",
+      "next": "13-configuracion-y-seguridad/panel-actual-y-catalogos"
+    },
+    "13-configuracion-y-seguridad/panel-actual-y-catalogos": {
+      "route": "13-configuracion-y-seguridad/panel-actual-y-catalogos",
+      "title": "Panel actual y catálogos de PMS",
+      "module": "13-configuracion-y-seguridad",
+      "moduleTitle": "Configuración y seguridad",
+      "product": "pms",
+      "content": "content/pages/13-configuracion-y-seguridad--panel-actual-y-catalogos.html",
+      "headings": [
+        {
+          "level": 2,
+          "title": "Navegar la Configuración",
+          "anchor": "navegar-la-configuracion"
+        },
+        {
+          "level": 2,
+          "title": "Operar los catálogos actuales",
+          "anchor": "operar-los-catalogos-actuales"
+        },
+        {
+          "level": 2,
+          "title": "Reglas de Usuarios y Roles",
+          "anchor": "reglas-de-usuarios-y-roles"
+        },
+        {
+          "level": 2,
+          "title": "Tarifas y tiempos de limpieza",
+          "anchor": "tarifas-y-tiempos-de-limpieza"
+        }
+      ],
+      "prev": "13-configuracion-y-seguridad/matriz-cobertura",
+      "next": "13-configuracion-y-seguridad/api-y-sesiones"
+    },
+    "13-configuracion-y-seguridad/api-y-sesiones": {
+      "route": "13-configuracion-y-seguridad/api-y-sesiones",
+      "title": "Configuración API y Sesiones Activas",
+      "module": "13-configuracion-y-seguridad",
+      "moduleTitle": "Configuración y seguridad",
+      "product": "pms",
+      "content": "content/pages/13-configuracion-y-seguridad--api-y-sesiones.html",
+      "headings": [
+        {
+          "level": 2,
+          "title": "Revisar la conexión API",
+          "anchor": "revisar-la-conexion-api"
+        },
+        {
+          "level": 2,
+          "title": "Consultar y gestionar sesiones",
+          "anchor": "consultar-y-gestionar-sesiones"
+        }
+      ],
+      "prev": "13-configuracion-y-seguridad/panel-actual-y-catalogos",
+      "next": "13-configuracion-y-seguridad/correo-y-layouts"
+    },
+    "13-configuracion-y-seguridad/correo-y-layouts": {
+      "route": "13-configuracion-y-seguridad/correo-y-layouts",
+      "title": "Correo empresarial y layouts",
+      "module": "13-configuracion-y-seguridad",
+      "moduleTitle": "Configuración y seguridad",
+      "product": "pms",
+      "content": "content/pages/13-configuracion-y-seguridad--correo-y-layouts.html",
+      "headings": [
+        {
+          "level": 2,
+          "title": "Configurar cuentas de correo",
+          "anchor": "configurar-cuentas-de-correo"
+        },
+        {
+          "level": 2,
+          "title": "Crear o editar un layout",
+          "anchor": "crear-o-editar-un-layout"
+        },
+        {
+          "level": 2,
+          "title": "Editor visual en navegador",
+          "anchor": "editor-visual-en-navegador"
+        }
+      ],
+      "prev": "13-configuracion-y-seguridad/api-y-sesiones",
+      "next": "13-configuracion-y-seguridad/inventario-de-items"
+    },
+    "13-configuracion-y-seguridad/inventario-de-items": {
+      "route": "13-configuracion-y-seguridad/inventario-de-items",
+      "title": "Inventario de items por habitación",
+      "module": "13-configuracion-y-seguridad",
+      "moduleTitle": "Configuración y seguridad",
+      "product": "pms",
+      "content": "content/pages/13-configuracion-y-seguridad--inventario-de-items.html",
+      "headings": [
+        {
+          "level": 2,
+          "title": "Llegar al inventario",
+          "anchor": "llegar-al-inventario"
+        },
+        {
+          "level": 2,
+          "title": "Mantener el catálogo y asignaciones",
+          "anchor": "mantener-el-catalogo-y-asignaciones"
+        },
+        {
+          "level": 2,
+          "title": "Campos del tipo y mantenimiento",
+          "anchor": "campos-del-tipo-y-mantenimiento"
+        },
+        {
+          "level": 2,
+          "title": "Alta y baja por habitaciones marcadas",
+          "anchor": "alta-y-baja-por-habitaciones-marcadas"
+        }
+      ],
+      "prev": "13-configuracion-y-seguridad/correo-y-layouts",
       "next": "14-reportes"
     },
     "14-reportes": {
@@ -4691,6 +5302,7 @@
       "title": "Reportes de EndevourPMS",
       "module": "14-reportes",
       "moduleTitle": "Reportes",
+      "product": "pms",
       "content": "content/pages/14-reportes.html",
       "headings": [
         {
@@ -4714,7 +5326,7 @@
           "anchor": "convenciones"
         }
       ],
-      "prev": "13-configuracion-y-seguridad/matriz-cobertura",
+      "prev": "13-configuracion-y-seguridad/inventario-de-items",
       "next": "14-reportes/01-centro-de-reportes"
     },
     "14-reportes/01-centro-de-reportes": {
@@ -4722,6 +5334,7 @@
       "title": "Centro de Reportes del Rack",
       "module": "14-reportes",
       "moduleTitle": "Reportes",
+      "product": "pms",
       "content": "content/pages/14-reportes--01-centro-de-reportes.html",
       "headings": [
         {
@@ -4758,6 +5371,7 @@
       "title": "Reportes desde cada módulo",
       "module": "14-reportes",
       "moduleTitle": "Reportes",
+      "product": "pms",
       "content": "content/pages/14-reportes--02-reportes-por-modulo.html",
       "headings": [
         {
@@ -4804,6 +5418,7 @@
       "title": "Filtros, vista previa, impresión y exportación",
       "module": "14-reportes",
       "moduleTitle": "Reportes",
+      "product": "pms",
       "content": "content/pages/14-reportes--03-filtros-vista-previa-impresion-y-exportacion.html",
       "headings": [
         {
@@ -4860,6 +5475,7 @@
       "title": "Administración de plantillas .repx",
       "module": "14-reportes",
       "moduleTitle": "Reportes",
+      "product": "pms",
       "content": "content/pages/14-reportes--04-administracion-de-plantillas-repx.html",
       "headings": [
         {
@@ -4901,6 +5517,7 @@
       "title": "Reportes dinámicos",
       "module": "14-reportes",
       "moduleTitle": "Reportes",
+      "product": "pms",
       "content": "content/pages/14-reportes--05-reportes-dinamicos-administradores.html",
       "headings": [
         {
@@ -4947,6 +5564,7 @@
       "title": "Solución de problemas de reportes",
       "module": "14-reportes",
       "moduleTitle": "Reportes",
+      "product": "pms",
       "content": "content/pages/14-reportes--06-solucion-de-problemas.html",
       "headings": [
         {
@@ -4963,6 +5581,7 @@
       "title": "Tickets: impresión, vista previa y diseño",
       "module": "14-reportes",
       "moduleTitle": "Reportes",
+      "product": "pms",
       "content": "content/pages/14-reportes--07-tickets-impresion-y-diseno.html",
       "headings": [
         {
@@ -4994,6 +5613,7 @@
       "title": "Fichas detalladas de cada reporte operativo",
       "module": "14-reportes",
       "moduleTitle": "Reportes",
+      "product": "pms",
       "content": "content/pages/14-reportes--08-fichas-detalladas-de-cada-reporte.html",
       "headings": [
         {
@@ -5135,6 +5755,7 @@
       "title": "Procedimientos administrativos de reportes, campo por campo",
       "module": "14-reportes",
       "moduleTitle": "Reportes",
+      "product": "pms",
       "content": "content/pages/14-reportes--09-procedimientos-administrativos-campo-por-campo.html",
       "headings": [
         {
@@ -5186,6 +5807,7 @@
       "title": "Matriz de cobertura técnica y funcional",
       "module": "14-reportes",
       "moduleTitle": "Reportes",
+      "product": "pms",
       "content": "content/pages/14-reportes--matriz-cobertura.html",
       "headings": [
         {
@@ -5195,6 +5817,222 @@
         }
       ],
       "prev": "14-reportes/09-procedimientos-administrativos-campo-por-campo",
+      "next": "14-reportes/10-reportes-y-filtros-actuales"
+    },
+    "14-reportes/10-reportes-y-filtros-actuales": {
+      "route": "14-reportes/10-reportes-y-filtros-actuales",
+      "title": "Reportes y filtros actuales de PMS",
+      "module": "14-reportes",
+      "moduleTitle": "Reportes",
+      "product": "pms",
+      "content": "content/pages/14-reportes--10-reportes-y-filtros-actuales.html",
+      "headings": [
+        {
+          "level": 2,
+          "title": "Saldos B",
+          "anchor": "saldos-b"
+        },
+        {
+          "level": 2,
+          "title": "Desayunos de Huéspedes y reservas del grupo",
+          "anchor": "desayunos-de-huespedes-y-reservas-del-grupo"
+        },
+        {
+          "level": 2,
+          "title": "Reportes de llegadas, salidas e ingresos",
+          "anchor": "reportes-de-llegadas-salidas-e-ingresos"
+        },
+        {
+          "level": 2,
+          "title": "Diseños y búsqueda",
+          "anchor": "disenos-y-busqueda"
+        }
+      ],
+      "prev": "14-reportes/matriz-cobertura",
+      "next": "17-referencia"
+    },
+    "17-referencia": {
+      "route": "17-referencia",
+      "title": "Referencia rápida",
+      "module": "17-referencia",
+      "moduleTitle": "Referencia",
+      "product": "pms",
+      "content": "content/pages/17-referencia.html",
+      "headings": [
+        {
+          "level": 2,
+          "title": "Índice",
+          "anchor": "indice"
+        }
+      ],
+      "prev": "14-reportes/10-reportes-y-filtros-actuales",
+      "next": "17-referencia/glosario"
+    },
+    "17-referencia/glosario": {
+      "route": "17-referencia/glosario",
+      "title": "Glosario operativo",
+      "module": "17-referencia",
+      "moduleTitle": "Referencia",
+      "product": "pms",
+      "content": "content/pages/17-referencia--glosario.html",
+      "headings": [],
+      "prev": "17-referencia",
+      "next": "17-referencia/preguntas-frecuentes"
+    },
+    "17-referencia/preguntas-frecuentes": {
+      "route": "17-referencia/preguntas-frecuentes",
+      "title": "Preguntas frecuentes",
+      "module": "17-referencia",
+      "moduleTitle": "Referencia",
+      "product": "pms",
+      "content": "content/pages/17-referencia--preguntas-frecuentes.html",
+      "headings": [
+        {
+          "level": 2,
+          "title": "¿Debo llenar todos los campos?",
+          "anchor": "debo-llenar-todos-los-campos"
+        },
+        {
+          "level": 2,
+          "title": "¿Las habitaciones del Rack se abren con doble clic?",
+          "anchor": "las-habitaciones-del-rack-se-abren-con-doble-clic"
+        },
+        {
+          "level": 2,
+          "title": "¿Por qué al pulsar una habitación verde aparece primero una fecha?",
+          "anchor": "por-que-al-pulsar-una-habitacion-verde-aparece-primero-una-fecha"
+        },
+        {
+          "level": 2,
+          "title": "¿Cómo sé qué significa el color de una habitación?",
+          "anchor": "como-se-que-significa-el-color-de-una-habitacion"
+        },
+        {
+          "level": 2,
+          "title": "¿Por qué otro usuario ve más botones?",
+          "anchor": "por-que-otro-usuario-ve-mas-botones"
+        },
+        {
+          "level": 2,
+          "title": "¿Qué diferencia hay entre reservación y registro?",
+          "anchor": "que-diferencia-hay-entre-reservacion-y-registro"
+        },
+        {
+          "level": 2,
+          "title": "¿Qué diferencia hay entre Caja Recepción y Cuentas al Margen?",
+          "anchor": "que-diferencia-hay-entre-caja-recepcion-y-cuentas-al-margen"
+        },
+        {
+          "level": 2,
+          "title": "¿Por qué no puedo registrar una habitación?",
+          "anchor": "por-que-no-puedo-registrar-una-habitacion"
+        },
+        {
+          "level": 2,
+          "title": "¿Qué hago si una tarifa cambia al escribirla?",
+          "anchor": "que-hago-si-una-tarifa-cambia-al-escribirla"
+        },
+        {
+          "level": 2,
+          "title": "¿Puedo corregir un cobro o CFDI borrándolo?",
+          "anchor": "puedo-corregir-un-cobro-o-cfdi-borrandolo"
+        },
+        {
+          "level": 2,
+          "title": "¿Qué es la fecha de trabajo y por qué debo revisarla?",
+          "anchor": "que-es-la-fecha-de-trabajo-y-por-que-debo-revisarla"
+        },
+        {
+          "level": 2,
+          "title": "¿Qué hago si hice doble clic y se abrió una ventana?",
+          "anchor": "que-hago-si-hice-doble-clic-y-se-abrio-una-ventana"
+        },
+        {
+          "level": 2,
+          "title": "¿Cómo sé si una operación terminó?",
+          "anchor": "como-se-si-una-operacion-termino"
+        },
+        {
+          "level": 2,
+          "title": "¿Qué hago si cerré el mensaje y no recuerdo si guardó?",
+          "anchor": "que-hago-si-cerre-el-mensaje-y-no-recuerdo-si-guardo"
+        },
+        {
+          "level": 2,
+          "title": "¿Cancelar siempre revierte lo anterior?",
+          "anchor": "cancelar-siempre-revierte-lo-anterior"
+        },
+        {
+          "level": 2,
+          "title": "¿Por qué un reporte aparece vacío?",
+          "anchor": "por-que-un-reporte-aparece-vacio"
+        },
+        {
+          "level": 2,
+          "title": "¿Cuándo debo pedir ayuda al administrador?",
+          "anchor": "cuando-debo-pedir-ayuda-al-administrador"
+        }
+      ],
+      "prev": "17-referencia/glosario",
+      "next": "17-referencia/matriz-cobertura-global"
+    },
+    "17-referencia/matriz-cobertura-global": {
+      "route": "17-referencia/matriz-cobertura-global",
+      "title": "Matriz global de cobertura",
+      "module": "17-referencia",
+      "moduleTitle": "Referencia",
+      "product": "pms",
+      "content": "content/pages/17-referencia--matriz-cobertura-global.html",
+      "headings": [
+        {
+          "level": 2,
+          "title": "Criterio de cobertura",
+          "anchor": "criterio-de-cobertura"
+        },
+        {
+          "level": 2,
+          "title": "Componentes visuales internos",
+          "anchor": "componentes-visuales-internos"
+        },
+        {
+          "level": 2,
+          "title": "Actualización y productos",
+          "anchor": "actualizacion-y-productos"
+        }
+      ],
+      "prev": "17-referencia/preguntas-frecuentes",
+      "next": "pos"
+    },
+    "pos": {
+      "route": "pos",
+      "title": "Manual de Endevour POS",
+      "module": "pos",
+      "moduleTitle": "Endevour POS",
+      "product": "pos",
+      "content": "content/pages/pos.html",
+      "headings": [
+        {
+          "level": 2,
+          "title": "Iniciar sesión",
+          "anchor": "iniciar-sesion"
+        },
+        {
+          "level": 2,
+          "title": "Elegir una tarea",
+          "anchor": "elegir-una-tarea"
+        },
+        {
+          "level": 2,
+          "title": "Tema, sesión y salida",
+          "anchor": "tema-sesion-y-salida"
+        },
+        {
+          "level": 2,
+          "title": "Ayuda y actualizaciones",
+          "anchor": "ayuda-y-actualizaciones"
+        }
+      ],
+      "prev": "17-referencia/matriz-cobertura-global",
       "next": "15-restaurante"
     },
     "15-restaurante": {
@@ -5202,6 +6040,7 @@
       "title": "Manual de usuario — Restaurante (Endevour POS)",
       "module": "15-restaurante",
       "moduleTitle": "Restaurante",
+      "product": "pos",
       "content": "content/pages/15-restaurante.html",
       "headings": [
         {
@@ -5230,7 +6069,7 @@
           "anchor": "alcance-verificado"
         }
       ],
-      "prev": "14-reportes/matriz-cobertura",
+      "prev": "pos",
       "next": "15-restaurante/01-acceso-y-rack-de-mesas"
     },
     "15-restaurante/01-acceso-y-rack-de-mesas": {
@@ -5238,6 +6077,7 @@
       "title": "Acceso, ventana principal y rack de mesas",
       "module": "15-restaurante",
       "moduleTitle": "Restaurante",
+      "product": "pos",
       "content": "content/pages/15-restaurante--01-acceso-y-rack-de-mesas.html",
       "headings": [
         {
@@ -5284,6 +6124,11 @@
           "level": 2,
           "title": "9. Diseñador del rack",
           "anchor": "9-disenador-del-rack"
+        },
+        {
+          "level": 2,
+          "title": "Habilitar el diseñador",
+          "anchor": "habilitar-el-disenador"
         }
       ],
       "prev": "15-restaurante",
@@ -5294,6 +6139,7 @@
       "title": "Cuentas, cheques y estado de cuenta",
       "module": "15-restaurante",
       "moduleTitle": "Restaurante",
+      "product": "pos",
       "content": "content/pages/15-restaurante--02-cuentas-cheques-y-estados.html",
       "headings": [
         {
@@ -5340,6 +6186,11 @@
           "level": 2,
           "title": "9. Reactivar un cheque cerrado o cancelado",
           "anchor": "9-reactivar-un-cheque-cerrado-o-cancelado"
+        },
+        {
+          "level": 2,
+          "title": "Leer el detalle actual de movimientos",
+          "anchor": "leer-el-detalle-actual-de-movimientos"
         }
       ],
       "prev": "15-restaurante/01-acceso-y-rack-de-mesas",
@@ -5350,6 +6201,7 @@
       "title": "Pedidos y comandas",
       "module": "15-restaurante",
       "moduleTitle": "Restaurante",
+      "product": "pos",
       "content": "content/pages/15-restaurante--03-pedidos-y-comandas.html",
       "headings": [
         {
@@ -5401,6 +6253,7 @@
       "title": "Servicios, propinas, ajustes y cancelaciones",
       "module": "15-restaurante",
       "moduleTitle": "Restaurante",
+      "product": "pos",
       "content": "content/pages/15-restaurante--04-movimientos-y-ajustes.html",
       "headings": [
         {
@@ -5442,6 +6295,7 @@
       "title": "Cobro, pagos y cargo a habitación",
       "module": "15-restaurante",
       "moduleTitle": "Restaurante",
+      "product": "pos",
       "content": "content/pages/15-restaurante--05-cobro-y-cargo-a-habitacion.html",
       "headings": [
         {
@@ -5493,6 +6347,11 @@
           "level": 2,
           "title": "10. Resultado final",
           "anchor": "10-resultado-final"
+        },
+        {
+          "level": 2,
+          "title": "Folio destino y cambios concurrentes",
+          "anchor": "folio-destino-y-cambios-concurrentes"
         }
       ],
       "prev": "15-restaurante/04-movimientos-y-ajustes",
@@ -5503,6 +6362,7 @@
       "title": "Reasignar, dividir, traspasar y unificar",
       "module": "15-restaurante",
       "moduleTitle": "Restaurante",
+      "product": "pos",
       "content": "content/pages/15-restaurante--06-division-traspasos-y-unificacion.html",
       "headings": [
         {
@@ -5544,6 +6404,7 @@
       "title": "Historial, reactivación y supervisión",
       "module": "15-restaurante",
       "moduleTitle": "Restaurante",
+      "product": "pos",
       "content": "content/pages/15-restaurante--07-historial-y-supervision.html",
       "headings": [
         {
@@ -5595,6 +6456,7 @@
       "title": "Catálogos y configuración de Restaurante",
       "module": "15-restaurante",
       "moduleTitle": "Restaurante",
+      "product": "pos",
       "content": "content/pages/15-restaurante--08-catalogos-y-configuracion.html",
       "headings": [
         {
@@ -5723,14 +6585,14 @@
           "anchor": "10-formas-de-pago"
         },
         {
-          "level": 3,
-          "title": "Ruta real disponible",
-          "anchor": "ruta-real-disponible"
-        },
-        {
           "level": 2,
           "title": "11. Permisos y confirmaciones",
           "anchor": "11-permisos-y-confirmaciones"
+        },
+        {
+          "level": 2,
+          "title": "Horarios, listas e impresoras",
+          "anchor": "horarios-listas-e-impresoras"
         }
       ],
       "prev": "15-restaurante/07-historial-y-supervision",
@@ -5741,6 +6603,7 @@
       "title": "Problemas frecuentes y operación segura",
       "module": "15-restaurante",
       "moduleTitle": "Restaurante",
+      "product": "pos",
       "content": "content/pages/15-restaurante--09-problemas-frecuentes.html",
       "headings": [
         {
@@ -5802,6 +6665,7 @@
       "title": "Procedimientos operativos completos de Restaurante",
       "module": "15-restaurante",
       "moduleTitle": "Restaurante",
+      "product": "pos",
       "content": "content/pages/15-restaurante--10-procedimientos-operativos-completos.html",
       "headings": [
         {
@@ -5863,6 +6727,7 @@
       "title": "Catálogos de Restaurante: procedimientos completos",
       "module": "15-restaurante",
       "moduleTitle": "Restaurante",
+      "product": "pos",
       "content": "content/pages/15-restaurante--11-catalogos-procedimientos-completos.html",
       "headings": [
         {
@@ -5919,6 +6784,7 @@
       "title": "Procedimientos especiales de Restaurante",
       "module": "15-restaurante",
       "moduleTitle": "Restaurante",
+      "product": "pos",
       "content": "content/pages/15-restaurante--12-procedimientos-especiales-completos.html",
       "headings": [
         {
@@ -5965,6 +6831,11 @@
           "level": 2,
           "title": "Reactivar desde el estado de cuenta",
           "anchor": "reactivar-desde-el-estado-de-cuenta"
+        },
+        {
+          "level": 2,
+          "title": "Visibilidad del diseñador actual",
+          "anchor": "visibilidad-del-disenador-actual"
         }
       ],
       "prev": "15-restaurante/11-catalogos-procedimientos-completos",
@@ -5975,6 +6846,7 @@
       "title": "Matriz de cobertura — Restaurante",
       "module": "15-restaurante",
       "moduleTitle": "Restaurante",
+      "product": "pos",
       "content": "content/pages/15-restaurante--matriz-cobertura.html",
       "headings": [
         {
@@ -6009,149 +6881,207 @@
         }
       ],
       "prev": "15-restaurante/12-procedimientos-especiales-completos",
-      "next": "17-referencia"
+      "next": "15-restaurante/13-buscador-y-solo-rapidos"
     },
-    "17-referencia": {
-      "route": "17-referencia",
-      "title": "Referencia rápida",
-      "module": "17-referencia",
-      "moduleTitle": "Referencia",
-      "content": "content/pages/17-referencia.html",
+    "15-restaurante/13-buscador-y-solo-rapidos": {
+      "route": "15-restaurante/13-buscador-y-solo-rapidos",
+      "title": "Buscador Global y vista Solo rápidos",
+      "module": "15-restaurante",
+      "moduleTitle": "Restaurante",
+      "product": "pos",
+      "content": "content/pages/15-restaurante--13-buscador-y-solo-rapidos.html",
       "headings": [
         {
           "level": 2,
-          "title": "Índice",
-          "anchor": "indice"
+          "title": "Buscar un cheque abierto",
+          "anchor": "buscar-un-cheque-abierto"
+        },
+        {
+          "level": 2,
+          "title": "Trabajar solo con rápidos",
+          "anchor": "trabajar-solo-con-rapidos"
+        },
+        {
+          "level": 2,
+          "title": "Interpretar el saldo",
+          "anchor": "interpretar-el-saldo"
         }
       ],
       "prev": "15-restaurante/matriz-cobertura",
-      "next": "17-referencia/glosario"
+      "next": "pos-configuracion"
     },
-    "17-referencia/glosario": {
-      "route": "17-referencia/glosario",
-      "title": "Glosario operativo",
-      "module": "17-referencia",
-      "moduleTitle": "Referencia",
-      "content": "content/pages/17-referencia--glosario.html",
-      "headings": [],
-      "prev": "17-referencia",
-      "next": "17-referencia/preguntas-frecuentes"
-    },
-    "17-referencia/preguntas-frecuentes": {
-      "route": "17-referencia/preguntas-frecuentes",
-      "title": "Preguntas frecuentes",
-      "module": "17-referencia",
-      "moduleTitle": "Referencia",
-      "content": "content/pages/17-referencia--preguntas-frecuentes.html",
+    "pos-configuracion": {
+      "route": "pos-configuracion",
+      "title": "Configuración de Endevour POS",
+      "module": "pos-configuracion",
+      "moduleTitle": "Configuración de POS",
+      "product": "pos",
+      "content": "content/pages/pos-configuracion.html",
       "headings": [
         {
           "level": 2,
-          "title": "¿Debo llenar todos los campos?",
-          "anchor": "debo-llenar-todos-los-campos"
+          "title": "General",
+          "anchor": "general"
         },
         {
           "level": 2,
-          "title": "¿Las habitaciones del Rack se abren con doble clic?",
-          "anchor": "las-habitaciones-del-rack-se-abren-con-doble-clic"
+          "title": "Catálogos",
+          "anchor": "catalogos"
         },
         {
           "level": 2,
-          "title": "¿Por qué al pulsar una habitación verde aparece primero una fecha?",
-          "anchor": "por-que-al-pulsar-una-habitacion-verde-aparece-primero-una-fecha"
-        },
-        {
-          "level": 2,
-          "title": "¿Cómo sé qué significa el color de una habitación?",
-          "anchor": "como-se-que-significa-el-color-de-una-habitacion"
-        },
-        {
-          "level": 2,
-          "title": "¿Por qué otro usuario ve más botones?",
-          "anchor": "por-que-otro-usuario-ve-mas-botones"
-        },
-        {
-          "level": 2,
-          "title": "¿Qué diferencia hay entre reservación y registro?",
-          "anchor": "que-diferencia-hay-entre-reservacion-y-registro"
-        },
-        {
-          "level": 2,
-          "title": "¿Qué diferencia hay entre Caja Recepción y Cuentas al Margen?",
-          "anchor": "que-diferencia-hay-entre-caja-recepcion-y-cuentas-al-margen"
-        },
-        {
-          "level": 2,
-          "title": "¿Por qué no puedo registrar una habitación?",
-          "anchor": "por-que-no-puedo-registrar-una-habitacion"
-        },
-        {
-          "level": 2,
-          "title": "¿Qué hago si una tarifa cambia al escribirla?",
-          "anchor": "que-hago-si-una-tarifa-cambia-al-escribirla"
-        },
-        {
-          "level": 2,
-          "title": "¿Puedo corregir un cobro o CFDI borrándolo?",
-          "anchor": "puedo-corregir-un-cobro-o-cfdi-borrandolo"
-        },
-        {
-          "level": 2,
-          "title": "¿Qué es la fecha de trabajo y por qué debo revisarla?",
-          "anchor": "que-es-la-fecha-de-trabajo-y-por-que-debo-revisarla"
-        },
-        {
-          "level": 2,
-          "title": "¿Qué hago si hice doble clic y se abrió una ventana?",
-          "anchor": "que-hago-si-hice-doble-clic-y-se-abrio-una-ventana"
-        },
-        {
-          "level": 2,
-          "title": "¿Cómo sé si una operación terminó?",
-          "anchor": "como-se-si-una-operacion-termino"
-        },
-        {
-          "level": 2,
-          "title": "¿Qué hago si cerré el mensaje y no recuerdo si guardó?",
-          "anchor": "que-hago-si-cerre-el-mensaje-y-no-recuerdo-si-guardo"
-        },
-        {
-          "level": 2,
-          "title": "¿Cancelar siempre revierte lo anterior?",
-          "anchor": "cancelar-siempre-revierte-lo-anterior"
-        },
-        {
-          "level": 2,
-          "title": "¿Por qué un reporte aparece vacío?",
-          "anchor": "por-que-un-reporte-aparece-vacio"
-        },
-        {
-          "level": 2,
-          "title": "¿Cuándo debo pedir ayuda al administrador?",
-          "anchor": "cuando-debo-pedir-ayuda-al-administrador"
+          "title": "Reportes, licencia y permisos",
+          "anchor": "reportes-licencia-y-permisos"
         }
       ],
-      "prev": "17-referencia/glosario",
-      "next": "17-referencia/matriz-cobertura-global"
+      "prev": "15-restaurante/13-buscador-y-solo-rapidos",
+      "next": "pos-configuracion/horarios-y-listas"
     },
-    "17-referencia/matriz-cobertura-global": {
-      "route": "17-referencia/matriz-cobertura-global",
-      "title": "Matriz global de cobertura",
-      "module": "17-referencia",
-      "moduleTitle": "Referencia",
-      "content": "content/pages/17-referencia--matriz-cobertura-global.html",
+    "pos-configuracion/horarios-y-listas": {
+      "route": "pos-configuracion/horarios-y-listas",
+      "title": "Horarios y listas de platillos",
+      "module": "pos-configuracion",
+      "moduleTitle": "Configuración de POS",
+      "product": "pos",
+      "content": "content/pages/pos-configuracion--horarios-y-listas.html",
       "headings": [
         {
           "level": 2,
-          "title": "Criterio de cobertura",
-          "anchor": "criterio-de-cobertura"
+          "title": "Crear o modificar un horario",
+          "anchor": "crear-o-modificar-un-horario"
         },
         {
           "level": 2,
-          "title": "Componentes visuales internos",
-          "anchor": "componentes-visuales-internos"
+          "title": "Crear una lista de platillos",
+          "anchor": "crear-una-lista-de-platillos"
+        },
+        {
+          "level": 2,
+          "title": "Modificar o eliminar",
+          "anchor": "modificar-o-eliminar"
         }
       ],
-      "prev": "17-referencia/preguntas-frecuentes",
+      "prev": "pos-configuracion",
+      "next": "pos-configuracion/impresoras"
+    },
+    "pos-configuracion/impresoras": {
+      "route": "pos-configuracion/impresoras",
+      "title": "Configurar impresoras de POS",
+      "module": "pos-configuracion",
+      "moduleTitle": "Configuración de POS",
+      "product": "pos",
+      "content": "content/pages/pos-configuracion--impresoras.html",
+      "headings": [
+        {
+          "level": 2,
+          "title": "Dar de alta una impresora",
+          "anchor": "dar-de-alta-una-impresora"
+        },
+        {
+          "level": 2,
+          "title": "Cambiar la impresora física",
+          "anchor": "cambiar-la-impresora-fisica"
+        }
+      ],
+      "prev": "pos-configuracion/horarios-y-listas",
+      "next": "pos-configuracion/cuentas-de-pago"
+    },
+    "pos-configuracion/cuentas-de-pago": {
+      "route": "pos-configuracion/cuentas-de-pago",
+      "title": "Cuentas de Pago para cobrar",
+      "module": "pos-configuracion",
+      "moduleTitle": "Configuración de POS",
+      "product": "pos",
+      "content": "content/pages/pos-configuracion--cuentas-de-pago.html",
+      "headings": [
+        {
+          "level": 2,
+          "title": "Crear una cuenta",
+          "anchor": "crear-una-cuenta"
+        },
+        {
+          "level": 2,
+          "title": "Consultar, modificar, eliminar e imprimir",
+          "anchor": "consultar-modificar-eliminar-e-imprimir"
+        },
+        {
+          "level": 2,
+          "title": "Diferencia con Formas de Pago",
+          "anchor": "diferencia-con-formas-de-pago"
+        }
+      ],
+      "prev": "pos-configuracion/impresoras",
+      "next": "pos-configuracion/usuarios-roles-licencia"
+    },
+    "pos-configuracion/usuarios-roles-licencia": {
+      "route": "pos-configuracion/usuarios-roles-licencia",
+      "title": "Usuarios, roles, permisos y licencia de POS",
+      "module": "pos-configuracion",
+      "moduleTitle": "Configuración de POS",
+      "product": "pos",
+      "content": "content/pages/pos-configuracion--usuarios-roles-licencia.html",
+      "headings": [
+        {
+          "level": 2,
+          "title": "Usuarios y Roles",
+          "anchor": "usuarios-y-roles"
+        },
+        {
+          "level": 2,
+          "title": "Permisos",
+          "anchor": "permisos"
+        },
+        {
+          "level": 2,
+          "title": "Licencia",
+          "anchor": "licencia"
+        }
+      ],
+      "prev": "pos-configuracion/cuentas-de-pago",
+      "next": "pos-configuracion/platillos-e-imagenes"
+    },
+    "pos-configuracion/platillos-e-imagenes": {
+      "route": "pos-configuracion/platillos-e-imagenes",
+      "title": "Platillos, iconos e imágenes",
+      "module": "pos-configuracion",
+      "moduleTitle": "Configuración de POS",
+      "product": "pos",
+      "content": "content/pages/pos-configuracion--platillos-e-imagenes.html",
+      "headings": [
+        {
+          "level": 2,
+          "title": "Completar el platillo",
+          "anchor": "completar-el-platillo"
+        }
+      ],
+      "prev": "pos-configuracion/usuarios-roles-licencia",
+      "next": "pos-reportes"
+    },
+    "pos-reportes": {
+      "route": "pos-reportes",
+      "title": "Reportes disponibles de Endevour POS",
+      "module": "pos-reportes",
+      "moduleTitle": "Reportes de POS",
+      "product": "pos",
+      "content": "content/pages/pos-reportes.html",
+      "headings": [
+        {
+          "level": 2,
+          "title": "Generar un reporte",
+          "anchor": "generar-un-reporte"
+        },
+        {
+          "level": 2,
+          "title": "Disponibilidad actual",
+          "anchor": "disponibilidad-actual"
+        },
+        {
+          "level": 2,
+          "title": "Administrar formatos",
+          "anchor": "administrar-formatos"
+        }
+      ],
+      "prev": "pos-configuracion/platillos-e-imagenes",
       "next": null
     }
   }

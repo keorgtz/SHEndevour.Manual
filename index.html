@@ -4,15 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#1E90FF">
-  <meta name="description" content="Manual operativo completo de EndevourPMS, consultable e instalable en cualquier dispositivo.">
+  <meta name="description" content="Manual operativo completo de Endevour PMS y POS, consultable e instalable en cualquier dispositivo.">
   <meta name="application-name" content="Endevour Manual">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="Endevour Manual">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Manual de usuario de EndevourPMS">
+  <meta property="og:title" content="Manual de usuario de Endevour PMS y POS">
   <meta property="og:description" content="Guía operativa completa, interactiva y disponible sin conexión.">
-  <title>Manual de usuario · EndevourPMS</title>
+  <title>Manual de usuario · Endevour PMS y POS</title>
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon-180.png">
@@ -31,7 +31,7 @@
       <a class="brand" href="#/" aria-label="Inicio del manual">
         <img src="assets/icons/brand-black.png" width="36" height="36" alt="">
         <span class="brand-copy">
-          <strong>Endevour PMS</strong>
+          <strong>Endevour</strong>
           <small>Manual de usuario</small>
         </span>
       </a>
@@ -55,9 +55,14 @@
     <div class="main-layout">
       <aside class="sidebar" id="sidebar" aria-label="Índice del manual">
         <div class="sidebar-header">
-          <span>Índice general</span>
-          <span class="document-count" id="document-count">138 documentos</span>
+          <span>Índice del producto</span>
+          <span class="document-count" id="document-count">Cargando documentos</span>
         </div>
+        <nav class="product-navigation" id="product-navigation" aria-label="Seleccionar producto">
+          <a href="#/pms" data-product="pms">PMS <span>Hotel</span></a>
+          <a href="#/pos" data-product="pos">POS <span>Restaurante</span></a>
+        </nav>
+        <p class="product-version" id="product-version" aria-live="polite"></p>
         <nav class="module-navigation" id="module-navigation" aria-label="Módulos"></nav>
         <div class="sidebar-footer">
           <div class="sidebar-update" id="update-panel" role="status" aria-live="polite" hidden>
@@ -68,7 +73,7 @@
             </button>
           </div>
           <button class="button button-soft sidebar-install-button" id="sidebar-install-button" type="button" hidden>Instalar manual</button>
-          <a href="#/17-referencia/preguntas-frecuentes">Preguntas frecuentes</a>
+          <a id="product-faq" href="#/17-referencia/preguntas-frecuentes">Preguntas frecuentes</a>
           <span id="manual-version">Versión cargando…</span>
         </div>
       </aside>
@@ -98,8 +103,8 @@
         <nav class="page-navigation" id="page-navigation" aria-label="Documento anterior y siguiente"></nav>
 
         <footer class="content-footer">
-          <p>Manual generado desde la documentación verificada de EndevourPMS.</p>
-          <a href="#/17-referencia/matriz-cobertura-global">Ver matriz global de cobertura</a>
+          <p>Manual generado desde la documentación verificada de Endevour PMS y POS.</p>
+          <a id="coverage-link" href="#/17-referencia/matriz-cobertura-global">Ver matriz global de cobertura</a>
         </footer>
       </main>
 
@@ -127,6 +132,14 @@
         <span class="visually-hidden">Buscar texto</span>
         <span aria-hidden="true">⌕</span>
         <input id="search-input" type="search" autocomplete="off" placeholder="Ejemplo: registrar huésped directo" spellcheck="false">
+      </label>
+      <label class="module-filter-wrap">
+        <span class="visually-hidden">Filtrar por producto</span>
+        <select id="search-product-filter" aria-label="Producto de búsqueda">
+          <option value="pms">Endevour PMS</option>
+          <option value="pos">Endevour POS</option>
+          <option value="">Todos los productos</option>
+        </select>
       </label>
       <label class="module-filter-wrap">
         <span class="visually-hidden">Filtrar por módulo</span>
